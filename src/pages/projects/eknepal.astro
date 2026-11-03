@@ -24,58 +24,55 @@ const structuredData = {
 ---
 
 <Layout
-	title="EkNepal — A First Attempt at Building Around Uncertainty · Atishaya Maharjan"
+	title="EkNepal — A First Attempt at Building Around Uncertainty, Atishaya Maharjan"
 	description="Project note on EkNepal, a news-aggregation platform bringing reporting from multiple Nepali publications into one interface. My first paid programming project — a frontend contribution through Alpinist Studios."
 	image="/assets/eknepal/eknepal-fig-1-homepage.jpg"
 	imageAlt="Screenshot of EkNepal's news interface, showing a top-stories carousel and articles attributed to their source publications"
 	type="article"
 	structuredData={structuredData}
 >
-	<article class="max-w-3xl mx-auto px-6">
+	<article class="reading">
 
-		<!-- ── Title block ── -->
-		<header class="pt-20 pb-10 text-center">
-			<p class="text-xs tracking-[0.25em] uppercase text-ink-400 dark:text-ink-300 mb-6">
-				Project&nbsp;Note
-			</p>
-			<h1 class="font-display font-medium text-4xl sm:text-5xl text-ink-900 dark:text-ink-100 leading-tight mb-4">
-				EkNepal: A First Attempt at Building Around Uncertainty
-			</h1>
+		<header class="pt-16 pb-10 text-center">
+			<p class="kicker mb-4">Project Note</p>
+			<h1 class="page-title">EkNepal: A First Attempt at Building Around Uncertainty</h1>
 		</header>
 
-		<!-- ── Metadata ── -->
-		<section class="pb-10">
-			<dl class="grid grid-cols-[110px_1fr] gap-x-6 gap-y-2 text-sm max-w-xl mx-auto">
-				<dt class="text-ink-400 dark:text-ink-300 uppercase text-xs tracking-[0.1em] pt-0.5">Type</dt>
-				<dd class="text-ink-700 dark:text-ink-200">Professional project</dd>
-
-				<dt class="text-ink-400 dark:text-ink-300 uppercase text-xs tracking-[0.1em] pt-0.5">Role</dt>
-				<dd class="text-ink-700 dark:text-ink-200">Frontend contributor</dd>
-
-				<dt class="text-ink-400 dark:text-ink-300 uppercase text-xs tracking-[0.1em] pt-0.5">Organization</dt>
-				<dd class="text-ink-700 dark:text-ink-200">Alpinist Studios</dd>
-
-				<dt class="text-ink-400 dark:text-ink-300 uppercase text-xs tracking-[0.1em] pt-0.5">Status</dt>
-				<dd class="text-ink-700 dark:text-ink-200">Public product</dd>
-
-				<dt class="text-ink-400 dark:text-ink-300 uppercase text-xs tracking-[0.1em] pt-0.5">Source</dt>
-				<dd class="text-ink-700 dark:text-ink-200">Proprietary — not published</dd>
-
-				<dt class="text-ink-400 dark:text-ink-300 uppercase text-xs tracking-[0.1em] pt-0.5">Link</dt>
-				<dd>
-					<a href="https://eknepal.com/" target="_blank" rel="noopener noreferrer" class="text-accent-600 dark:text-accent-300 hover:text-accent-700 dark:hover:text-accent-200 transition-colors">
-						eknepal.com<Icon name="arrow-up-right" class="ml-[0.2em]" />
-					</a>
+		<dl class="space-y-4 pb-10">
+			<div>
+				<dt class="meta">Type</dt>
+				<dd class="prose">Professional project</dd>
+			</div>
+			<div>
+				<dt class="meta">Role</dt>
+				<dd class="prose">Frontend contributor</dd>
+			</div>
+			<div>
+				<dt class="meta">Organization</dt>
+				<dd class="prose">Alpinist Studios</dd>
+			</div>
+			<div>
+				<dt class="meta">Status</dt>
+				<dd class="prose">Public product</dd>
+			</div>
+			<div>
+				<dt class="meta">Source</dt>
+				<dd class="prose">Proprietary — not published</dd>
+			</div>
+			<div>
+				<dt class="meta">Link</dt>
+				<dd class="prose">
+					<a href="https://eknepal.com/" target="_blank" rel="noopener noreferrer">eknepal.com<Icon name="arrow-up-right" class="ml-[0.2em]" /></a>
 				</dd>
-			</dl>
-		</section>
+			</div>
+		</dl>
 
-		<hr class="border-t-4 border-double border-ink-900 dark:border-ink-100" />
+		<hr class="border-rule dark:border-rule-dark" />
 
 		<!-- ── Abstract ── -->
 		<section class="py-12">
-			<h2 class="text-center text-sm tracking-[0.2em] uppercase text-ink-900 dark:text-ink-100 font-semibold mb-6">Abstract</h2>
-			<div class="space-y-4 text-[15px] leading-[1.8] text-justify [hyphens:auto] max-w-2xl mx-auto">
+			<h2 class="section-title">Abstract</h2>
+			<div class="prose">
 				<p>
 					EkNepal is a news-aggregation platform that brings reporting from multiple Nepali publications into a
 					single interface. It was my first paid programming project. I contributed to the frontend while
@@ -90,11 +87,9 @@ const structuredData = {
 
 		<!-- ── 1. The Question ── -->
 		<section class="py-12">
-			<h2 class="font-display text-2xl text-ink-900 dark:text-ink-100 mb-6">
-				<span class="text-ink-400 dark:text-ink-300 mr-2">1.</span>The Question
-			</h2>
-			<div class="space-y-4 text-[15px] leading-[1.8]">
-				<p class="font-display text-xl italic text-ink-900 dark:text-ink-100">
+			<h2 class="section-title">The Question</h2>
+			<div class="prose">
+				<p class="italic">
 					Could you get truthful information?
 				</p>
 				<p>
@@ -111,10 +106,8 @@ const structuredData = {
 
 		<!-- ── 2. The Product ── -->
 		<section class="py-12">
-			<h2 class="font-display text-2xl text-ink-900 dark:text-ink-100 mb-6">
-				<span class="text-ink-400 dark:text-ink-300 mr-2">2.</span>The Product
-			</h2>
-			<div class="space-y-4 text-[15px] leading-[1.8]">
+			<h2 class="section-title">The Product</h2>
+			<div class="prose">
 				<p>
 					EkNepal is a Nepali-language news reader that pulls reporting from several distinct outlets — among
 					them Himalaya Times and News of Nepal — into one continuously updating feed, each item clearly
@@ -136,10 +129,8 @@ const structuredData = {
 
 		<!-- ── 3. My Contribution ── -->
 		<section class="py-12">
-			<h2 class="font-display text-2xl text-ink-900 dark:text-ink-100 mb-6">
-				<span class="text-ink-400 dark:text-ink-300 mr-2">3.</span>My Contribution
-			</h2>
-			<div class="space-y-4 text-[15px] leading-[1.8]">
+			<h2 class="section-title">My Contribution</h2>
+			<div class="prose">
 				<p>
 					I contributed to the frontend of EkNepal through Alpinist Studios — the part that turned scattered
 					reporting from multiple outlets into something a reader could actually navigate, read, and compare.
@@ -158,9 +149,7 @@ const structuredData = {
 
 		<!-- ── 4. Figures ── -->
 		<section class="py-12">
-			<h2 class="font-display text-2xl text-ink-900 dark:text-ink-100 mb-8">
-				<span class="text-ink-400 dark:text-ink-300 mr-2">4.</span>Figures
-			</h2>
+			<h2 class="section-title">Figures</h2>
 			<div class="space-y-10">
 				<figure>
 					<img
@@ -171,7 +160,7 @@ const structuredData = {
 						loading="lazy"
 						class="w-full h-auto border border-rule dark:border-rule-dark"
 					/>
-					<figcaption class="mt-2 text-xs text-ink-400 dark:text-ink-300 text-center">
+					<figcaption class="meta mt-2 text-center">
 						Figure 1: EkNepal's primary news interface
 					</figcaption>
 				</figure>
@@ -184,7 +173,7 @@ const structuredData = {
 						loading="lazy"
 						class="w-full h-auto border border-rule dark:border-rule-dark"
 					/>
-					<figcaption class="mt-2 text-xs text-ink-400 dark:text-ink-300 text-center">
+					<figcaption class="meta mt-2 text-center">
 						Figure 2: Browsing reporting across categories
 					</figcaption>
 				</figure>
@@ -197,7 +186,7 @@ const structuredData = {
 						loading="lazy"
 						class="w-full h-auto border border-rule dark:border-rule-dark"
 					/>
-					<figcaption class="mt-2 text-xs text-ink-400 dark:text-ink-300 text-center">
+					<figcaption class="meta mt-2 text-center">
 						Figure 3: Article presentation
 					</figcaption>
 				</figure>
@@ -210,7 +199,7 @@ const structuredData = {
 						loading="lazy"
 						class="w-full h-auto border border-rule dark:border-rule-dark"
 					/>
-					<figcaption class="mt-2 text-xs text-ink-400 dark:text-ink-300 text-center">
+					<figcaption class="meta mt-2 text-center">
 						Figure 4: Responsive interface
 					</figcaption>
 				</figure>
@@ -221,10 +210,8 @@ const structuredData = {
 
 		<!-- ── 5. Reflection ── -->
 		<section class="py-12">
-			<h2 class="font-display text-2xl text-ink-900 dark:text-ink-100 mb-6">
-				<span class="text-ink-400 dark:text-ink-300 mr-2">5.</span>Reflection
-			</h2>
-			<div class="space-y-4 text-[15px] leading-[1.8]">
+			<h2 class="section-title">Reflection</h2>
+			<div class="prose">
 				<p>
 					The habit EkNepal left me with wasn't a framework or a library — it was a way of starting: begin with
 					a question that doesn't have a clean shape yet, break it into pieces small enough to actually build,
@@ -235,16 +222,14 @@ const structuredData = {
 			</div>
 		</section>
 
-		<hr class="border-t-4 border-double border-ink-900 dark:border-ink-100" />
+		<hr class="border-rule dark:border-rule-dark" />
 
-		<p class="py-12 text-center font-display text-xl italic text-ink-900 dark:text-ink-100 max-w-xl mx-auto leading-relaxed">
+		<p class="dek py-10 text-center">
 			If truth rarely arrives in one piece, why do we keep accepting it from a single source?
 		</p>
 
-		<p class="pb-16 text-center text-sm">
-			<a href="/posts/eknepal-retrospective/" class="text-accent-600 dark:text-accent-300 hover:text-accent-700 dark:hover:text-accent-200 transition-colors">
-				Read the personal retrospective<Icon name="arrow-right" class="ml-[0.2em]" />
-			</a>
+		<p class="prose pb-16 text-center">
+			<a href="/posts/eknepal-retrospective/">Read the personal retrospective<Icon name="arrow-right" class="ml-[0.2em]" /></a>
 		</p>
 
 	</article>

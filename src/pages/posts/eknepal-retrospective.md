@@ -3,6 +3,8 @@ layout: ../../layouts/PostLayout.astro
 title: "Could You Get Truthful Information?"
 description: "A retrospective on EkNepal, my first paid programming project, and the question about truth that started it."
 date: 2026-07-21
+tags:
+  - projects
 ---
 
 Really, if you think about it, what even is the truth? Is it merely some empirically validated and statistically guaranteed observation about our physical world? Or is it a chain of logically proven statements to arrive at a tautology? What about things that you cannot properly define. Or things that are beyond the realm of what can be conveyed. What is truth?

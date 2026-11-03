@@ -4,7 +4,7 @@
 export type Person = { name: string; url: string };
 
 export const linkClass =
-	'text-accent-600 dark:text-accent-300 hover:text-accent-700 dark:hover:text-accent-200 transition-colors';
+	'text-accent-600 dark:text-accent-300 hover:text-accent-700 dark:hover:text-accent-200 underline underline-offset-[0.15em] transition-colors';
 
 export const people = {
 	durocher: { name: 'Dr. Stephane Durocher', url: 'https://home.cs.umanitoba.ca/~durocher/' },

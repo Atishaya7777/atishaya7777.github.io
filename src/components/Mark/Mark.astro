@@ -1,0 +1,16 @@
+---
+// A brand mark washed to the page ink. Color in the source file is discarded.
+interface Props {
+	src?: string;
+	text?: string;
+	label: string;
+}
+
+const { src, text, label } = Astro.props;
+---
+
+{src ? (
+	<img class="mark" src={src} alt={label} />
+) : text ? (
+	<span class="mark mark-text" role="img" aria-label={label}>{text}</span>
+) : null}

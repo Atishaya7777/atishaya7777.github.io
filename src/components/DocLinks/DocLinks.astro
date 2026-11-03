@@ -1,0 +1,29 @@
+---
+// Bracketed links, in the same form as the paper and talk links: [PDF], [Slides].
+export interface DocLink {
+	href: string;
+	label: string;
+}
+
+interface Props {
+	links?: DocLink[];
+}
+
+const { links = [] } = Astro.props;
+
+const isExternal = (href: string) => href.startsWith('http') || href.endsWith('.pdf');
+---
+
+{links.length > 0 && (
+	<p class="prose mt-3">
+		{links.map((link, index) => (
+			<>
+				{index > 0 && ' '}
+				<a
+					href={link.href}
+					{...(isExternal(link.href) ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
+				>[{link.label}]</a>
+			</>
+		))}
+	</p>
+)}

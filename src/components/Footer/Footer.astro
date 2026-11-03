@@ -3,41 +3,22 @@ import Seal from '../Seal/Seal.astro';
 ---
 
 <footer class="border-t border-rule dark:border-rule-dark bg-paper-100 dark:bg-paper-900 transition-colors duration-300">
-	<div class="max-w-3xl mx-auto px-6 py-10 text-center space-y-4">
+	<div class="reading py-10 text-center">
 		<div class="flex justify-center">
 			<Seal class="w-10 h-10 text-ink-500 dark:text-ink-300" />
 		</div>
 
-		<div class="flex items-center justify-center gap-6">
-			<a
-				href="mailto:atishaya7777@gmail.com"
-				class="text-xs tracking-[0.12em] uppercase text-ink-500 dark:text-ink-300 hover:text-accent-600 dark:hover:text-accent-300 transition-colors"
-			>
-				Email
-			</a>
-			<a
-				href="https://github.com/Atishaya7777"
-				target="_blank"
-				rel="noopener noreferrer"
-				class="text-xs tracking-[0.12em] uppercase text-ink-500 dark:text-ink-300 hover:text-accent-600 dark:hover:text-accent-300 transition-colors"
-			>
-				GitHub
-			</a>
-			<a
-				href="https://www.linkedin.com/in/atishaya-maharjan07"
-				target="_blank"
-				rel="noopener noreferrer"
-				class="text-xs tracking-[0.12em] uppercase text-ink-500 dark:text-ink-300 hover:text-accent-600 dark:hover:text-accent-300 transition-colors"
-			>
-				LinkedIn
-			</a>
-		</div>
+		<nav class="prose mt-4 flex flex-wrap items-center justify-center gap-x-5 gap-y-2" aria-label="Footer">
+			<a href="mailto:atishaya7777@gmail.com">Email</a>
+			<a href="https://github.com/Atishaya7777" target="_blank" rel="noopener noreferrer">GitHub</a>
+			<a href="https://www.linkedin.com/in/atishaya-maharjan07" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+		</nav>
 
-		<p class="text-xs text-ink-400 dark:text-ink-300">
-			© {new Date().getFullYear()} Atishaya Maharjan · Winnipeg, Canada
+		<p class="meta mt-4">
+			© {new Date().getFullYear()} Atishaya Maharjan, Winnipeg, Canada
 		</p>
-		<p class="text-xs text-ink-400 dark:text-ink-300 italic font-display">
-			Set in Cormorant Garamond &amp; Source Serif.
+		<p class="meta mt-1 italic">
+			Set in Alegreya, Alegreya Small Caps, and Holzschnitt Initialen.
 		</p>
 	</div>
 </footer>

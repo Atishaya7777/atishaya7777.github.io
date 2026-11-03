@@ -6,6 +6,7 @@ import Layout from './Layout.astro';
 const { frontmatter, url } = Astro.props;
 
 const canonicalURL = new URL(url ?? Astro.url.pathname, Astro.site);
+const tags = Array.isArray(frontmatter.tags) ? frontmatter.tags.map(String) : [];
 const structuredData = {
 	"@context": "https://schema.org",
 	"@type": "BlogPosting",
@@ -19,89 +20,48 @@ const structuredData = {
 		name: "Atishaya Maharjan",
 		url: "https://atishaya7777.github.io",
 	},
+	keywords: tags.join(', '),
 };
+
+const dateParts = (() => {
+	const value = frontmatter.date;
+	if (!value) return null;
+	if (value instanceof Date) {
+		return { year: value.getUTCFullYear(), month: value.getUTCMonth(), day: value.getUTCDate() };
+	}
+	const [year, month, day] = String(value).slice(0, 10).split('-').map(Number);
+	return { year, month: month - 1, day };
+})();
+const formattedDate = dateParts
+	? new Date(dateParts.year, dateParts.month, dateParts.day).toLocaleDateString('en-US', {
+		year: 'numeric',
+		month: 'long',
+		day: 'numeric',
+	})
+	: '';
+const isoDate = dateParts
+	? `${dateParts.year}-${String(dateParts.month + 1).padStart(2, '0')}-${String(dateParts.day).padStart(2, '0')}`
+	: undefined;
 ---
 
 <Layout title={`${frontmatter.title} — Atishaya Maharjan`} description={frontmatter.description} type="article" structuredData={structuredData}>
-	<article class="max-w-3xl mx-auto px-6">
-		<header class="pt-20 pb-12 text-center">
-			{frontmatter.date && (
-				<p class="text-xs tracking-[0.2em] uppercase text-ink-400 dark:text-ink-300 mb-6">
-					{new Date(frontmatter.date).toLocaleDateString('en-CA', { year: 'numeric', month: 'long', day: 'numeric' })}
-				</p>
-			)}
-			<h1 class="font-display font-medium text-4xl sm:text-5xl text-ink-900 dark:text-ink-100 mb-4">
-				{frontmatter.title}
-			</h1>
-			{frontmatter.description && (
-				<p class="text-base text-ink-500 dark:text-ink-300 max-w-xl mx-auto leading-relaxed italic">
-					{frontmatter.description}
-				</p>
-			)}
+	<article class="essay">
+		<header class="essay-header">
+			<aside class="side byline">
+				{formattedDate && <time class="date" datetime={isoDate}>{formattedDate}</time>}
+				<span class="author"><i>by</i> Atishaya Maharjan</span>
+				{tags.length > 0 && <span class="tags">{tags.join(', ')}</span>}
+			</aside>
+			<div class="essay-title">
+				<h1 class="page-title">{frontmatter.title}</h1>
+				{frontmatter.description && (
+					<p class="dek">{frontmatter.description}</p>
+				)}
+			</div>
 		</header>
 
-		<hr class="border-t-4 border-double border-ink-900 dark:border-ink-100" />
-
-		<div class="post-body py-12 text-[15px] leading-[1.8]">
+		<div class="prose">
 			<slot />
 		</div>
 	</article>
 </Layout>
-
-<style is:global>
-	.post-body h1,
-	.post-body h2,
-	.post-body h3 {
-		font-family: theme('fontFamily.display');
-		color: theme('colors.ink.900');
-		margin: 2rem 0 0.75rem;
-	}
-	.dark .post-body h1,
-	.dark .post-body h2,
-	.dark .post-body h3 {
-		color: theme('colors.ink.100');
-	}
-	.post-body h1 { font-size: 1.75rem; }
-	.post-body h2 { font-size: 1.5rem; }
-	.post-body h3 { font-size: 1.25rem; }
-	.post-body p { margin-bottom: 1rem; }
-	.post-body a {
-		color: theme('colors.accent.600');
-		text-decoration: underline;
-		text-underline-offset: 2px;
-	}
-	.dark .post-body a {
-		color: theme('colors.accent.300');
-	}
-	.post-body ul,
-	.post-body ol {
-		margin: 0 0 1rem 1.5rem;
-	}
-	.post-body ul { list-style: disc; }
-	.post-body ol { list-style: decimal; }
-	.post-body blockquote {
-		border-left: 2px solid theme('colors.rule.strong');
-		padding-left: 1rem;
-		font-style: italic;
-		margin-bottom: 1rem;
-	}
-	.post-body hr {
-		border-color: theme('colors.rule.DEFAULT');
-		margin: 2rem 0;
-	}
-	.dark .post-body hr {
-		border-color: theme('colors.rule.dark');
-	}
-	.post-body pre {
-		background: theme('colors.paper.200');
-		border: 1px solid theme('colors.rule.DEFAULT');
-		border-radius: 2px;
-		padding: 1rem;
-		overflow-x: auto;
-		margin-bottom: 1rem;
-	}
-	.dark .post-body pre {
-		background: theme('colors.paper.800');
-		border-color: theme('colors.rule.dark');
-	}
-</style>

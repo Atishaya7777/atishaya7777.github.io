@@ -1,0 +1,382 @@
+{
+  "professors": [
+    {
+      "id": "manitoba-ben-li",
+      "name": "Ben Li",
+      "sortName": "Li, Ben Li",
+      "universityId": "manitoba",
+      "department": "Department of Computer Science",
+      "disciplines": ["cs"],
+      "interests": ["Combinatorics", "Theoretical computer science", "Combinatorial design theory", "Graph theory", "Approximation algorithms", "Combinatorial optimization"],
+      "links": [
+        {"kind": "university", "url": "https://www.umanitoba.ca/science/directory/computer-science", "label": "Institutional faculty roster"},
+        {"kind": "university", "url": "https://www.umanitoba.ca/science/directory/computer-science/ben-li", "label": "Original profile"},
+        {"kind": "lab", "url": "https://home.cs.umanitoba.ca/~gada/", "label": "GADA Lab"}
+      ],
+      "identityEvidence": {"url": "https://www.umanitoba.ca/science/directory/computer-science", "quote": "Ben Li", "checkedAt": "2026-10-29T22:47:36.143Z", "sourceDate": null},
+      "recruitment": [
+        {
+          "status": "invitation",
+          "degree": "masters",
+          "intake": null,
+          "validUntil": null,
+          "summary": "GADA Lab invites inquiries from highly motivated and qualified M.Sc. candidates; this is a lab-wide statement, not an individual opening advertised by Ben Li.",
+          "evidence": {"url": "https://home.cs.umanitoba.ca/~gada/", "quote": "We have funding available to provide financial support for highly motivated and qualified graduate students interested in pursuing a M.Sc. or Ph.D. degree.", "checkedAt": "2026-10-30T01:01:46.203Z", "sourceDate": null}
+        },
+        {
+          "status": "invitation",
+          "degree": "phd",
+          "intake": null,
+          "validUntil": null,
+          "summary": "GADA Lab invites inquiries from highly motivated and qualified Ph.D. candidates; this is a lab-wide statement, not an individual opening advertised by Ben Li.",
+          "evidence": {"url": "https://home.cs.umanitoba.ca/~gada/", "quote": "We have funding available to provide financial support for highly motivated and qualified graduate students interested in pursuing a M.Sc. or Ph.D. degree.", "checkedAt": "2026-10-30T01:01:46.203Z", "sourceDate": null}
+        }
+      ],
+      "funding": [
+        {
+          "status": "unspecified",
+          "degree": "masters",
+          "intake": null,
+          "summary": "GADA Lab reports financial support for highly motivated and qualified M.Sc. students; amount and individual supervisor allocation are unspecified.",
+          "evidence": {"url": "https://home.cs.umanitoba.ca/~gada/", "quote": "We have funding available to provide financial support for highly motivated and qualified graduate students interested in pursuing a M.Sc. or Ph.D. degree.", "checkedAt": "2026-10-30T01:01:46.203Z", "sourceDate": null}
+        },
+        {
+          "status": "unspecified",
+          "degree": "phd",
+          "intake": null,
+          "summary": "GADA Lab reports financial support for highly motivated and qualified Ph.D. students; amount and individual supervisor allocation are unspecified.",
+          "evidence": {"url": "https://home.cs.umanitoba.ca/~gada/", "quote": "We have funding available to provide financial support for highly motivated and qualified graduate students interested in pursuing a M.Sc. or Ph.D. degree.", "checkedAt": "2026-10-30T01:01:46.203Z", "sourceDate": null}
+        }
+      ],
+      "applicationInstructions": "For the GADA Lab opportunities, email a lab faculty member with confirmation that you read the lab page, research topics of interest, research experience, CV with degrees and awards, GPA and transcripts if available, senior theoretical computer science and mathematics courses, publications if any, and email and telephone contact information for at least two references.",
+      "conflicts": [],
+      "portrait": null
+    },
+    {
+      "id": "manitoba-olivier-tremblay-savard",
+      "name": "Olivier Tremblay-Savard",
+      "sortName": "Tremblay-Savard, Olivier Tremblay-Savard",
+      "universityId": "manitoba",
+      "department": "Department of Computer Science",
+      "disciplines": ["cs"],
+      "interests": ["Bioinformatics algorithms", "Genome and sequence evolution", "Phylogenetic networks", "Citizen science and human computation games"],
+      "links": [
+        {"kind": "university", "url": "https://www.umanitoba.ca/science/directory/computer-science", "label": "Institutional faculty roster"},
+        {"kind": "university", "url": "https://www.umanitoba.ca/science/node/564", "label": "Original profile"},
+        {"kind": "lab", "url": "https://www.bioinformatics.cs.umanitoba.ca/", "label": "The Bioinformatics Lab"}
+      ],
+      "identityEvidence": {"url": "https://www.umanitoba.ca/science/directory/computer-science", "quote": "Olivier Tremblay-Savard", "checkedAt": "2026-10-29T22:47:36.143Z", "sourceDate": null},
+      "recruitment": [
+        {
+          "status": "invitation",
+          "degree": "masters",
+          "intake": null,
+          "validUntil": null,
+          "summary": "The Bioinformatics Lab faculty welcome potential M.Sc. students through a general ongoing invitation.",
+          "evidence": {"url": "https://www.bioinformatics.cs.umanitoba.ca/", "quote": "Currently the falculty members of the lab are conducting research in the following areas and are always looking for potential M.Sc and PhD students.", "checkedAt": "2026-10-30T01:00:58.766Z", "sourceDate": null}
+        },
+        {
+          "status": "invitation",
+          "degree": "phd",
+          "intake": null,
+          "validUntil": null,
+          "summary": "The Bioinformatics Lab faculty welcome potential PhD students through a general ongoing invitation.",
+          "evidence": {"url": "https://www.bioinformatics.cs.umanitoba.ca/", "quote": "Currently the falculty members of the lab are conducting research in the following areas and are always looking for potential M.Sc and PhD students.", "checkedAt": "2026-10-30T01:00:58.766Z", "sourceDate": null}
+        }
+      ],
+      "funding": [],
+      "applicationInstructions": null,
+      "conflicts": [],
+      "portrait": null
+    },
+    {
+      "id": "manitoba-celine-latulipe",
+      "name": "Celine Latulipe",
+      "sortName": "Latulipe, Celine Latulipe",
+      "universityId": "manitoba",
+      "department": "Department of Computer Science",
+      "disciplines": ["cs"],
+      "interests": ["Digital creativity support", "Ageing and tech", "Virtual worlds", "Computer science education", "Human-Computer Interaction (HCI)"],
+      "links": [
+        {"kind": "university", "url": "https://www.umanitoba.ca/science/directory/computer-science", "label": "Institutional faculty roster"},
+        {"kind": "university", "url": "https://www.umanitoba.ca/science/directory/computer-science/celine-latulipe", "label": "Original profile"},
+        {"kind": "personal", "url": "https://celinelatulipe.net/", "label": "Computing Creatively"},
+        {"kind": "lab", "url": "http://hci.cs.umanitoba.ca/", "label": "Human-Computer Interaction (HCI) Lab"}
+      ],
+      "identityEvidence": {"url": "https://www.umanitoba.ca/science/directory/computer-science", "quote": "Celine Latulipe", "checkedAt": "2026-10-29T22:47:36.143Z", "sourceDate": null},
+      "recruitment": [],
+      "funding": [],
+      "applicationInstructions": null,
+      "conflicts": [],
+      "portrait": null
+    },
+    {
+      "id": "manitoba-john-eric-anderson",
+      "name": "John Eric Anderson",
+      "sortName": "Anderson, John Eric Anderson",
+      "universityId": "manitoba",
+      "department": "Department of Computer Science",
+      "disciplines": ["cs"],
+      "interests": ["Artificial Intelligence (AI)", "Software development", "Robotics", "Multi-robot systems", "Dynamic intelligent teams"],
+      "links": [
+        {"kind": "university", "url": "https://www.umanitoba.ca/science/directory/computer-science", "label": "Institutional faculty roster"},
+        {"kind": "university", "url": "https://www.umanitoba.ca/science/directory/computer-science/john-anderson", "label": "Original profile"},
+        {"kind": "personal", "url": "https://home.cs.umanitoba.ca/~andersj/", "label": "Academic profile"},
+        {"kind": "lab", "url": "http://aalab.cs.umanitoba.ca/", "label": "Autonomous Agents Laboratory"}
+      ],
+      "identityEvidence": {"url": "https://www.umanitoba.ca/science/directory/computer-science", "quote": "John Eric Anderson", "checkedAt": "2026-10-29T22:47:36.143Z", "sourceDate": null},
+      "recruitment": [],
+      "funding": [],
+      "applicationInstructions": null,
+      "conflicts": [],
+      "portrait": null
+    },
+    {
+      "id": "manitoba-andrea-bunt",
+      "name": "Andrea Bunt",
+      "sortName": "Bunt, Andrea Bunt",
+      "universityId": "manitoba",
+      "department": "Department of Computer Science",
+      "disciplines": ["cs"],
+      "interests": ["Human-Computer Interaction (HCI)", "Software learnability", "Human-AI interaction", "Online communities", "Technologies for families"],
+      "links": [
+        {"kind": "university", "url": "https://www.umanitoba.ca/science/directory/computer-science", "label": "Institutional faculty roster"},
+        {"kind": "university", "url": "https://www.umanitoba.ca/science/directory/computer-science/andrea-bunt", "label": "Original profile"},
+        {"kind": "personal", "url": "https://home.cs.umanitoba.ca/~bunt/", "label": "Academic profile"}
+      ],
+      "identityEvidence": {"url": "https://www.umanitoba.ca/science/directory/computer-science", "quote": "Andrea Bunt", "checkedAt": "2026-10-29T22:47:36.143Z", "sourceDate": null},
+      "recruitment": [],
+      "funding": [],
+      "applicationInstructions": null,
+      "conflicts": [],
+      "portrait": null
+    },
+    {
+      "id": "manitoba-shaiful-chowdhury",
+      "name": "Shaiful Chowdhury",
+      "sortName": "Chowdhury, Shaiful Chowdhury",
+      "universityId": "manitoba",
+      "department": "Department of Computer Science",
+      "disciplines": ["cs"],
+      "interests": ["Software Quality", "Software maintenance", "Green computing"],
+      "links": [
+        {"kind": "university", "url": "https://www.umanitoba.ca/science/directory/computer-science", "label": "Institutional faculty roster"},
+        {"kind": "university", "url": "https://www.umanitoba.ca/science/directory/computer-science/shaiful-chowdhury", "label": "Original profile"},
+        {"kind": "personal", "url": "https://shaifulc.github.io/", "label": "Academic profile"}
+      ],
+      "identityEvidence": {"url": "https://www.umanitoba.ca/science/directory/computer-science", "quote": "Shaiful Chowdhury", "checkedAt": "2026-10-29T22:47:36.143Z", "sourceDate": null},
+      "recruitment": [],
+      "funding": [],
+      "applicationInstructions": null,
+      "conflicts": [],
+      "portrait": null
+    },
+    {
+      "id": "manitoba-stephane-durocher",
+      "name": "Stephane Durocher",
+      "sortName": "Durocher, Stephane Durocher",
+      "universityId": "manitoba",
+      "department": "Department of Computer Science",
+      "disciplines": ["cs"],
+      "interests": ["Computational geometry", "Data structures", "Geometric optimization", "Discrete algorithms", "Graph theory", "Computational complexity", "Combinatorial algorithms", "Combinatorial geometry", "Discrete mathematics"],
+      "links": [
+        {"kind": "university", "url": "https://www.umanitoba.ca/science/directory/computer-science", "label": "Institutional faculty roster"},
+        {"kind": "university", "url": "https://www.umanitoba.ca/science/directory/computer-science/stephane-durocher", "label": "Original profile"},
+        {"kind": "personal", "url": "http://www.cs.umanitoba.ca/~durocher/", "label": "Personal home page"},
+        {"kind": "lab", "url": "https://home.cs.umanitoba.ca/~gada/", "label": "GADA Lab"},
+        {"kind": "personal", "url": "https://home.cs.umanitoba.ca/~durocher/research/prospectiveStudents.html", "label": "Prospective graduate students"}
+      ],
+      "identityEvidence": {"url": "https://www.umanitoba.ca/science/directory/computer-science", "quote": "Stephane Durocher", "checkedAt": "2026-10-29T22:47:36.143Z", "sourceDate": null},
+      "recruitment": [
+        {
+          "status": "invitation",
+          "degree": "masters",
+          "intake": null,
+          "validUntil": null,
+          "summary": "General offer of funding for M.Sc. research related to his expertise; no future intake is specified on the home page.",
+          "evidence": {"url": "http://www.cs.umanitoba.ca/~durocher/", "quote": "I have funding available for graduate students interested in pursuing a M.Sc. or Ph.D. on a thesis topic related to my research expertise.", "checkedAt": "2026-10-30T01:01:47.057Z", "sourceDate": "2026-08-25"}
+        },
+        {
+          "status": "invitation",
+          "degree": "phd",
+          "intake": null,
+          "validUntil": null,
+          "summary": "General offer of funding for Ph.D. research related to his expertise; no future intake is specified on the home page.",
+          "evidence": {"url": "http://www.cs.umanitoba.ca/~durocher/", "quote": "I have funding available for graduate students interested in pursuing a M.Sc. or Ph.D. on a thesis topic related to my research expertise.", "checkedAt": "2026-10-30T01:01:47.057Z", "sourceDate": "2026-08-25"}
+        },
+        {
+          "status": "unknown",
+          "degree": "masters",
+          "intake": "September 2025, January 2026, or September 2026",
+          "validUntil": null,
+          "summary": "Advertised two funded graduate places shared across MSc and PhD candidates, requiring high motivation, qualifications, and a thesis related to his research. All listed starts have passed; present availability is unknown.",
+          "evidence": {"url": "https://home.cs.umanitoba.ca/~durocher/research/prospectiveStudents.html", "quote": "I have funding available to provide financial support for two highly motivated and qualified graduate student interested in pursuing a MSc or PhD degree under my supervision on a thesis topic related to my research starting in September 2025, January 2026 , or September 2026 .", "checkedAt": "2026-10-30T01:01:54.255Z", "sourceDate": null}
+        },
+        {
+          "status": "unknown",
+          "degree": "phd",
+          "intake": "September 2025, January 2026, or September 2026",
+          "validUntil": null,
+          "summary": "Advertised two funded graduate places shared across MSc and PhD candidates, requiring high motivation, qualifications, and a thesis related to his research. All listed starts have passed; present availability is unknown.",
+          "evidence": {"url": "https://home.cs.umanitoba.ca/~durocher/research/prospectiveStudents.html", "quote": "I have funding available to provide financial support for two highly motivated and qualified graduate student interested in pursuing a MSc or PhD degree under my supervision on a thesis topic related to my research starting in September 2025, January 2026 , or September 2026 .", "checkedAt": "2026-10-30T01:01:54.255Z", "sourceDate": null}
+        }
+      ],
+      "funding": [
+        {
+          "status": "position",
+          "degree": "masters",
+          "intake": "September 2025, January 2026, or September 2026",
+          "summary": "Funding advertised for two graduate students in total across MSc and PhD, for highly motivated and qualified candidates pursuing a thesis related to his research. Listed intakes have passed.",
+          "evidence": {"url": "https://home.cs.umanitoba.ca/~durocher/research/prospectiveStudents.html", "quote": "I have funding available to provide financial support for two highly motivated and qualified graduate student interested in pursuing a MSc or PhD degree under my supervision on a thesis topic related to my research starting in September 2025, January 2026 , or September 2026 .", "checkedAt": "2026-10-30T01:01:54.255Z", "sourceDate": null}
+        },
+        {
+          "status": "position",
+          "degree": "phd",
+          "intake": "September 2025, January 2026, or September 2026",
+          "summary": "Funding advertised for two graduate students in total across MSc and PhD, for highly motivated and qualified candidates pursuing a thesis related to his research. Listed intakes have passed.",
+          "evidence": {"url": "https://home.cs.umanitoba.ca/~durocher/research/prospectiveStudents.html", "quote": "I have funding available to provide financial support for two highly motivated and qualified graduate student interested in pursuing a MSc or PhD degree under my supervision on a thesis topic related to my research starting in September 2025, January 2026 , or September 2026 .", "checkedAt": "2026-10-30T01:01:54.255Z", "sourceDate": null}
+        },
+        {
+          "status": "unspecified",
+          "degree": "unspecified",
+          "intake": null,
+          "summary": "Research-grant support is available for graduate students; amounts are discussed individually.",
+          "evidence": {"url": "https://home.cs.umanitoba.ca/~durocher/research/prospectiveStudents.html", "quote": "I have funding to support graduate students through my research grants. Specific amounts will be discussed on an individual basis.", "checkedAt": "2026-10-30T01:01:54.255Z", "sourceDate": null}
+        },
+        {
+          "status": "program",
+          "degree": "masters",
+          "intake": null,
+          "summary": "Department scholarships for strong incoming students, combined with his research-grant funds, are stated as $20,000 per year for two years.",
+          "evidence": {"url": "https://home.cs.umanitoba.ca/~durocher/research/prospectiveStudents.html", "quote": "The Department of Computer Science offers scholarships to strong incoming graduate students . In combination with funds from my research grants, these awards are valued at $23,000 per year for four years for Ph.D. students and $20,000 per year for two years for M.Sc. students.", "checkedAt": "2026-10-30T01:01:54.255Z", "sourceDate": null}
+        },
+        {
+          "status": "program",
+          "degree": "phd",
+          "intake": null,
+          "summary": "Department scholarships for strong incoming students, combined with his research-grant funds, are stated as $23,000 per year for four years.",
+          "evidence": {"url": "https://home.cs.umanitoba.ca/~durocher/research/prospectiveStudents.html", "quote": "The Department of Computer Science offers scholarships to strong incoming graduate students . In combination with funds from my research grants, these awards are valued at $23,000 per year for four years for Ph.D. students and $20,000 per year for two years for M.Sc. students.", "checkedAt": "2026-10-30T01:01:54.255Z", "sourceDate": null}
+        },
+        {
+          "status": "program",
+          "degree": "masters",
+          "intake": null,
+          "summary": "University of Manitoba Graduate Fellowships for strong international and Canadian students are stated as $20,000 per year for two years.",
+          "evidence": {"url": "https://home.cs.umanitoba.ca/~durocher/research/prospectiveStudents.html", "quote": "The university offers University of Manitoba Graduate Fellowships to strong students (both international and Canadian) each year. These awards are valued at $25,000 per year for four years for Ph.D. students and $20,000 per year for two years for M.Sc. students.", "checkedAt": "2026-10-30T01:01:54.255Z", "sourceDate": null}
+        },
+        {
+          "status": "program",
+          "degree": "phd",
+          "intake": null,
+          "summary": "University of Manitoba Graduate Fellowships for strong international and Canadian students are stated as $25,000 per year for four years.",
+          "evidence": {"url": "https://home.cs.umanitoba.ca/~durocher/research/prospectiveStudents.html", "quote": "The university offers University of Manitoba Graduate Fellowships to strong students (both international and Canadian) each year. These awards are valued at $25,000 per year for four years for Ph.D. students and $20,000 per year for two years for M.Sc. students.", "checkedAt": "2026-10-30T01:01:54.255Z", "sourceDate": null}
+        },
+        {
+          "status": "program",
+          "degree": "unspecified",
+          "intake": null,
+          "summary": "International students maintaining GPA 3.5 or higher are stated to receive an International Graduate Student Entrance Scholarship or International Graduate Student Scholarship in addition to other awards.",
+          "evidence": {"url": "https://home.cs.umanitoba.ca/~durocher/research/prospectiveStudents.html", "quote": "In particular, international students who maintain a grade point average of 3.5 or higher receive the International Graduate Student Entrance Scholarship or the International Graduate Student Scholarship, in addition to other scholarships or fellowships.", "checkedAt": "2026-10-30T01:01:54.255Z", "sourceDate": null}
+        },
+        {
+          "status": "external",
+          "degree": "masters",
+          "intake": null,
+          "summary": "Canadian citizens and permanent residents are advised to apply to NSERC; applications are due in early fall. NSERC M.Sc. fellowships are stated as $27,000 per year.",
+          "evidence": {"url": "https://home.cs.umanitoba.ca/~durocher/research/prospectiveStudents.html", "quote": "Students who have Canadian citizenship or are permanent residents of Canada should apply for scholarships from NSERC and Research Manitoba . Applications are due in early fall. NSERC graduate fellowships are $27,000 per year for M.Sc. students and $40,000 per year for Ph.D. students.", "checkedAt": "2026-10-30T01:01:54.255Z", "sourceDate": null}
+        },
+        {
+          "status": "external",
+          "degree": "phd",
+          "intake": null,
+          "summary": "Canadian citizens and permanent residents are advised to apply to NSERC; applications are due in early fall. NSERC Ph.D. fellowships are stated as $40,000 per year.",
+          "evidence": {"url": "https://home.cs.umanitoba.ca/~durocher/research/prospectiveStudents.html", "quote": "Students who have Canadian citizenship or are permanent residents of Canada should apply for scholarships from NSERC and Research Manitoba . Applications are due in early fall. NSERC graduate fellowships are $27,000 per year for M.Sc. students and $40,000 per year for Ph.D. students.", "checkedAt": "2026-10-30T01:01:54.255Z", "sourceDate": null}
+        },
+        {
+          "status": "external",
+          "degree": "unspecified",
+          "intake": null,
+          "summary": "Research Manitoba fellowships are stated as $20,000 per year. The page advises Canadian citizens and permanent residents to apply, with applications due in early fall.",
+          "evidence": {"url": "https://home.cs.umanitoba.ca/~durocher/research/prospectiveStudents.html", "quote": "Students who have Canadian citizenship or are permanent residents of Canada should apply for scholarships from NSERC and Research Manitoba . Applications are due in early fall. NSERC graduate fellowships are $27,000 per year for M.Sc. students and $40,000 per year for Ph.D. students. Research Manitoba fellowships are for $20,000 per year.", "checkedAt": "2026-10-30T01:01:54.255Z", "sourceDate": null}
+        },
+        {
+          "status": "program",
+          "degree": "unspecified",
+          "intake": null,
+          "summary": "University top-up scholarships provide an additional $5,000 per year for graduate students holding an NSERC fellowship.",
+          "evidence": {"url": "https://home.cs.umanitoba.ca/~durocher/research/prospectiveStudents.html", "quote": "Top-up scholarships providing an additional $5000 per year are available from the University of Manitoba for graduate students holding an NSERC fellowship.", "checkedAt": "2026-10-30T01:01:54.255Z", "sourceDate": null}
+        },
+        {
+          "status": "program",
+          "degree": "unspecified",
+          "intake": null,
+          "summary": "Additional scholarships, bursaries and awards are available. Optional marker, teaching assistant or sessional lecturer work can provide extra income.",
+          "evidence": {"url": "https://home.cs.umanitoba.ca/~durocher/research/prospectiveStudents.html", "quote": "A number of additional scholarships, bursaries, and awards are available to graduate students at the University of Manitoba. Finally, graduate students have the opportunity to work as a marker, teaching assistant, or sessional lecturer to earn additional income. This work is voluntary and is not required.", "checkedAt": "2026-10-30T01:01:54.255Z", "sourceDate": null}
+        }
+      ],
+      "applicationInstructions": "Email Durocher well before the application deadline. Include as many applicable items as possible: confirmation that you read the prospective-students page, theoretical computer science research interests, research experience, CV with degrees and awards, GPA and transcripts if available, senior theoretical computer science and mathematics courses, publications, and email and telephone contacts for at least two references. He may arrange a telephone conversation and indicate whether he supports the application. If supported, apply to the Faculty of Graduate Studies and follow department and faculty admission instructions; the page also instructs accepted applicants to obtain a Canadian student visa before arriving. Listed historical deadlines: December 15, 2024 for September 2025 entry for international and Canadian applicants; May 1, 2025 for international January 2026 entry; October 1, 2025 for Canadian January 2026 entry. No September 2026 deadline is supplied.",
+      "conflicts": ["The prospective-students page advertises starts in September 2025, January 2026 and September 2026, all before the supplied check date. The home page retains a general funding invitation without an intake; availability for a future intake is not established."],
+      "portrait": null
+    },
+    {
+      "id": "manitoba-houda-elmimouni",
+      "name": "Houda Elmimouni",
+      "sortName": "Elmimouni, Houda Elmimouni",
+      "universityId": "manitoba",
+      "department": "Department of Computer Science",
+      "disciplines": ["cs"],
+      "interests": ["Human-Computer Interaction & User Experience (HCI/ UX)", "Computer-Supported Cooperative Work (CSCW)", "Human-Robot Interaction (HRI)", "Social Computing", "Privacy"],
+      "links": [
+        {"kind": "university", "url": "https://www.umanitoba.ca/science/directory/computer-science", "label": "Institutional faculty roster"},
+        {"kind": "university", "url": "https://www.umanitoba.ca/science/node/430", "label": "Original profile"},
+        {"kind": "personal", "url": "https://www.houdaelmimouni.com/", "label": "Academic profile"}
+      ],
+      "identityEvidence": {"url": "https://www.umanitoba.ca/science/directory/computer-science", "quote": "Houda Elmimouni", "checkedAt": "2026-10-29T22:47:36.143Z", "sourceDate": null},
+      "recruitment": [],
+      "funding": [],
+      "applicationInstructions": null,
+      "conflicts": [],
+      "portrait": null
+    },
+    {
+      "id": "manitoba-david-gerhard",
+      "name": "David Gerhard",
+      "sortName": "Gerhard, David Gerhard",
+      "universityId": "manitoba",
+      "department": "Department of Computer Science",
+      "disciplines": ["cs"],
+      "interests": ["Physical and embedded computing", "Mixed realities", "Usability and accessibility", "Technology and society", "Computer-enhanced art", "Music and sport"],
+      "links": [
+        {"kind": "university", "url": "https://www.umanitoba.ca/science/directory/computer-science", "label": "Institutional faculty roster"},
+        {"kind": "university", "url": "https://www.umanitoba.ca/science/directory/computer-science/david-gerhard", "label": "Original profile"},
+        {"kind": "personal", "url": "https://home.cc.umanitoba.ca/~gerhardd/", "label": "Academic profile"}
+      ],
+      "identityEvidence": {"url": "https://www.umanitoba.ca/science/directory/computer-science", "quote": "David Gerhard", "checkedAt": "2026-10-29T22:47:36.143Z", "sourceDate": null},
+      "recruitment": [],
+      "funding": [],
+      "applicationInstructions": null,
+      "conflicts": [],
+      "portrait": null
+    },
+    {
+      "id": "manitoba-christopher-henry",
+      "name": "Christopher Henry",
+      "sortName": "Henry, Christopher Henry",
+      "universityId": "manitoba",
+      "department": "Department of Computer Science",
+      "disciplines": ["cs"],
+      "interests": ["Machine learning", "Deep learning", "Domain adaptation", "Image-based generative models", "Digital agriculture", "Remote sensing", "GPGPU", "Image analysis"],
+      "links": [
+        {"kind": "university", "url": "https://www.umanitoba.ca/science/directory/computer-science", "label": "Institutional faculty roster"},
+        {"kind": "university", "url": "https://www.umanitoba.ca/science/directory/computer-science/christopher-henry", "label": "Original profile"},
+        {"kind": "personal", "url": "https://home.cs.umanitoba.ca/~henrycj/", "label": "Academic profile"}
+      ],
+      "identityEvidence": {"url": "https://www.umanitoba.ca/science/directory/computer-science", "quote": "Christopher Henry", "checkedAt": "2026-10-29T22:47:36.143Z", "sourceDate": null},
+      "recruitment": [],
+      "funding": [],
+      "applicationInstructions": null,
+      "conflicts": [],
+      "portrait": null
+    }
+  ]
+}

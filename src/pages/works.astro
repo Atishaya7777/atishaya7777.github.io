@@ -1,5 +1,6 @@
 ---
-import Icon from '../components/Icon/Icon.astro';
+import DocLinks from '../components/DocLinks/DocLinks.astro';
+import Mark from '../components/Mark/Mark.astro';
 import Layout from '../layouts/Layout.astro';
 import routes from '../global/routes';
 import { people, groups, refs, a, peopleHtml } from '../global/people';
@@ -8,7 +9,10 @@ const experience = [
 	{
 		dates: 'Mar 2024 – Present',
 		role: 'Software Engineer',
-		org: 'LG Electronics · Englewood Cliffs, USA (Remote)',
+		org: 'LG Electronics',
+		place: 'Englewood Cliffs, USA (Remote)',
+		url: 'https://www.lg.com/',
+		mark: '/marks/lg.svg',
 		points: [
 			'Shipped Next.js, Redux, and TypeScript B2B platform features for 1,000+ vendors, contributing to a 25% user-engagement lift.',
 			'Designed analytics and tagging frameworks adopted by 6+ product teams, enabling real-time measurement and data-driven feature prioritization.',
@@ -18,7 +22,10 @@ const experience = [
 	{
 		dates: 'Present',
 		role: 'Tech Lead',
-		org: 'Vibecore · Remote',
+		org: 'Vibecore',
+		place: 'Remote',
+		url: 'https://vibecore.cx/',
+		mark: '/marks/vibecore.png',
 		points: [
 			'Lead a small engineering team building a GitHub-native software verification platform for founders who build with AI coding tools.',
 			'Automated CI/CD deployments from GitHub Actions to AWS EC2, standardizing releases for EC2-hosted applications.',
@@ -29,7 +36,9 @@ const experience = [
 	{
 		dates: 'Jun 2025 – Jan 2026',
 		role: 'Software Engineer',
-		org: 'Hoek Insights · Amsterdam, Netherlands (Remote)',
+		org: 'Hoek Insights',
+		place: 'Amsterdam, Netherlands (Remote)',
+		url: null,
 		points: [
 			'Engineered a Python package for Three.js visualizations in Jupyter, reducing render time by 38% and bundle size by 25% through React renderer optimization.',
 			'Shipped a FastAPI and PostgreSQL MVP with 18+ endpoints and 10 product workflows.',
@@ -39,7 +48,10 @@ const experience = [
 	{
 		dates: 'Aug 2019 – Apr 2024',
 		role: 'Software Engineer',
-		org: 'Timeero · Phoenix, USA (Remote)',
+		org: 'Timeero',
+		place: 'Phoenix, USA (Remote)',
+		url: 'https://timeero.com/',
+		mark: '/marks/timeero.svg',
 		points: [
 			'Led frontend development of a TypeScript, React, Vite, and Mapbox mileage-tracking application supporting 1,000+ active users.',
 			'Shipped 15+ geospatial workflows for segment mapping, mileage capture, and field operations.',
@@ -52,7 +64,7 @@ const research = [
 	{
 		dates: 'Mar 2024 – Present',
 		role: 'Undergraduate Researcher — Algorithms & Computational Geometry',
-		org: 'GADA Lab · University of Manitoba',
+		org: 'GADA Lab, University of Manitoba',
 		orgUrl: groups.gada.url,
 		supervisors: [people.durocher, people.naredla, people.zhu, people.miller],
 		points: [
@@ -64,7 +76,7 @@ const research = [
 	{
 		dates: 'Sep 2026 – Apr 2027',
 		role: 'Honours Research Project — Calibrated Risk Prediction',
-		org: 'Department of Computer Science · University of Manitoba',
+		org: 'Department of Computer Science, University of Manitoba',
 		orgUrl: null,
 		supervisors: [people.henry, people.sayari, people.salehkalaibar],
 		points: [
@@ -85,7 +97,7 @@ const research = [
 	{
 		dates: 'Jan 2024 – Jul 2025',
 		role: 'Undergraduate Researcher — Combinatorics & Graph Theory',
-		org: 'MXML · Department of Mathematics · University of Manitoba',
+		org: 'MXML, Department of Mathematics, University of Manitoba',
 		orgUrl: groups.mxml.url,
 		supervisors: [people.arman, people.shirazi],
 		points: [
@@ -99,79 +111,90 @@ const projects = [
 	{
 		title: 'PayTime — 1st Place, CSSA Design & Craft',
 		year: '2026',
-		stack: 'Next.js · TypeScript · FastAPI · Python · Supabase',
+		stack: 'Next.js, TypeScript, FastAPI, Python, Supabase',
 		description:
 			'Won 1st place at the 2026 CSSA Design & Craft Case Competition by building an auditable payroll-ingestion platform in a 6.5-hour technical sprint. Implemented field mapping, validation, exception review, and source traceability for CSV, XLSX, PDF, image, and email-derived records.',
-		link: { href: 'https://umanitobacssa.ca/events/case-competition-2026', label: 'Competition' },
-		externalLink: { href: 'https://github.com/pieberrykinnie/paytime', label: 'GitHub' },
+		links: [
+			{ href: 'https://github.com/pieberrykinnie/paytime', label: 'GitHub' },
+			{ href: 'https://umanitobacssa.ca/events/case-competition-2026', label: 'Competition' },
+		],
 	},
 	{
 		title: 'HAPA — Winner, AccelR8 Prairie AI Hackathon',
 		year: '2026',
-		stack: 'Next.js · React · TypeScript · AI/LLM',
+		stack: 'Next.js, React, TypeScript, AI/LLM',
 		description:
 			'Won the 2026 AccelR8 Prairie AI Hackathon with a working personalized-shopping prototype built in 12 hours. Combined onboarding preferences, swipe feedback, and natural-language/voice pivots to adapt recommendations, with an extensible design for multimodal personalization and AI-assisted commerce.',
-		link: { href: 'https://www.accelr8.ca/event-details/accelr8-prairie-ai-hackathon-2026', label: 'Hackathon' },
-		externalLink: { href: 'https://github.com/pieberrykinnie/hapa', label: 'GitHub' },
+		links: [
+			{ href: 'https://github.com/pieberrykinnie/hapa', label: 'GitHub' },
+			{ href: 'https://www.accelr8.ca/event-details/accelr8-prairie-ai-hackathon-2026', label: 'Hackathon' },
+		],
 	},
 	{
 		title: 'EkNepal',
 		year: '2024',
-		stack: 'Frontend · Professional Project · Alpinist Studios',
+		stack: 'Frontend, Professional Project, Alpinist Studios',
 		description:
 			'A news-aggregation platform bringing reporting from multiple Nepali publications into one interface. My first paid programming project — I contributed to the frontend while working through Alpinist Studios. The public product is proprietary; the source is not published.',
-		link: { href: routes.eknepal, label: 'Project note' },
-		externalLink: { href: 'https://eknepal.com/', label: 'eknepal.com' },
+		mark: '/marks/eknepal.png',
+		links: [
+			{ href: routes.eknepal, label: 'Note' },
+			{ href: 'https://eknepal.com/', label: 'Site' },
+		],
 	},
 	{
 		title: 'Brainstorm',
 		year: '2026',
-		stack: 'Next.js · FastAPI · PostgreSQL · Pinecone · Redis · RAG',
+		stack: 'Next.js, FastAPI, PostgreSQL, Pinecone, Redis, RAG',
 		description:
 			'AI-powered, role-specific knowledge management system (144 commits, 4 collaborators). Integrated Pinecone, Jira, Redis, and PostgreSQL with interactive charts. Implemented retrieval-augmented generation with role-based access controls across 4 integrated systems. Built a model-routing layer with dynamic model selection and fallback policies. Demoed to 7 users at Sprint to Innovate 2026; pitched for the CIPS Manitoba Challenge.',
 	},
 	{
 		title: 'WinLocate',
 		year: '2026',
-		stack: 'React · Socrata API · Full-Stack · Civic Data',
+		stack: 'React, Socrata API, Full-Stack, Civic Data',
 		description:
 			'Full-stack civic-data platform helping organizations compare Winnipeg locations using city data, zoning maps, budget estimates, and relocation-planning tools. Integrated City of Winnipeg open datasets via the Socrata API into interactive comparisons and maps. 1st place, 2026 Winnipeg Open Data Datathon.',
-		link: { href: routes.winlocate, label: 'Project note' },
-		externalLink: { href: 'https://www.linkedin.com/posts/edwinnipeg_winnipeg-opendata-datathon-activity-7436856469112901632-dLVI', label: 'Winner announcement' },
+		links: [
+			{ href: routes.winlocate, label: 'Note' },
+			{ href: 'https://www.linkedin.com/posts/edwinnipeg_winnipeg-opendata-datathon-activity-7436856469112901632-dLVI', label: 'Announcement' },
+		],
 	},
 	{
 		title: 'Get Good Grades',
 		year: '2026',
-		stack: 'Electron · React · TypeScript · YAML',
+		stack: 'Electron, React, TypeScript, YAML',
 		description:
 			'Desktop flashcard application that reads user-controlled .yaml deck files directly from the local file system, separating flashcard content from the viewer so decks stay portable and shareable as plain text. Sole designer and developer. Winner, "Most Chaotic Evil Hack," .devHacks 2026.',
-		link: { href: routes.getGoodGrades, label: 'Project note' },
+		links: [
+			{ href: routes.getGoodGrades, label: 'Note' },
+		],
 	},
 	{
 		title: 'Spatially Embedded Graphs',
 		year: '2024–Present',
-		stack: 'Python · Algorithms · Visualisation',
+		stack: 'Python, Algorithms, Visualisation',
 		description:
 			'Modelled Hamiltonian paths in ℝ² for approximation algorithms. Generated 100+ randomised instances, built visualisation pipelines, and validated algorithm behaviour across synthetic inputs.',
 	},
 	{
 		title: 'Hurlbert–Kamat Property in Perfect m-ary Trees',
 		year: '2024',
-		stack: 'SageMath · Combinatorics',
+		stack: 'SageMath, Combinatorics',
 		description:
 			'Investigated the HK-property in perfect m-ary trees using SageMath and combinatorial analysis. Implemented computational checks across 1,000+ cases to support conjecture validation.',
 	},
 	{
 		title: '.devHacks — "Most Chaotic Evil Hack"',
 		year: '2025',
-		stack: 'React.js · FastAPI · BERT · Supabase · TailwindCSS',
+		stack: 'React.js, FastAPI, BERT, Supabase, TailwindCSS',
 		description:
 			"Winner of 'Most Chaotic Evil Hack' among 20+ teams. Built a chatroom using websockets with a BERT + PyTorch text classification model that categorises messages (e.g. 'brainrot', 'nerdy', 'dad joke') and rewards users with in-game currency. Built the FastAPI backend with Supabase for persistent storage and message reactions.",
 	},
 	{
 		title: 'CSSA CTF — 1st & 2nd Place',
 		year: '2025–2026',
-		stack: 'C · Python · Cryptography · Ghidra',
+		stack: 'C, Python, Cryptography, Ghidra',
 		description:
 			'1st place among 41 teams (2026) and 2nd place among 25+ teams (2025) at the annual CSSA Capture the Flag competition. Achieved 3rd place for Computational Sciences in the Summer Undergraduate Research Experience poster competition among 50+ student researchers.',
 	},
@@ -191,36 +214,35 @@ const skills = [
 ---
 
 <Layout title="Works — Atishaya Maharjan" description="Software engineering and research work by Atishaya Maharjan — full-stack development in React, TypeScript, and Python, plus algorithms and graph-theory research at the University of Manitoba.">
-	<div class="max-w-3xl mx-auto px-6">
+	<div class="reading">
 
-		<!-- Page header -->
-		<header class="pt-20 pb-12 text-center">
-			<h1 class="font-display font-medium text-4xl sm:text-5xl text-ink-900 dark:text-ink-100 mb-4">Works</h1>
-			<p class="text-base text-ink-500 dark:text-ink-300 max-w-xl mx-auto leading-relaxed">
+		<header class="pt-16 pb-10 text-center">
+			<h1 class="page-title">Works</h1>
+			<p class="dek mt-4">
 				Professional experience, research contributions, personal projects, and technical skills.
 			</p>
 		</header>
 
-		<hr class="border-t-4 border-double border-ink-900 dark:border-ink-100" />
+		<hr class="border-rule dark:border-rule-dark" />
 
-		<!-- ── 1. Professional Experience ── -->
-		<section class="py-12">
-			<h2 class="font-display text-2xl text-ink-900 dark:text-ink-100 mb-8">
-				<span class="text-ink-400 dark:text-ink-300 mr-2">1.</span>Professional Experience
-			</h2>
+		<section class="py-10">
+			<h2 class="section-title">Professional Experience</h2>
 			<div class="space-y-10">
 				{experience.map((job) => (
-					<div class="grid md:grid-cols-[150px_1fr] gap-x-8 gap-y-1">
-						<p class="text-xs tracking-wide text-ink-400 dark:text-ink-300 pt-1.5">{job.dates}</p>
-						<div>
-							<h3 class="font-display text-xl text-ink-900 dark:text-ink-100 mb-0.5">{job.role}</h3>
-							<p class="text-sm text-accent-600 dark:text-accent-300 mb-3">{job.org}</p>
-							<ul class="space-y-1.5 text-sm text-ink-500 dark:text-ink-300 list-none">
-								{job.points.map((point) => (
-									<li class="flex gap-2"><span class="text-ink-400 dark:text-ink-300 shrink-0">–</span>{point}</li>
-								))}
-							</ul>
+					<div>
+						<p class="meta">{job.dates}</p>
+						<div class="mt-1 flex items-center gap-3">
+							{job.mark && <Mark src={job.mark} label={job.org} />}
+							<h3 class="entry-title">{job.role}</h3>
 						</div>
+						<p class="prose mt-3">
+							{job.url ? <a href={job.url} target="_blank" rel="noopener noreferrer">{job.org}</a> : job.org}{job.place && `, ${job.place}`}
+						</p>
+						<ul class="prose mt-3">
+							{job.points.map((point) => (
+								<li>{point}</li>
+							))}
+						</ul>
 					</div>
 				))}
 			</div>
@@ -229,34 +251,30 @@ const skills = [
 		<hr class="border-rule dark:border-rule-dark" />
 
 		<!-- ── 2. Research ── -->
-		<section class="py-12">
-			<h2 class="font-display text-2xl text-ink-900 dark:text-ink-100 mb-8">
-				<span class="text-ink-400 dark:text-ink-300 mr-2">2.</span>Research
-			</h2>
+		<section class="py-10">
+			<h2 class="section-title">Research</h2>
 			<div class="space-y-10">
 				{research.map((position) => (
-					<div class="grid md:grid-cols-[150px_1fr] gap-x-8 gap-y-1">
-						<p class="text-xs tracking-wide text-ink-400 dark:text-ink-300 pt-1.5">{position.dates}</p>
-						<div>
-							<h3 class="font-display text-xl text-ink-900 dark:text-ink-100 mb-0.5">{position.role}</h3>
-							<p class="text-sm mb-1">
-								{position.orgUrl ? (
-									<a href={position.orgUrl} target="_blank" rel="noopener noreferrer" class="text-accent-600 dark:text-accent-300 hover:text-accent-700 dark:hover:text-accent-200 transition-colors">{position.org}</a>
-								) : (
-									<span class="text-accent-600 dark:text-accent-300">{position.org}</span>
-								)}
-							</p>
-							{position.supervisors.length > 0 && (
-								<p class="text-sm text-ink-500 dark:text-ink-300">
-									{position.supervisors.length > 1 ? 'Supervisors' : 'Supervisor'}: <Fragment set:html={peopleHtml(position.supervisors)} />
-								</p>
+					<div>
+						<p class="meta">{position.dates}</p>
+						<h3 class="entry-title mt-1">{position.role}</h3>
+						<p class="prose mt-3">
+							{position.orgUrl ? (
+								<a href={position.orgUrl} target="_blank" rel="noopener noreferrer">{position.org}</a>
+							) : (
+								position.org
 							)}
-							<ul class="mt-3 space-y-1.5 text-sm text-ink-500 dark:text-ink-300 list-none">
-								{position.points.map((point) => (
-									<li class="flex gap-2"><span class="text-ink-400 dark:text-ink-300 shrink-0">–</span><span set:html={point} /></li>
-								))}
-							</ul>
-						</div>
+						</p>
+						{position.supervisors.length > 0 && (
+							<p class="prose mt-3">
+								{position.supervisors.length > 1 ? 'Supervisors' : 'Supervisor'}: <Fragment set:html={peopleHtml(position.supervisors)} />
+							</p>
+						)}
+						<ul class="prose mt-3">
+							{position.points.map((point) => (
+								<li set:html={point} />
+							))}
+						</ul>
 					</div>
 				))}
 			</div>
@@ -265,30 +283,19 @@ const skills = [
 		<hr class="border-rule dark:border-rule-dark" />
 
 		<!-- ── 3. Projects & Achievements ── -->
-		<section class="py-12">
-			<h2 class="font-display text-2xl text-ink-900 dark:text-ink-100 mb-8">
-				<span class="text-ink-400 dark:text-ink-300 mr-2">3.</span>Projects &amp; Achievements
-			</h2>
-			<div class="space-y-8">
+		<section class="py-10">
+			<h2 class="section-title">Projects &amp; Achievements</h2>
+			<div class="space-y-10">
 				{projects.map((project) => (
 					<div>
-						<div class="flex items-baseline justify-between gap-4 mb-1">
-							<h3 class="font-display text-xl text-ink-900 dark:text-ink-100">{project.title}</h3>
-							<span class="text-xs text-ink-400 dark:text-ink-300 whitespace-nowrap">{project.year}</span>
+						<p class="meta">{project.year}</p>
+						<div class="mt-1 flex items-center gap-3">
+							{project.mark && <Mark src={project.mark} label={project.title} />}
+							<h3 class="entry-title">{project.title}</h3>
 						</div>
-						<p class="text-xs tracking-[0.12em] uppercase text-ink-400 dark:text-ink-300 mb-2">{project.stack}</p>
-						<p class="text-sm text-ink-500 dark:text-ink-300 leading-relaxed">{project.description}</p>
-						{(project.link || project.externalLink) && (
-							<p class="mt-2 text-sm">
-								{project.link && (
-									<a href={project.link.href} {...(project.link.href.startsWith('http') ? { target: '_blank', rel: 'noopener noreferrer' } : {})} class="text-accent-600 dark:text-accent-300 hover:text-accent-700 dark:hover:text-accent-200 transition-colors">{project.link.label}<Icon name={project.link.href.startsWith('http') ? 'arrow-up-right' : 'arrow-right'} class="ml-[0.2em]" /></a>
-								)}
-								{project.link && project.externalLink && <span class="text-ink-400 dark:text-ink-300 mx-2">·</span>}
-								{project.externalLink && (
-									<a href={project.externalLink.href} target="_blank" rel="noopener noreferrer" class="text-accent-600 dark:text-accent-300 hover:text-accent-700 dark:hover:text-accent-200 transition-colors">{project.externalLink.label}<Icon name="arrow-up-right" class="ml-[0.2em]" /></a>
-								)}
-							</p>
-						)}
+						<p class="meta mt-1">{project.stack}</p>
+						<p class="prose mt-3">{project.description}</p>
+						<DocLinks links={project.links} />
 					</div>
 				))}
 			</div>
@@ -297,16 +304,11 @@ const skills = [
 		<hr class="border-rule dark:border-rule-dark" />
 
 		<!-- ── 4. Technical Skills ── -->
-		<section class="py-12">
-			<h2 class="font-display text-2xl text-ink-900 dark:text-ink-100 mb-8">
-				<span class="text-ink-400 dark:text-ink-300 mr-2">4.</span>Technical Skills
-			</h2>
-			<div class="space-y-4">
+		<section class="py-10">
+			<h2 class="section-title">Technical Skills</h2>
+			<div class="prose">
 				{skills.map(({ label, value }) => (
-					<div class="grid grid-cols-[130px_1fr] gap-4 items-baseline">
-						<span class="text-xs tracking-[0.12em] uppercase text-ink-400 dark:text-ink-300">{label}</span>
-						<span class="text-sm text-ink-700 dark:text-ink-200">{value}</span>
-					</div>
+					<p><strong>{label}.</strong> {value}</p>
 				))}
 			</div>
 		</section>

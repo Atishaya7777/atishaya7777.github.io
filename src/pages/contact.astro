@@ -30,64 +30,49 @@ const topics = [
 ---
 
 <Layout title="Contact — Atishaya Maharjan" description="Get in touch with Atishaya Maharjan for research collaborations, academic enquiries, or software engineering discussions.">
-	<div class="max-w-3xl mx-auto px-6">
+	<div class="reading">
 
-		<!-- Page header -->
-		<header class="pt-20 pb-12 text-center">
-			<h1 class="font-display font-medium text-4xl sm:text-5xl text-ink-900 dark:text-ink-100 mb-4">Contact</h1>
-			<p class="text-base text-ink-500 dark:text-ink-300 max-w-xl mx-auto leading-relaxed">
+		<header class="pt-16 pb-10 text-center">
+			<h1 class="page-title">Contact</h1>
+			<p class="dek mt-4">
 				For research collaborations, academic enquiries, or to say hello — email is the best way to reach me.
 			</p>
 		</header>
 
-		<hr class="border-t-4 border-double border-ink-900 dark:border-ink-100" />
+		<hr class="border-rule dark:border-rule-dark" />
 
-		<!-- ── 1. Email ── -->
-		<section class="py-12">
-			<h2 class="font-display text-2xl text-ink-900 dark:text-ink-100 mb-6">
-				<span class="text-ink-400 dark:text-ink-300 mr-2">1.</span>Email
-			</h2>
-			<a
-				href="mailto:atishaya7777@gmail.com"
-				class="font-display text-xl text-accent-600 dark:text-accent-300 hover:text-accent-700 dark:hover:text-accent-200 transition-colors"
-			>
-				atishaya7777@gmail.com
-			</a>
-			<p class="text-sm text-ink-500 dark:text-ink-300 mt-3 leading-relaxed max-w-lg">
+		<section class="py-10">
+			<h2 class="section-title">Email</h2>
+			<p class="prose">
+				<a href="mailto:atishaya7777@gmail.com">atishaya7777@gmail.com</a>
+			</p>
+			<p class="prose mt-3">
 				I try to reply within a few days. If you're reaching out about research or a collaboration, please include a brief description of what you have in mind.
 			</p>
 		</section>
 
 		<hr class="border-rule dark:border-rule-dark" />
 
-		<!-- ── 2. Elsewhere ── -->
-		<section class="py-12">
-			<h2 class="font-display text-2xl text-ink-900 dark:text-ink-100 mb-8">
-				<span class="text-ink-400 dark:text-ink-300 mr-2">2.</span>Elsewhere
-			</h2>
-			<div class="space-y-4">
+		<section class="py-10">
+			<h2 class="section-title">Elsewhere</h2>
+			<div class="space-y-6">
 				{links.map((link) => (
-					<div class="grid grid-cols-[100px_1fr] gap-4 items-baseline">
-						<span class="text-xs tracking-[0.12em] uppercase text-ink-400 dark:text-ink-300">{link.label}</span>
-						<a href={link.url} target="_blank" rel="noopener noreferrer" class="text-sm text-accent-600 dark:text-accent-300 hover:text-accent-700 dark:hover:text-accent-200 transition-colors">
-							{link.text}<Icon name="arrow-up-right" class="ml-[0.2em]" />
-						</a>
-					</div>
+					<p class="prose">
+						<span class="meta block">{link.label}</span>
+						<a href={link.url} target="_blank" rel="noopener noreferrer">{link.text}<Icon name="arrow-up-right" class="ml-[0.2em]" /></a>
+					</p>
 				))}
 			</div>
 		</section>
 
 		<hr class="border-rule dark:border-rule-dark" />
 
-		<!-- ── 3. Topics ── -->
-		<section class="py-12">
-			<h2 class="font-display text-2xl text-ink-900 dark:text-ink-100 mb-8">
-				<span class="text-ink-400 dark:text-ink-300 mr-2">3.</span>I enjoy talking about
-			</h2>
-			<div class="space-y-5 text-[15px] leading-[1.8]">
+		<section class="py-10">
+			<h2 class="section-title">I enjoy talking about</h2>
+			<div class="prose">
 				{topics.map((topic) => (
 					<p>
-						<strong class="font-semibold text-ink-900 dark:text-ink-100">{topic.title}.</strong>
+						<strong>{topic.title}.</strong>
 						{' '}{topic.description}
 					</p>
 				))}

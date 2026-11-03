@@ -1,0 +1,5539 @@
+{
+  "schemaVersion": 1,
+  "runId": "pilot-review",
+  "startedAt": "2026-10-29T22:53:56.146Z",
+  "completedAt": "2026-10-30T01:01:43.570Z",
+  "status": "partial",
+  "failures": [],
+  "changes": [
+    {
+      "id": "alberta-j-nelson-amaral",
+      "before": {
+        "id": "alberta-j-nelson-amaral",
+        "name": "J Nelson Amaral",
+        "sortName": "Amaral, J Nelson",
+        "universityId": "alberta",
+        "department": "Department of Computing Science",
+        "disciplines": [
+          "cs"
+        ],
+        "interests": [],
+        "links": [
+          {
+            "kind": "university",
+            "url": "https://apps.ualberta.ca/directory/search/department/360300",
+            "label": "Institutional faculty roster"
+          },
+          {
+            "kind": "university",
+            "url": "https://apps.ualberta.ca/directory/person/jamaral",
+            "label": "Original profile"
+          }
+        ],
+        "identityEvidence": {
+          "url": "https://apps.ualberta.ca/directory/search/department/360300",
+          "quote": "Amaral, J Nelson",
+          "checkedAt": "2026-10-29T22:47:36.269Z",
+          "sourceDate": null
+        },
+        "recruitment": [],
+        "funding": [],
+        "applicationInstructions": null,
+        "conflicts": [],
+        "portrait": null
+      },
+      "after": {
+        "id": "alberta-j-nelson-amaral",
+        "name": "J Nelson Amaral",
+        "sortName": "Amaral, J Nelson",
+        "universityId": "alberta",
+        "department": "Department of Computing Science",
+        "disciplines": [
+          "cs"
+        ],
+        "interests": [
+          "Compiler Optimization",
+          "High Performance Computing",
+          "Software Systems"
+        ],
+        "links": [
+          {
+            "kind": "university",
+            "url": "https://apps.ualberta.ca/directory/search/department/360300",
+            "label": "Institutional faculty roster"
+          },
+          {
+            "kind": "university",
+            "url": "https://apps.ualberta.ca/directory/person/jamaral",
+            "label": "Original profile"
+          }
+        ],
+        "identityEvidence": {
+          "url": "https://apps.ualberta.ca/directory/search/department/360300",
+          "quote": "Amaral, J Nelson",
+          "checkedAt": "2026-10-29T22:57:16.081Z",
+          "sourceDate": null
+        },
+        "recruitment": [],
+        "funding": [],
+        "applicationInstructions": null,
+        "conflicts": [],
+        "portrait": null
+      }
+    },
+    {
+      "id": "manitoba-parimala-thulasiraman",
+      "before": {
+        "id": "manitoba-parimala-thulasiraman",
+        "name": "Parimala Thulasiraman",
+        "sortName": "Thulasiraman, Parimala Thulasiraman",
+        "universityId": "manitoba",
+        "department": "Department of Computer Science",
+        "disciplines": [
+          "cs"
+        ],
+        "interests": [],
+        "links": [
+          {
+            "kind": "university",
+            "url": "https://www.umanitoba.ca/science/directory/computer-science",
+            "label": "Institutional faculty roster"
+          },
+          {
+            "kind": "university",
+            "url": "https://www.umanitoba.ca/science/directory/computer-science/parimala-thulasiraman",
+            "label": "Original profile"
+          }
+        ],
+        "identityEvidence": {
+          "url": "https://www.umanitoba.ca/science/directory/computer-science",
+          "quote": "Parimala Thulasiraman",
+          "checkedAt": "2026-10-29T22:47:36.142Z",
+          "sourceDate": null
+        },
+        "recruitment": [],
+        "funding": [],
+        "applicationInstructions": null,
+        "conflicts": [],
+        "portrait": null
+      },
+      "after": {
+        "id": "manitoba-parimala-thulasiraman",
+        "name": "Parimala Thulasiraman",
+        "sortName": "Thulasiraman, Parimala Thulasiraman",
+        "universityId": "manitoba",
+        "department": "Department of Computer Science",
+        "disciplines": [
+          "cs"
+        ],
+        "interests": [
+          "High-performance computing",
+          "Graph analytics",
+          "Network science",
+          "Evolutionary computation",
+          "Bio-inspired computation",
+          "Machine learning",
+          "Algorithmic optimization",
+          "Parallel and heterogeneous architectures",
+          "Distributed computing for dynamic networks",
+          "Quantum algorithms"
+        ],
+        "links": [
+          {
+            "kind": "university",
+            "url": "https://www.umanitoba.ca/science/directory/computer-science",
+            "label": "Institutional faculty roster"
+          },
+          {
+            "kind": "university",
+            "url": "https://www.umanitoba.ca/science/directory/computer-science/parimala-thulasiraman",
+            "label": "Original profile"
+          },
+          {
+            "kind": "personal",
+            "url": "https://home.cs.umanitoba.ca/~thulasir/",
+            "label": "Personal homepage"
+          },
+          {
+            "kind": "lab",
+            "url": "https://home.cs.umanitoba.ca/~thulasir/researchlab.html",
+            "label": "IDEAS Lab"
+          }
+        ],
+        "identityEvidence": {
+          "url": "https://www.umanitoba.ca/science/directory/computer-science",
+          "quote": "Parimala Thulasiraman",
+          "checkedAt": "2026-10-29T22:55:57.912Z",
+          "sourceDate": null
+        },
+        "recruitment": [
+          {
+            "status": "invitation",
+            "degree": "unspecified",
+            "intake": null,
+            "validUntil": null,
+            "summary": "General invitation to join the parallel evolutionary/bio-inspired computing lab; no degree or specific opening stated.",
+            "evidence": {
+              "url": "https://home.cs.umanitoba.ca/~thulasir/RESEARCH/parallel.html",
+              "quote": "If you are interested in parallel or evolutionary/bio-inspired computing, you must consider joining this lab.",
+              "checkedAt": "2026-10-29T22:56:01.475Z",
+              "sourceDate": null
+            }
+          },
+          {
+            "status": "invitation",
+            "degree": "unspecified",
+            "intake": null,
+            "validUntil": null,
+            "summary": "General invitation to join the distributed evolutionary/bio-inspired machine learning computing lab; no degree or specific opening stated.",
+            "evidence": {
+              "url": "https://home.cs.umanitoba.ca/~thulasir/RESEARCH/distributed.html",
+              "quote": "If you are interested in distributed evolutionary/bio-inpired machine learning computing lab, you must consider joining this lab.",
+              "checkedAt": "2026-10-29T22:56:02.672Z",
+              "sourceDate": null
+            }
+          },
+          {
+            "status": "invitation",
+            "degree": "unspecified",
+            "intake": null,
+            "validUntil": null,
+            "summary": "General invitation to join the quantum computing lab on a page listing undergraduate students; no graduate opening stated.",
+            "evidence": {
+              "url": "https://home.cs.umanitoba.ca/~thulasir/RESEARCH/quantum.html",
+              "quote": "If you are interested in quantum computing, consider joining the lab.",
+              "checkedAt": "2026-10-29T22:56:03.870Z",
+              "sourceDate": null
+            }
+          }
+        ],
+        "funding": [],
+        "applicationInstructions": null,
+        "conflicts": [],
+        "portrait": null
+      }
+    },
+    {
+      "id": "mcgill-david-adelani",
+      "before": {
+        "id": "mcgill-david-adelani",
+        "name": "David Adelani",
+        "sortName": "Adelani, David Adelani",
+        "universityId": "mcgill",
+        "department": "School of Computer Science",
+        "disciplines": [
+          "cs"
+        ],
+        "interests": [
+          "Natural Language Processing",
+          "Machine Learning",
+          "Speech processing"
+        ],
+        "links": [
+          {
+            "kind": "university",
+            "url": "https://www.cs.mcgill.ca/people/faculty/",
+            "label": "Institutional faculty roster"
+          },
+          {
+            "kind": "personal",
+            "url": "https://dadelani.github.io/",
+            "label": "Original profile"
+          }
+        ],
+        "identityEvidence": {
+          "url": "https://www.cs.mcgill.ca/people/faculty/",
+          "quote": "David Adelani",
+          "checkedAt": "2026-10-29T22:47:36.240Z",
+          "sourceDate": null
+        },
+        "recruitment": [],
+        "funding": [],
+        "applicationInstructions": null,
+        "conflicts": [],
+        "portrait": null
+      },
+      "after": {
+        "id": "mcgill-david-adelani",
+        "name": "David Adelani",
+        "sortName": "Adelani, David Adelani",
+        "universityId": "mcgill",
+        "department": "School of Computer Science",
+        "disciplines": [
+          "cs"
+        ],
+        "interests": [
+          "Natural Language Processing",
+          "Machine Learning",
+          "Speech processing"
+        ],
+        "links": [
+          {
+            "kind": "university",
+            "url": "https://www.cs.mcgill.ca/people/faculty/",
+            "label": "Institutional faculty roster"
+          },
+          {
+            "kind": "personal",
+            "url": "https://dadelani.github.io/",
+            "label": "Original profile"
+          }
+        ],
+        "identityEvidence": {
+          "url": "https://www.cs.mcgill.ca/people/faculty/",
+          "quote": "David Adelani",
+          "checkedAt": "2026-10-29T22:56:58.135Z",
+          "sourceDate": null
+        },
+        "recruitment": [
+          {
+            "status": "invitation",
+            "degree": "phd",
+            "intake": null,
+            "validUntil": null,
+            "summary": "Invites PhD applications through McGill Computer Science and Mila, naming Prof. Adelani as a potential supervisor. A strong NLP, ML or speech background is a plus.",
+            "evidence": {
+              "url": "https://dadelani.github.io/join.html",
+              "quote": "PhD students Apply to the School of Computer Science at McGill and to Mila, and mention Prof. Adelani as a potential supervisor. Strong background in NLP, ML or speech is a plus.",
+              "checkedAt": "2026-10-29T22:56:59.518Z",
+              "sourceDate": null
+            }
+          },
+          {
+            "status": "invitation",
+            "degree": "masters",
+            "intake": null,
+            "validUntil": null,
+            "summary": "Encourages McGill and Mila MSc applicants interested in multilingual NLP, low-resource languages or speech to reach out.",
+            "evidence": {
+              "url": "https://dadelani.github.io/join.html",
+              "quote": "Masters students McGill and Mila MSc applicants interested in multilingual NLP, low-resource languages or speech are encouraged to reach out.",
+              "checkedAt": "2026-10-29T22:56:59.518Z",
+              "sourceDate": null
+            }
+          }
+        ],
+        "funding": [],
+        "applicationInstructions": "MSc/PhD applicants should apply through Mila's request for supervision and the McGill portal. The homepage says email is unnecessary except for application-process questions. The join page asks PhD applicants to mention Prof. Adelani as a potential supervisor and encourages MSc applicants to reach out. Before emailing, read recent papers, describe the languages or problems of interest, and attach a CV and brief description of relevant experience.",
+        "conflicts": [
+          "Graduate contact guidance differs: the homepage says \"No need to email except for questions on the application process\", while the join page says MSc applicants \"are encouraged to reach out.\""
+        ],
+        "portrait": null
+      }
+    },
+    {
+      "id": "toronto-ishtiaque-ahmed",
+      "before": {
+        "id": "toronto-ishtiaque-ahmed",
+        "name": "Ishtiaque Ahmed",
+        "sortName": "Ahmed, Ishtiaque Ahmed",
+        "universityId": "toronto",
+        "department": "Department of Computer Science",
+        "disciplines": [
+          "cs"
+        ],
+        "interests": [
+          "human-computer interaction, ICTD Research Interests: computing for marginalized communities, critical computing, social justice, sustainability"
+        ],
+        "links": [
+          {
+            "kind": "university",
+            "url": "https://web.cs.toronto.edu/people/faculty-directory",
+            "label": "Institutional faculty roster"
+          },
+          {
+            "kind": "personal",
+            "url": "https://www.ishtiaque.net/",
+            "label": "Original profile"
+          }
+        ],
+        "identityEvidence": {
+          "url": "https://web.cs.toronto.edu/people/faculty-directory",
+          "quote": "Ishtiaque Ahmed",
+          "checkedAt": "2026-10-29T22:47:36.235Z",
+          "sourceDate": null
+        },
+        "recruitment": [],
+        "funding": [],
+        "applicationInstructions": null,
+        "conflicts": [],
+        "portrait": null
+      },
+      "after": {
+        "id": "toronto-ishtiaque-ahmed",
+        "name": "Ishtiaque Ahmed",
+        "sortName": "Ahmed, Ishtiaque Ahmed",
+        "universityId": "toronto",
+        "department": "Department of Computer Science",
+        "disciplines": [
+          "cs"
+        ],
+        "interests": [
+          "human-computer interaction",
+          "ICTD",
+          "computing for marginalized communities",
+          "critical computing",
+          "social justice",
+          "sustainability",
+          "AI Safety",
+          "AI Governance",
+          "AI Policy",
+          "Ethical and Responsible AI design",
+          "Human-AI Interaction"
+        ],
+        "links": [
+          {
+            "kind": "university",
+            "url": "https://web.cs.toronto.edu/people/faculty-directory",
+            "label": "Institutional faculty roster"
+          },
+          {
+            "kind": "personal",
+            "url": "https://www.ishtiaque.net/",
+            "label": "Original profile"
+          },
+          {
+            "kind": "lab",
+            "url": "https://www.dgp.toronto.edu/",
+            "label": "DGP Lab"
+          }
+        ],
+        "identityEvidence": {
+          "url": "https://web.cs.toronto.edu/people/faculty-directory",
+          "quote": "Ishtiaque Ahmed",
+          "checkedAt": "2026-10-29T22:56:49.095Z",
+          "sourceDate": null
+        },
+        "recruitment": [],
+        "funding": [],
+        "applicationInstructions": null,
+        "conflicts": [],
+        "portrait": null
+      }
+    },
+    {
+      "id": "ubc-kelsey-allen",
+      "before": {
+        "id": "ubc-kelsey-allen",
+        "name": "Kelsey Allen",
+        "sortName": "Allen, Kelsey Allen",
+        "universityId": "ubc",
+        "department": "Department of Computer Science",
+        "disciplines": [
+          "cs"
+        ],
+        "interests": [
+          "Artificial Intelligence & Machine Learning",
+          "Visual Computing",
+          "Robotics",
+          "Human‐AI Interaction"
+        ],
+        "links": [
+          {
+            "kind": "university",
+            "url": "https://www.cs.ubc.ca/people/faculty",
+            "label": "Institutional faculty roster"
+          },
+          {
+            "kind": "university",
+            "url": "https://www.cs.ubc.ca/people/kelsey-allen",
+            "label": "Original profile"
+          }
+        ],
+        "identityEvidence": {
+          "url": "https://www.cs.ubc.ca/people/faculty",
+          "quote": "Kelsey Allen",
+          "checkedAt": "2026-10-29T22:47:36.205Z",
+          "sourceDate": null
+        },
+        "recruitment": [],
+        "funding": [],
+        "applicationInstructions": null,
+        "conflicts": [],
+        "portrait": null
+      },
+      "after": {
+        "id": "ubc-kelsey-allen",
+        "name": "Kelsey Allen",
+        "sortName": "Allen, Kelsey Allen",
+        "universityId": "ubc",
+        "department": "Department of Computer Science",
+        "disciplines": [
+          "cs"
+        ],
+        "interests": [
+          "Artificial Intelligence & Machine Learning",
+          "Visual Computing",
+          "Robotics",
+          "Human‐AI Interaction"
+        ],
+        "links": [
+          {
+            "kind": "university",
+            "url": "https://www.cs.ubc.ca/people/faculty",
+            "label": "Institutional faculty roster"
+          },
+          {
+            "kind": "university",
+            "url": "https://www.cs.ubc.ca/people/kelsey-allen",
+            "label": "Original profile"
+          },
+          {
+            "kind": "personal",
+            "url": "https://k-r-allen.github.io/",
+            "label": "Personal Page"
+          }
+        ],
+        "identityEvidence": {
+          "url": "https://www.cs.ubc.ca/people/faculty",
+          "quote": "Kelsey Allen",
+          "checkedAt": "2026-10-29T22:56:33.954Z",
+          "sourceDate": null
+        },
+        "recruitment": [],
+        "funding": [],
+        "applicationInstructions": null,
+        "conflicts": [],
+        "portrait": null
+      }
+    },
+    {
+      "id": "waterloo-yousra-aafer",
+      "before": {
+        "id": "waterloo-yousra-aafer",
+        "name": "Yousra Aafer",
+        "sortName": "Aafer, Yousra Aafer",
+        "universityId": "waterloo",
+        "department": "Cheriton School of Computer Science",
+        "disciplines": [
+          "cs"
+        ],
+        "interests": [],
+        "links": [
+          {
+            "kind": "university",
+            "url": "https://uwaterloo.ca/computer-science/contacts?group%5B68%5D=68&title=",
+            "label": "Institutional faculty roster"
+          },
+          {
+            "kind": "university",
+            "url": "https://uwaterloo.ca/computer-science/about/people/yaafer",
+            "label": "Original profile"
+          }
+        ],
+        "identityEvidence": {
+          "url": "https://uwaterloo.ca/computer-science/contacts?group%5B68%5D=68&title=",
+          "quote": "Yousra Aafer",
+          "checkedAt": "2026-10-29T22:47:36.172Z",
+          "sourceDate": null
+        },
+        "recruitment": [],
+        "funding": [],
+        "applicationInstructions": null,
+        "conflicts": [],
+        "portrait": null
+      },
+      "after": {
+        "id": "waterloo-yousra-aafer",
+        "name": "Yousra Aafer",
+        "sortName": "Aafer, Yousra Aafer",
+        "universityId": "waterloo",
+        "department": "Cheriton School of Computer Science",
+        "disciplines": [
+          "cs"
+        ],
+        "interests": [
+          "Mobile and smart device security",
+          "System and software security",
+          "Software engineering"
+        ],
+        "links": [
+          {
+            "kind": "university",
+            "url": "https://uwaterloo.ca/computer-science/contacts?group%5B68%5D=68&title=",
+            "label": "Institutional faculty roster"
+          },
+          {
+            "kind": "university",
+            "url": "https://uwaterloo.ca/computer-science/about/people/yaafer",
+            "label": "Original profile"
+          },
+          {
+            "kind": "personal",
+            "url": "https://cs.uwaterloo.ca/~yaafer/",
+            "label": "Personal webpage"
+          },
+          {
+            "kind": "lab",
+            "url": "https://crysp.uwaterloo.ca/",
+            "label": "Cryptography, Security, and Privacy (CrySP) research group"
+          }
+        ],
+        "identityEvidence": {
+          "url": "https://uwaterloo.ca/computer-science/contacts?group%5B68%5D=68&title=",
+          "quote": "Yousra Aafer",
+          "checkedAt": "2026-10-29T22:56:16.818Z",
+          "sourceDate": null
+        },
+        "recruitment": [],
+        "funding": [],
+        "applicationInstructions": null,
+        "conflicts": [],
+        "portrait": null
+      }
+    }
+  ],
+  "universities": [
+    {
+      "schemaVersion": 1,
+      "university": {
+        "id": "alberta",
+        "name": "University of Alberta",
+        "province": "Alberta"
+      },
+      "coverage": "Partial pilot: selected research faculty from the Department of Computing Science and Department of Mathematical and Statistical Sciences. Identity and affiliation are sourced from institutional rosters; graduate recruitment and funding remain unknown unless separately supported. Individual supervision eligibility and departmental completeness have not been established.",
+      "professors": [
+        {
+          "id": "alberta-j-nelson-amaral",
+          "name": "J Nelson Amaral",
+          "sortName": "Amaral, J Nelson",
+          "universityId": "alberta",
+          "department": "Department of Computing Science",
+          "disciplines": [
+            "cs"
+          ],
+          "interests": [
+            "Compiler Optimization",
+            "High Performance Computing",
+            "Software Systems"
+          ],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://apps.ualberta.ca/directory/search/department/360300",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "https://apps.ualberta.ca/directory/person/jamaral",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://apps.ualberta.ca/directory/search/department/360300",
+            "quote": "Amaral, J Nelson",
+            "checkedAt": "2026-10-29T22:57:16.081Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "alberta-omid-ardakanian",
+          "name": "Omid Ardakanian",
+          "sortName": "Ardakanian, Omid",
+          "universityId": "alberta",
+          "department": "Department of Computing Science",
+          "disciplines": [
+            "cs"
+          ],
+          "interests": [],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://apps.ualberta.ca/directory/search/department/360300",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "https://apps.ualberta.ca/directory/person/oardakan",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://apps.ualberta.ca/directory/search/department/360300",
+            "quote": "Ardakanian, Omid",
+            "checkedAt": "2026-10-29T22:47:36.269Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "alberta-denilson-barbosa",
+          "name": "Denilson Barbosa",
+          "sortName": "Barbosa, Denilson",
+          "universityId": "alberta",
+          "department": "Department of Computing Science",
+          "disciplines": [
+            "cs"
+          ],
+          "interests": [],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://apps.ualberta.ca/directory/search/department/360300",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "https://apps.ualberta.ca/directory/person/denilson",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://apps.ualberta.ca/directory/search/department/360300",
+            "quote": "Barbosa, Denilson",
+            "checkedAt": "2026-10-29T22:47:36.269Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "alberta-anup-basu",
+          "name": "Anup Basu",
+          "sortName": "Basu, Anup",
+          "universityId": "alberta",
+          "department": "Department of Computing Science",
+          "disciplines": [
+            "cs"
+          ],
+          "interests": [],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://apps.ualberta.ca/directory/search/department/360300",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "https://apps.ualberta.ca/directory/person/basu",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://apps.ualberta.ca/directory/search/department/360300",
+            "quote": "Basu, Anup",
+            "checkedAt": "2026-10-29T22:47:36.269Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "alberta-michael-bowling",
+          "name": "Michael Bowling",
+          "sortName": "Bowling, Michael",
+          "universityId": "alberta",
+          "department": "Department of Computing Science",
+          "disciplines": [
+            "cs"
+          ],
+          "interests": [],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://apps.ualberta.ca/directory/search/department/360300",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "https://apps.ualberta.ca/directory/person/mbowling",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://apps.ualberta.ca/directory/search/department/360300",
+            "quote": "Bowling, Michael",
+            "checkedAt": "2026-10-29T22:47:36.269Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "alberta-vadim-bulitko",
+          "name": "Vadim Bulitko",
+          "sortName": "Bulitko, Vadim",
+          "universityId": "alberta",
+          "department": "Department of Computing Science",
+          "disciplines": [
+            "cs"
+          ],
+          "interests": [],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://apps.ualberta.ca/directory/search/department/360300",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "https://apps.ualberta.ca/directory/person/bulitko",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://apps.ualberta.ca/directory/search/department/360300",
+            "quote": "Bulitko, Vadim",
+            "checkedAt": "2026-10-29T22:47:36.269Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "alberta-marlos-c-machado",
+          "name": "Marlos C. Machado",
+          "sortName": "C. Machado, Marlos",
+          "universityId": "alberta",
+          "department": "Department of Computing Science",
+          "disciplines": [
+            "cs"
+          ],
+          "interests": [],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://apps.ualberta.ca/directory/search/department/360300",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "https://apps.ualberta.ca/directory/person/machado",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://apps.ualberta.ca/directory/search/department/360300",
+            "quote": "C. Machado, Marlos",
+            "checkedAt": "2026-10-29T22:47:36.269Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "alberta-jocelyn-qiaochu-chen",
+          "name": "Jocelyn Qiaochu Chen",
+          "sortName": "Chen, Jocelyn Qiaochu",
+          "universityId": "alberta",
+          "department": "Department of Computing Science",
+          "disciplines": [
+            "cs"
+          ],
+          "interests": [],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://apps.ualberta.ca/directory/search/department/360300",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "https://apps.ualberta.ca/directory/person/qiaochu8",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://apps.ualberta.ca/directory/search/department/360300",
+            "quote": "Chen, Jocelyn Qiaochu",
+            "checkedAt": "2026-10-29T22:47:36.269Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "alberta-euijin-choo",
+          "name": "Euijin Choo",
+          "sortName": "Choo, Euijin",
+          "universityId": "alberta",
+          "department": "Department of Computing Science",
+          "disciplines": [
+            "cs"
+          ],
+          "interests": [],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://apps.ualberta.ca/directory/search/department/360300",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "https://apps.ualberta.ca/directory/person/euijin",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://apps.ualberta.ca/directory/search/department/360300",
+            "quote": "Choo, Euijin",
+            "checkedAt": "2026-10-29T22:47:36.269Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "alberta-carrie-demmans-epp",
+          "name": "Carrie Demmans Epp",
+          "sortName": "Demmans Epp, Carrie",
+          "universityId": "alberta",
+          "department": "Department of Computing Science",
+          "disciplines": [
+            "cs"
+          ],
+          "interests": [],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://apps.ualberta.ca/directory/search/department/360300",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "https://apps.ualberta.ca/directory/person/demmanse",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://apps.ualberta.ca/directory/search/department/360300",
+            "quote": "Demmans Epp, Carrie",
+            "checkedAt": "2026-10-29T22:47:36.269Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "alberta-ehab-elmallah",
+          "name": "Ehab Elmallah",
+          "sortName": "Elmallah, Ehab",
+          "universityId": "alberta",
+          "department": "Department of Computing Science",
+          "disciplines": [
+            "cs"
+          ],
+          "interests": [],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://apps.ualberta.ca/directory/search/department/360300",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "https://apps.ualberta.ca/directory/person/elmallah",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://apps.ualberta.ca/directory/search/department/360300",
+            "quote": "Elmallah, Ehab",
+            "checkedAt": "2026-10-29T22:47:36.269Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "alberta-zachary-friggstad",
+          "name": "Zachary Friggstad",
+          "sortName": "Friggstad, Zachary",
+          "universityId": "alberta",
+          "department": "Department of Computing Science",
+          "disciplines": [
+            "cs"
+          ],
+          "interests": [],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://apps.ualberta.ca/directory/search/department/360300",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "https://apps.ualberta.ca/directory/person/zacharyf",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://apps.ualberta.ca/directory/search/department/360300",
+            "quote": "Friggstad, Zachary",
+            "checkedAt": "2026-10-29T22:47:36.269Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "alberta-arno-berger",
+          "name": "Arno Berger",
+          "sortName": "Berger, Arno",
+          "universityId": "alberta",
+          "department": "Department of Mathematical and Statistical Sciences",
+          "disciplines": [
+            "math"
+          ],
+          "interests": [],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://apps.ualberta.ca/directory/search/department/360500",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "https://apps.ualberta.ca/directory/person/berger",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://apps.ualberta.ca/directory/search/department/360500",
+            "quote": "Berger, Arno",
+            "checkedAt": "2026-10-29T22:47:36.283Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "alberta-vincent-bouchard",
+          "name": "Vincent Bouchard",
+          "sortName": "Bouchard, Vincent",
+          "universityId": "alberta",
+          "department": "Department of Mathematical and Statistical Sciences",
+          "disciplines": [
+            "math"
+          ],
+          "interests": [],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://apps.ualberta.ca/directory/search/department/360500",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "https://apps.ualberta.ca/directory/person/vbouchar",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://apps.ualberta.ca/directory/search/department/360500",
+            "quote": "Bouchard, Vincent",
+            "checkedAt": "2026-10-29T22:47:36.283Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "alberta-xi-chen",
+          "name": "Xi Chen",
+          "sortName": "Chen, Xi",
+          "universityId": "alberta",
+          "department": "Department of Mathematical and Statistical Sciences",
+          "disciplines": [
+            "math"
+          ],
+          "interests": [],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://apps.ualberta.ca/directory/search/department/360500",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "https://apps.ualberta.ca/directory/person/xic",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://apps.ualberta.ca/directory/search/department/360500",
+            "quote": "Chen, Xi",
+            "checkedAt": "2026-10-29T22:47:36.283Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "alberta-vladimir-chernousov",
+          "name": "Vladimir Chernousov",
+          "sortName": "Chernousov, Vladimir",
+          "universityId": "alberta",
+          "department": "Department of Mathematical and Statistical Sciences",
+          "disciplines": [
+            "math"
+          ],
+          "interests": [],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://apps.ualberta.ca/directory/search/department/360500",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "https://apps.ualberta.ca/directory/person/vladimir",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://apps.ualberta.ca/directory/search/department/360500",
+            "quote": "Chernousov, Vladimir",
+            "checkedAt": "2026-10-29T22:47:36.283Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "alberta-t-choulli",
+          "name": "T Choulli",
+          "sortName": "Choulli, T",
+          "universityId": "alberta",
+          "department": "Department of Mathematical and Statistical Sciences",
+          "disciplines": [
+            "math"
+          ],
+          "interests": [],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://apps.ualberta.ca/directory/search/department/360500",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "https://apps.ualberta.ca/directory/person/tchoulli",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://apps.ualberta.ca/directory/search/department/360500",
+            "quote": "Choulli, T",
+            "checkedAt": "2026-10-29T22:47:36.283Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "alberta-feng-dai",
+          "name": "Feng Dai",
+          "sortName": "Dai, Feng",
+          "universityId": "alberta",
+          "department": "Department of Mathematical and Statistical Sciences",
+          "disciplines": [
+            "math"
+          ],
+          "interests": [],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://apps.ualberta.ca/directory/search/department/360500",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "https://apps.ualberta.ca/directory/person/fdai",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://apps.ualberta.ca/directory/search/department/360500",
+            "quote": "Dai, Feng",
+            "checkedAt": "2026-10-29T22:47:36.283Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "alberta-engel-john-dela-vega",
+          "name": "Engel John Dela Vega",
+          "sortName": "Dela Vega, Engel John",
+          "universityId": "alberta",
+          "department": "Department of Mathematical and Statistical Sciences",
+          "disciplines": [
+            "math"
+          ],
+          "interests": [],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://apps.ualberta.ca/directory/search/department/360500",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "https://apps.ualberta.ca/directory/person/engeljoh",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://apps.ualberta.ca/directory/search/department/360500",
+            "quote": "Dela Vega, Engel John",
+            "checkedAt": "2026-10-29T22:47:36.283Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "alberta-charles-doran",
+          "name": "Charles Doran",
+          "sortName": "Doran, Charles",
+          "universityId": "alberta",
+          "department": "Department of Mathematical and Statistical Sciences",
+          "disciplines": [
+            "math"
+          ],
+          "interests": [],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://apps.ualberta.ca/directory/search/department/360500",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "https://apps.ualberta.ca/directory/person/doran1",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://apps.ualberta.ca/directory/search/department/360500",
+            "quote": "Doran, Charles",
+            "checkedAt": "2026-10-29T22:47:36.283Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "alberta-chris-frei",
+          "name": "Chris Frei",
+          "sortName": "Frei, Chris",
+          "universityId": "alberta",
+          "department": "Department of Mathematical and Statistical Sciences",
+          "disciplines": [
+            "math"
+          ],
+          "interests": [],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://apps.ualberta.ca/directory/search/department/360500",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "https://apps.ualberta.ca/directory/person/cfrei",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://apps.ualberta.ca/directory/search/department/360500",
+            "quote": "Frei, Chris",
+            "checkedAt": "2026-10-29T22:47:36.283Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "alberta-bowen-gang",
+          "name": "Bowen Gang",
+          "sortName": "Gang, Bowen",
+          "universityId": "alberta",
+          "department": "Department of Mathematical and Statistical Sciences",
+          "disciplines": [
+            "math"
+          ],
+          "interests": [],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://apps.ualberta.ca/directory/search/department/360500",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "https://apps.ualberta.ca/directory/person/bgang",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://apps.ualberta.ca/directory/search/department/360500",
+            "quote": "Gang, Bowen",
+            "checkedAt": "2026-10-29T22:47:36.283Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "alberta-terry-gannon",
+          "name": "Terry Gannon",
+          "sortName": "Gannon, Terry",
+          "universityId": "alberta",
+          "department": "Department of Mathematical and Statistical Sciences",
+          "disciplines": [
+            "math"
+          ],
+          "interests": [],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://apps.ualberta.ca/directory/search/department/360500",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "https://apps.ualberta.ca/directory/person/tjgannon",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://apps.ualberta.ca/directory/search/department/360500",
+            "quote": "Gannon, Terry",
+            "checkedAt": "2026-10-29T22:47:36.283Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "alberta-stefan-gille",
+          "name": "Stefan Gille",
+          "sortName": "Gille, Stefan",
+          "universityId": "alberta",
+          "department": "Department of Mathematical and Statistical Sciences",
+          "disciplines": [
+            "math"
+          ],
+          "interests": [],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://apps.ualberta.ca/directory/search/department/360500",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "https://apps.ualberta.ca/directory/person/gille",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://apps.ualberta.ca/directory/search/department/360500",
+            "quote": "Gille, Stefan",
+            "checkedAt": "2026-10-29T22:47:36.283Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "university": {
+        "id": "manitoba",
+        "name": "University of Manitoba",
+        "province": "Manitoba"
+      },
+      "coverage": "Partial pilot: selected research faculty from the Department of Computer Science and Department of Mathematics. Identity and affiliation are sourced from institutional rosters; graduate recruitment and funding remain unknown unless separately supported. Individual supervision eligibility and departmental completeness have not been established.",
+      "professors": [
+        {
+          "id": "manitoba-parimala-thulasiraman",
+          "name": "Parimala Thulasiraman",
+          "sortName": "Thulasiraman, Parimala Thulasiraman",
+          "universityId": "manitoba",
+          "department": "Department of Computer Science",
+          "disciplines": [
+            "cs"
+          ],
+          "interests": [
+            "High-performance computing",
+            "Graph analytics",
+            "Network science",
+            "Evolutionary computation",
+            "Bio-inspired computation",
+            "Machine learning",
+            "Algorithmic optimization",
+            "Parallel and heterogeneous architectures",
+            "Distributed computing for dynamic networks",
+            "Quantum algorithms"
+          ],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://www.umanitoba.ca/science/directory/computer-science",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "https://www.umanitoba.ca/science/directory/computer-science/parimala-thulasiraman",
+              "label": "Original profile"
+            },
+            {
+              "kind": "personal",
+              "url": "https://home.cs.umanitoba.ca/~thulasir/",
+              "label": "Personal homepage"
+            },
+            {
+              "kind": "lab",
+              "url": "https://home.cs.umanitoba.ca/~thulasir/researchlab.html",
+              "label": "IDEAS Lab"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://www.umanitoba.ca/science/directory/computer-science",
+            "quote": "Parimala Thulasiraman",
+            "checkedAt": "2026-10-29T22:55:57.912Z",
+            "sourceDate": null
+          },
+          "recruitment": [
+            {
+              "status": "invitation",
+              "degree": "unspecified",
+              "intake": null,
+              "validUntil": null,
+              "summary": "General invitation to join the parallel evolutionary/bio-inspired computing lab; no degree or specific opening stated.",
+              "evidence": {
+                "url": "https://home.cs.umanitoba.ca/~thulasir/RESEARCH/parallel.html",
+                "quote": "If you are interested in parallel or evolutionary/bio-inspired computing, you must consider joining this lab.",
+                "checkedAt": "2026-10-29T22:56:01.475Z",
+                "sourceDate": null
+              }
+            },
+            {
+              "status": "invitation",
+              "degree": "unspecified",
+              "intake": null,
+              "validUntil": null,
+              "summary": "General invitation to join the distributed evolutionary/bio-inspired machine learning computing lab; no degree or specific opening stated.",
+              "evidence": {
+                "url": "https://home.cs.umanitoba.ca/~thulasir/RESEARCH/distributed.html",
+                "quote": "If you are interested in distributed evolutionary/bio-inpired machine learning computing lab, you must consider joining this lab.",
+                "checkedAt": "2026-10-29T22:56:02.672Z",
+                "sourceDate": null
+              }
+            },
+            {
+              "status": "invitation",
+              "degree": "unspecified",
+              "intake": null,
+              "validUntil": null,
+              "summary": "General invitation to join the quantum computing lab on a page listing undergraduate students; no graduate opening stated.",
+              "evidence": {
+                "url": "https://home.cs.umanitoba.ca/~thulasir/RESEARCH/quantum.html",
+                "quote": "If you are interested in quantum computing, consider joining the lab.",
+                "checkedAt": "2026-10-29T22:56:03.870Z",
+                "sourceDate": null
+              }
+            }
+          ],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "manitoba-ben-li",
+          "name": "Ben Li",
+          "sortName": "Li, Ben Li",
+          "universityId": "manitoba",
+          "department": "Department of Computer Science",
+          "disciplines": [
+            "cs"
+          ],
+          "interests": [],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://www.umanitoba.ca/science/directory/computer-science",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "https://www.umanitoba.ca/science/directory/computer-science/ben-li",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://www.umanitoba.ca/science/directory/computer-science",
+            "quote": "Ben Li",
+            "checkedAt": "2026-10-29T22:47:36.143Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "manitoba-olivier-tremblay-savard",
+          "name": "Olivier Tremblay-Savard",
+          "sortName": "Tremblay-Savard, Olivier Tremblay-Savard",
+          "universityId": "manitoba",
+          "department": "Department of Computer Science",
+          "disciplines": [
+            "cs"
+          ],
+          "interests": [],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://www.umanitoba.ca/science/directory/computer-science",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "https://www.umanitoba.ca/science/node/564",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://www.umanitoba.ca/science/directory/computer-science",
+            "quote": "Olivier Tremblay-Savard",
+            "checkedAt": "2026-10-29T22:47:36.143Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "manitoba-celine-latulipe",
+          "name": "Celine Latulipe",
+          "sortName": "Latulipe, Celine Latulipe",
+          "universityId": "manitoba",
+          "department": "Department of Computer Science",
+          "disciplines": [
+            "cs"
+          ],
+          "interests": [],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://www.umanitoba.ca/science/directory/computer-science",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "https://www.umanitoba.ca/science/directory/computer-science/celine-latulipe",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://www.umanitoba.ca/science/directory/computer-science",
+            "quote": "Celine Latulipe",
+            "checkedAt": "2026-10-29T22:47:36.143Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "manitoba-john-eric-anderson",
+          "name": "John Eric Anderson",
+          "sortName": "Anderson, John Eric Anderson",
+          "universityId": "manitoba",
+          "department": "Department of Computer Science",
+          "disciplines": [
+            "cs"
+          ],
+          "interests": [],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://www.umanitoba.ca/science/directory/computer-science",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "https://www.umanitoba.ca/science/directory/computer-science/john-anderson",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://www.umanitoba.ca/science/directory/computer-science",
+            "quote": "John Eric Anderson",
+            "checkedAt": "2026-10-29T22:47:36.143Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "manitoba-andrea-bunt",
+          "name": "Andrea Bunt",
+          "sortName": "Bunt, Andrea Bunt",
+          "universityId": "manitoba",
+          "department": "Department of Computer Science",
+          "disciplines": [
+            "cs"
+          ],
+          "interests": [],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://www.umanitoba.ca/science/directory/computer-science",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "https://www.umanitoba.ca/science/directory/computer-science/andrea-bunt",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://www.umanitoba.ca/science/directory/computer-science",
+            "quote": "Andrea Bunt",
+            "checkedAt": "2026-10-29T22:47:36.143Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "manitoba-shaiful-chowdhury",
+          "name": "Shaiful Chowdhury",
+          "sortName": "Chowdhury, Shaiful Chowdhury",
+          "universityId": "manitoba",
+          "department": "Department of Computer Science",
+          "disciplines": [
+            "cs"
+          ],
+          "interests": [],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://www.umanitoba.ca/science/directory/computer-science",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "https://www.umanitoba.ca/science/directory/computer-science/shaiful-chowdhury",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://www.umanitoba.ca/science/directory/computer-science",
+            "quote": "Shaiful Chowdhury",
+            "checkedAt": "2026-10-29T22:47:36.143Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "manitoba-stephane-durocher",
+          "name": "Stephane Durocher",
+          "sortName": "Durocher, Stephane Durocher",
+          "universityId": "manitoba",
+          "department": "Department of Computer Science",
+          "disciplines": [
+            "cs"
+          ],
+          "interests": [],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://www.umanitoba.ca/science/directory/computer-science",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "https://www.umanitoba.ca/science/directory/computer-science/stephane-durocher",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://www.umanitoba.ca/science/directory/computer-science",
+            "quote": "Stephane Durocher",
+            "checkedAt": "2026-10-29T22:47:36.143Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "manitoba-houda-elmimouni",
+          "name": "Houda Elmimouni",
+          "sortName": "Elmimouni, Houda Elmimouni",
+          "universityId": "manitoba",
+          "department": "Department of Computer Science",
+          "disciplines": [
+            "cs"
+          ],
+          "interests": [],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://www.umanitoba.ca/science/directory/computer-science",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "https://www.umanitoba.ca/science/node/430",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://www.umanitoba.ca/science/directory/computer-science",
+            "quote": "Houda Elmimouni",
+            "checkedAt": "2026-10-29T22:47:36.143Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "manitoba-david-gerhard",
+          "name": "David Gerhard",
+          "sortName": "Gerhard, David Gerhard",
+          "universityId": "manitoba",
+          "department": "Department of Computer Science",
+          "disciplines": [
+            "cs"
+          ],
+          "interests": [],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://www.umanitoba.ca/science/directory/computer-science",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "https://www.umanitoba.ca/science/directory/computer-science/david-gerhard",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://www.umanitoba.ca/science/directory/computer-science",
+            "quote": "David Gerhard",
+            "checkedAt": "2026-10-29T22:47:36.143Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "manitoba-christopher-henry",
+          "name": "Christopher Henry",
+          "sortName": "Henry, Christopher Henry",
+          "universityId": "manitoba",
+          "department": "Department of Computer Science",
+          "disciplines": [
+            "cs"
+          ],
+          "interests": [],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://www.umanitoba.ca/science/directory/computer-science",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "https://www.umanitoba.ca/science/directory/computer-science/christopher-henry",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://www.umanitoba.ca/science/directory/computer-science",
+            "quote": "Christopher Henry",
+            "checkedAt": "2026-10-29T22:47:36.143Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "manitoba-mengjun-hu",
+          "name": "Mengjun Hu",
+          "sortName": "Hu, Mengjun Hu",
+          "universityId": "manitoba",
+          "department": "Department of Computer Science",
+          "disciplines": [
+            "cs"
+          ],
+          "interests": [],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://www.umanitoba.ca/science/directory/computer-science",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "https://www.umanitoba.ca/science/directory/computer-science/mengjun-hu",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://www.umanitoba.ca/science/directory/computer-science",
+            "quote": "Mengjun Hu",
+            "checkedAt": "2026-10-29T22:47:36.143Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "manitoba-adam-clay",
+          "name": "Adam Clay",
+          "sortName": "Clay, Adam Clay",
+          "universityId": "manitoba",
+          "department": "Department of Mathematics",
+          "disciplines": [
+            "math"
+          ],
+          "interests": [],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://www.umanitoba.ca/science/directory/mathematics",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "https://www.umanitoba.ca/science/directory/mathematics/adam-clay",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://www.umanitoba.ca/science/directory/mathematics",
+            "quote": "Adam Clay",
+            "checkedAt": "2026-10-29T22:47:36.151Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "manitoba-susan-cooper",
+          "name": "Susan Cooper",
+          "sortName": "Cooper, Susan Cooper",
+          "universityId": "manitoba",
+          "department": "Department of Mathematics",
+          "disciplines": [
+            "math"
+          ],
+          "interests": [],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://www.umanitoba.ca/science/directory/mathematics",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "https://www.umanitoba.ca/science/directory/mathematics/susan-cooper",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://www.umanitoba.ca/science/directory/mathematics",
+            "quote": "Susan Cooper",
+            "checkedAt": "2026-10-29T22:47:36.151Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "manitoba-julien-arino",
+          "name": "Julien Arino",
+          "sortName": "Arino, Julien Arino",
+          "universityId": "manitoba",
+          "department": "Department of Mathematics",
+          "disciplines": [
+            "math"
+          ],
+          "interests": [],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://www.umanitoba.ca/science/directory/mathematics",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "https://www.umanitoba.ca/science/directory/mathematics/julien-arino",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://www.umanitoba.ca/science/directory/mathematics",
+            "quote": "Julien Arino",
+            "checkedAt": "2026-10-29T22:47:36.151Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "manitoba-leo-butler",
+          "name": "Leo Butler",
+          "sortName": "Butler, Leo Butler",
+          "universityId": "manitoba",
+          "department": "Department of Mathematics",
+          "disciplines": [
+            "math"
+          ],
+          "interests": [],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://www.umanitoba.ca/science/directory/mathematics",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "https://www.umanitoba.ca/science/directory/mathematics/leo-butler",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://www.umanitoba.ca/science/directory/mathematics",
+            "quote": "Leo Butler",
+            "checkedAt": "2026-10-29T22:47:36.151Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "manitoba-jaydeep-chipalkatti",
+          "name": "Jaydeep Chipalkatti",
+          "sortName": "Chipalkatti, Jaydeep Chipalkatti",
+          "universityId": "manitoba",
+          "department": "Department of Mathematics",
+          "disciplines": [
+            "math"
+          ],
+          "interests": [],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://www.umanitoba.ca/science/directory/mathematics",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "https://www.umanitoba.ca/science/directory/mathematics/jaydeep-chipalkatti",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://www.umanitoba.ca/science/directory/mathematics",
+            "quote": "Jaydeep Chipalkatti",
+            "checkedAt": "2026-10-29T22:47:36.151Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "manitoba-raphael-clouatre",
+          "name": "Raphaël Clouâtre",
+          "sortName": "Clouâtre, Raphaël Clouâtre",
+          "universityId": "manitoba",
+          "department": "Department of Mathematics",
+          "disciplines": [
+            "math"
+          ],
+          "interests": [],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://www.umanitoba.ca/science/directory/mathematics",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "https://www.umanitoba.ca/science/directory/mathematics/raphael-clouatre",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://www.umanitoba.ca/science/directory/mathematics",
+            "quote": "Raphaël Clouâtre",
+            "checkedAt": "2026-10-29T22:47:36.151Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "manitoba-craig-cowan",
+          "name": "Craig Cowan",
+          "sortName": "Cowan, Craig Cowan",
+          "universityId": "manitoba",
+          "department": "Department of Mathematics",
+          "disciplines": [
+            "math"
+          ],
+          "interests": [],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://www.umanitoba.ca/science/directory/mathematics",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "https://www.umanitoba.ca/science/directory/mathematics/craig-cowan",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://www.umanitoba.ca/science/directory/mathematics",
+            "quote": "Craig Cowan",
+            "checkedAt": "2026-10-29T22:47:36.151Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "manitoba-robert-craigen",
+          "name": "Robert Craigen",
+          "sortName": "Craigen, Robert Craigen",
+          "universityId": "manitoba",
+          "department": "Department of Mathematics",
+          "disciplines": [
+            "math"
+          ],
+          "interests": [],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://www.umanitoba.ca/science/directory/mathematics",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "https://www.umanitoba.ca/science/directory/mathematics/robert-craigen",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://www.umanitoba.ca/science/directory/mathematics",
+            "quote": "Robert Craigen",
+            "checkedAt": "2026-10-29T22:47:36.151Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "manitoba-margherita-maria-ferrari",
+          "name": "Margherita Maria Ferrari",
+          "sortName": "Ferrari, Margherita Maria Ferrari",
+          "universityId": "manitoba",
+          "department": "Department of Mathematics",
+          "disciplines": [
+            "math"
+          ],
+          "interests": [],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://www.umanitoba.ca/science/directory/mathematics",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "https://www.umanitoba.ca/science/directory/mathematics/margherita-maria-ferrari",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://www.umanitoba.ca/science/directory/mathematics",
+            "quote": "Margherita Maria Ferrari",
+            "checkedAt": "2026-10-29T22:47:36.151Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "manitoba-karen-gunderson",
+          "name": "Karen Gunderson",
+          "sortName": "Gunderson, Karen Gunderson",
+          "universityId": "manitoba",
+          "department": "Department of Mathematics",
+          "disciplines": [
+            "math"
+          ],
+          "interests": [],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://www.umanitoba.ca/science/directory/mathematics",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "https://www.umanitoba.ca/science/directory/mathematics/karen-gunderson",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://www.umanitoba.ca/science/directory/mathematics",
+            "quote": "Karen Gunderson",
+            "checkedAt": "2026-10-29T22:47:36.151Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "manitoba-christopher-heggerud",
+          "name": "Christopher Heggerud",
+          "sortName": "Heggerud, Christopher Heggerud",
+          "universityId": "manitoba",
+          "department": "Department of Mathematics",
+          "disciplines": [
+            "math"
+          ],
+          "interests": [],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://www.umanitoba.ca/science/directory/mathematics",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "https://www.umanitoba.ca/science/directory/mathematics/christopher-heggerud",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://www.umanitoba.ca/science/directory/mathematics",
+            "quote": "Christopher Heggerud",
+            "checkedAt": "2026-10-29T22:47:36.151Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "manitoba-stephen-kirkland",
+          "name": "Stephen Kirkland",
+          "sortName": "Kirkland, Stephen Kirkland",
+          "universityId": "manitoba",
+          "department": "Department of Mathematics",
+          "disciplines": [
+            "math"
+          ],
+          "interests": [],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://www.umanitoba.ca/science/directory/mathematics",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "https://www.umanitoba.ca/science/directory/mathematics/stephen-kirkland",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://www.umanitoba.ca/science/directory/mathematics",
+            "quote": "Stephen Kirkland",
+            "checkedAt": "2026-10-29T22:47:36.151Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "university": {
+        "id": "mcgill",
+        "name": "McGill University",
+        "province": "Quebec"
+      },
+      "coverage": "Partial pilot: selected research faculty from the School of Computer Science and Department of Mathematics and Statistics. Identity and affiliation are sourced from institutional rosters; graduate recruitment and funding remain unknown unless separately supported. Individual supervision eligibility and departmental completeness have not been established.",
+      "professors": [
+        {
+          "id": "mcgill-david-adelani",
+          "name": "David Adelani",
+          "sortName": "Adelani, David Adelani",
+          "universityId": "mcgill",
+          "department": "School of Computer Science",
+          "disciplines": [
+            "cs"
+          ],
+          "interests": [
+            "Natural Language Processing",
+            "Machine Learning",
+            "Speech processing"
+          ],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://www.cs.mcgill.ca/people/faculty/",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "personal",
+              "url": "https://dadelani.github.io/",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://www.cs.mcgill.ca/people/faculty/",
+            "quote": "David Adelani",
+            "checkedAt": "2026-10-29T22:56:58.135Z",
+            "sourceDate": null
+          },
+          "recruitment": [
+            {
+              "status": "invitation",
+              "degree": "phd",
+              "intake": null,
+              "validUntil": null,
+              "summary": "Invites PhD applications through McGill Computer Science and Mila, naming Prof. Adelani as a potential supervisor. A strong NLP, ML or speech background is a plus.",
+              "evidence": {
+                "url": "https://dadelani.github.io/join.html",
+                "quote": "PhD students Apply to the School of Computer Science at McGill and to Mila, and mention Prof. Adelani as a potential supervisor. Strong background in NLP, ML or speech is a plus.",
+                "checkedAt": "2026-10-29T22:56:59.518Z",
+                "sourceDate": null
+              }
+            },
+            {
+              "status": "invitation",
+              "degree": "masters",
+              "intake": null,
+              "validUntil": null,
+              "summary": "Encourages McGill and Mila MSc applicants interested in multilingual NLP, low-resource languages or speech to reach out.",
+              "evidence": {
+                "url": "https://dadelani.github.io/join.html",
+                "quote": "Masters students McGill and Mila MSc applicants interested in multilingual NLP, low-resource languages or speech are encouraged to reach out.",
+                "checkedAt": "2026-10-29T22:56:59.518Z",
+                "sourceDate": null
+              }
+            }
+          ],
+          "funding": [],
+          "applicationInstructions": "MSc/PhD applicants should apply through Mila's request for supervision and the McGill portal. The homepage says email is unnecessary except for application-process questions. The join page asks PhD applicants to mention Prof. Adelani as a potential supervisor and encourages MSc applicants to reach out. Before emailing, read recent papers, describe the languages or problems of interest, and attach a CV and brief description of relevant experience.",
+          "conflicts": [
+            "Graduate contact guidance differs: the homepage says \"No need to email except for questions on the application process\", while the join page says MSc applicants \"are encouraged to reach out.\""
+          ],
+          "portrait": null
+        },
+        {
+          "id": "mcgill-oana-balmau",
+          "name": "Oana Balmau",
+          "sortName": "Balmau, Oana Balmau",
+          "universityId": "mcgill",
+          "department": "School of Computer Science",
+          "disciplines": [
+            "cs"
+          ],
+          "interests": [
+            "Computer Systems",
+            "Storage and Persistent Memory",
+            "Storage Systems for Data Science",
+            "Data Management for IoT"
+          ],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://www.cs.mcgill.ca/people/faculty/",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "http://www.cs.mcgill.ca/~balmau",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://www.cs.mcgill.ca/people/faculty/",
+            "quote": "Oana Balmau",
+            "checkedAt": "2026-10-29T22:47:36.240Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "mcgill-mathieu-blanchette",
+          "name": "Mathieu Blanchette",
+          "sortName": "Blanchette, Mathieu Blanchette",
+          "universityId": "mcgill",
+          "department": "School of Computer Science",
+          "disciplines": [
+            "cs"
+          ],
+          "interests": [
+            "Bioinformatics",
+            "Computational Biology",
+            "Artificial Intelligence"
+          ],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://www.cs.mcgill.ca/people/faculty/",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "http://www.cs.mcgill.ca/~blanchem/",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://www.cs.mcgill.ca/people/faculty/",
+            "quote": "Mathieu Blanchette",
+            "checkedAt": "2026-10-29T22:47:36.240Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "mcgill-xiao-wen-chang",
+          "name": "Xiao-Wen Chang",
+          "sortName": "Chang, Xiao-Wen Chang",
+          "universityId": "mcgill",
+          "department": "School of Computer Science",
+          "disciplines": [
+            "cs"
+          ],
+          "interests": [
+            "Numerical Linear Algebra",
+            "Numerical Methods for Estimation",
+            "Optimization"
+          ],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://www.cs.mcgill.ca/people/faculty/",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "http://www.cs.mcgill.ca/~chang/",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://www.cs.mcgill.ca/people/faculty/",
+            "quote": "Xiao-Wen Chang",
+            "checkedAt": "2026-10-29T22:47:36.240Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "mcgill-jackie-chi-kit-cheung",
+          "name": "Jackie Chi Kit Cheung",
+          "sortName": "Cheung, Jackie Chi Kit Cheung",
+          "universityId": "mcgill",
+          "department": "School of Computer Science",
+          "disciplines": [
+            "cs"
+          ],
+          "interests": [
+            "Computational Linguistics",
+            "Natural Language Processing"
+          ],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://www.cs.mcgill.ca/people/faculty/",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "http://www.cs.mcgill.ca/~jcheung",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://www.cs.mcgill.ca/people/faculty/",
+            "quote": "Jackie Chi Kit Cheung",
+            "checkedAt": "2026-10-29T22:47:36.240Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "mcgill-luc-devroye",
+          "name": "Luc Devroye",
+          "sortName": "Devroye, Luc Devroye",
+          "universityId": "mcgill",
+          "department": "School of Computer Science",
+          "disciplines": [
+            "cs"
+          ],
+          "interests": [
+            "Probabilistic Analysis of Algorithms"
+          ],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://www.cs.mcgill.ca/people/faculty/",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "personal",
+              "url": "http://luc.devroye.org/",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://www.cs.mcgill.ca/people/faculty/",
+            "quote": "Luc Devroye",
+            "checkedAt": "2026-10-29T22:47:36.240Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "mcgill-christophe-dubach",
+          "name": "Christophe Dubach",
+          "sortName": "Dubach, Christophe Dubach",
+          "universityId": "mcgill",
+          "department": "School of Computer Science",
+          "disciplines": [
+            "cs"
+          ],
+          "interests": [
+            "Compilers and Programming Languages",
+            "Parallel Hardware (GPUs, FPGAs, ...)",
+            "Machine Learning applied to Computing Systems"
+          ],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://www.cs.mcgill.ca/people/faculty/",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "https://www.cs.mcgill.ca/~cdubach/",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://www.cs.mcgill.ca/people/faculty/",
+            "quote": "Christophe Dubach",
+            "checkedAt": "2026-10-29T22:47:36.240Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "mcgill-gregory-dudek",
+          "name": "Gregory Dudek",
+          "sortName": "Dudek, Gregory Dudek",
+          "universityId": "mcgill",
+          "department": "School of Computer Science",
+          "disciplines": [
+            "cs"
+          ],
+          "interests": [
+            "Internet Technologies",
+            "Swarm Robotics",
+            "Robotics"
+          ],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://www.cs.mcgill.ca/people/faculty/",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "http://www.cim.mcgill.ca/~dudek/",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://www.cs.mcgill.ca/people/faculty/",
+            "quote": "Gregory Dudek",
+            "checkedAt": "2026-10-29T22:47:36.240Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "mcgill-golnoosh-farnadi",
+          "name": "Golnoosh Farnadi",
+          "sortName": "Farnadi, Golnoosh Farnadi",
+          "universityId": "mcgill",
+          "department": "School of Computer Science",
+          "disciplines": [
+            "cs"
+          ],
+          "interests": [
+            "Artificial Intelligence"
+          ],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://www.cs.mcgill.ca/people/faculty/",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "personal",
+              "url": "https://gfarnadi.github.io/",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://www.cs.mcgill.ca/people/faculty/",
+            "quote": "Golnoosh Farnadi",
+            "checkedAt": "2026-10-29T22:47:36.240Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "mcgill-jin-guo",
+          "name": "Jin Guo",
+          "sortName": "Guo, Jin Guo",
+          "universityId": "mcgill",
+          "department": "School of Computer Science",
+          "disciplines": [
+            "cs"
+          ],
+          "interests": [
+            "Software Engineering"
+          ],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://www.cs.mcgill.ca/people/faculty/",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "http://cs.mcgill.ca/~jguo/",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://www.cs.mcgill.ca/people/faculty/",
+            "quote": "Jin Guo",
+            "checkedAt": "2026-10-29T22:47:36.240Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "mcgill-hamed-hatami",
+          "name": "Hamed Hatami",
+          "sortName": "Hatami, Hamed Hatami",
+          "universityId": "mcgill",
+          "department": "School of Computer Science",
+          "disciplines": [
+            "cs"
+          ],
+          "interests": [
+            "Computational Complexity",
+            "Discrete Mathematics"
+          ],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://www.cs.mcgill.ca/people/faculty/",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "http://www.cs.mcgill.ca/~hatami/",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://www.cs.mcgill.ca/people/faculty/",
+            "quote": "Hamed Hatami",
+            "checkedAt": "2026-10-29T22:47:36.240Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "mcgill-bettina-kemme",
+          "name": "Bettina Kemme",
+          "sortName": "Kemme, Bettina Kemme",
+          "universityId": "mcgill",
+          "department": "School of Computer Science",
+          "disciplines": [
+            "cs"
+          ],
+          "interests": [
+            "Databases",
+            "Networks",
+            "Parallel and Distributed Systems",
+            "Computer Games"
+          ],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://www.cs.mcgill.ca/people/faculty/",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "http://www.cs.mcgill.ca/~kemme/",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://www.cs.mcgill.ca/people/faculty/",
+            "quote": "Bettina Kemme",
+            "checkedAt": "2026-10-29T22:47:36.240Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "mcgill-louigi-addario-berry",
+          "name": "Louigi Addario-Berry",
+          "sortName": "Addario-Berry, Louigi",
+          "universityId": "mcgill",
+          "department": "Department of Mathematics and Statistics",
+          "disciplines": [
+            "math"
+          ],
+          "interests": [],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://www.mcgill.ca/mathstat/people-0/academic-staff",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "personal",
+              "url": "http://problab.ca/louigi/",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://www.mcgill.ca/mathstat/people-0/academic-staff",
+            "quote": "Addario-Berry, Louigi",
+            "checkedAt": "2026-10-29T22:47:36.245Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "mcgill-patrick-allen",
+          "name": "Patrick Allen",
+          "sortName": "Allen, Patrick",
+          "universityId": "mcgill",
+          "department": "Department of Mathematics and Statistics",
+          "disciplines": [
+            "math"
+          ],
+          "interests": [],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://www.mcgill.ca/mathstat/people-0/academic-staff",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "https://www.mcgill.ca/mathstat/patrick-allen",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://www.mcgill.ca/mathstat/people-0/academic-staff",
+            "quote": "Allen, Patrick",
+            "checkedAt": "2026-10-29T22:47:36.245Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "mcgill-masoud-asgharian",
+          "name": "Masoud Asgharian",
+          "sortName": "Asgharian, Masoud",
+          "universityId": "mcgill",
+          "department": "Department of Mathematics and Statistics",
+          "disciplines": [
+            "math"
+          ],
+          "interests": [],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://www.mcgill.ca/mathstat/people-0/academic-staff",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "https://www.mcgill.ca/mathstat/masoud-asgharian",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://www.mcgill.ca/mathstat/people-0/academic-staff",
+            "quote": "Asgharian, Masoud",
+            "checkedAt": "2026-10-29T22:47:36.245Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "mcgill-linan-chen",
+          "name": "Linan Chen",
+          "sortName": "Chen, Linan",
+          "universityId": "mcgill",
+          "department": "Department of Mathematics and Statistics",
+          "disciplines": [
+            "math"
+          ],
+          "interests": [],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://www.mcgill.ca/mathstat/people-0/academic-staff",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "https://www.mcgill.ca/mathstat/linan-chen",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://www.mcgill.ca/mathstat/people-0/academic-staff",
+            "quote": "Chen, Linan",
+            "checkedAt": "2026-10-29T22:47:36.245Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "mcgill-rustum-choksi",
+          "name": "Rustum Choksi",
+          "sortName": "Choksi, Rustum",
+          "universityId": "mcgill",
+          "department": "Department of Mathematics and Statistics",
+          "disciplines": [
+            "math"
+          ],
+          "interests": [],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://www.mcgill.ca/mathstat/people-0/academic-staff",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "http://www.math.mcgill.ca/rchoksi/",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://www.mcgill.ca/mathstat/people-0/academic-staff",
+            "quote": "Choksi, Rustum",
+            "checkedAt": "2026-10-29T22:47:36.245Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "mcgill-mehdi-dagdoug",
+          "name": "Mehdi Dagdoug",
+          "sortName": "Dagdoug, Mehdi",
+          "universityId": "mcgill",
+          "department": "Department of Mathematics and Statistics",
+          "disciplines": [
+            "math"
+          ],
+          "interests": [],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://www.mcgill.ca/mathstat/people-0/academic-staff",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "personal",
+              "url": "https://mehdidagdoug.github.io/",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://www.mcgill.ca/mathstat/people-0/academic-staff",
+            "quote": "Dagdoug, Mehdi",
+            "checkedAt": "2026-10-29T22:47:36.245Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "mcgill-henri-darmon",
+          "name": "Henri Darmon",
+          "sortName": "Darmon, Henri",
+          "universityId": "mcgill",
+          "department": "Department of Mathematics and Statistics",
+          "disciplines": [
+            "math"
+          ],
+          "interests": [],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://www.mcgill.ca/mathstat/people-0/academic-staff",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "http://www.math.mcgill.ca/darmon",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://www.mcgill.ca/mathstat/people-0/academic-staff",
+            "quote": "Darmon, Henri",
+            "checkedAt": "2026-10-29T22:47:36.245Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "mcgill-ameer-dharamshi",
+          "name": "Ameer Dharamshi",
+          "sortName": "Dharamshi, Ameer",
+          "universityId": "mcgill",
+          "department": "Department of Mathematics and Statistics",
+          "disciplines": [
+            "math"
+          ],
+          "interests": [],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://www.mcgill.ca/mathstat/people-0/academic-staff",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "personal",
+              "url": "https://ameerd.github.io/",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://www.mcgill.ca/mathstat/people-0/academic-staff",
+            "quote": "Dharamshi, Ameer",
+            "checkedAt": "2026-10-29T22:47:36.245Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "mcgill-christian-genest",
+          "name": "Christian Genest",
+          "sortName": "Genest, Christian",
+          "universityId": "mcgill",
+          "department": "Department of Mathematics and Statistics",
+          "disciplines": [
+            "math"
+          ],
+          "interests": [],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://www.mcgill.ca/mathstat/people-0/academic-staff",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "http://www.math.mcgill.ca/cgenest/",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://www.mcgill.ca/mathstat/people-0/academic-staff",
+            "quote": "Genest, Christian",
+            "checkedAt": "2026-10-29T22:47:36.245Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "mcgill-eyal-goren",
+          "name": "Eyal Goren",
+          "sortName": "Goren, Eyal",
+          "universityId": "mcgill",
+          "department": "Department of Mathematics and Statistics",
+          "disciplines": [
+            "math"
+          ],
+          "interests": [],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://www.mcgill.ca/mathstat/people-0/academic-staff",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "http://www.math.mcgill.ca/goren",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://www.mcgill.ca/mathstat/people-0/academic-staff",
+            "quote": "Goren, Eyal",
+            "checkedAt": "2026-10-29T22:47:36.245Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "mcgill-pengfei-guan",
+          "name": "Pengfei Guan",
+          "sortName": "Guan, Pengfei",
+          "universityId": "mcgill",
+          "department": "Department of Mathematics and Statistics",
+          "disciplines": [
+            "math"
+          ],
+          "interests": [],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://www.mcgill.ca/mathstat/people-0/academic-staff",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "https://www.mcgill.ca/mathstat/pengfei-guan",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://www.mcgill.ca/mathstat/people-0/academic-staff",
+            "quote": "Guan, Pengfei",
+            "checkedAt": "2026-10-29T22:47:36.245Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "mcgill-tim-hoheisel",
+          "name": "Tim Hoheisel",
+          "sortName": "Hoheisel, Tim",
+          "universityId": "mcgill",
+          "department": "Department of Mathematics and Statistics",
+          "disciplines": [
+            "math"
+          ],
+          "interests": [],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://www.mcgill.ca/mathstat/people-0/academic-staff",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "https://www.mcgill.ca/mathstat/tim-hoheisel",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://www.mcgill.ca/mathstat/people-0/academic-staff",
+            "quote": "Hoheisel, Tim",
+            "checkedAt": "2026-10-29T22:47:36.245Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "university": {
+        "id": "toronto",
+        "name": "University of Toronto",
+        "province": "Ontario"
+      },
+      "coverage": "Partial pilot: selected research faculty from the Department of Computer Science. Identity and affiliation are sourced from institutional rosters; graduate recruitment and funding remain unknown unless separately supported. Individual supervision eligibility and departmental completeness have not been established.",
+      "professors": [
+        {
+          "id": "toronto-ishtiaque-ahmed",
+          "name": "Ishtiaque Ahmed",
+          "sortName": "Ahmed, Ishtiaque Ahmed",
+          "universityId": "toronto",
+          "department": "Department of Computer Science",
+          "disciplines": [
+            "cs"
+          ],
+          "interests": [
+            "human-computer interaction",
+            "ICTD",
+            "computing for marginalized communities",
+            "critical computing",
+            "social justice",
+            "sustainability",
+            "AI Safety",
+            "AI Governance",
+            "AI Policy",
+            "Ethical and Responsible AI design",
+            "Human-AI Interaction"
+          ],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://web.cs.toronto.edu/people/faculty-directory",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "personal",
+              "url": "https://www.ishtiaque.net/",
+              "label": "Original profile"
+            },
+            {
+              "kind": "lab",
+              "url": "https://www.dgp.toronto.edu/",
+              "label": "DGP Lab"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://web.cs.toronto.edu/people/faculty-directory",
+            "quote": "Ishtiaque Ahmed",
+            "checkedAt": "2026-10-29T22:56:49.095Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "toronto-ashton-anderson",
+          "name": "Ashton Anderson",
+          "sortName": "Anderson, Ashton Anderson",
+          "universityId": "toronto",
+          "department": "Department of Computer Science",
+          "disciplines": [
+            "cs"
+          ],
+          "interests": [
+            "computational social science Research Interests: empirical analysis of large-scale social data, social media analysis, social networks, large-scale community dynamics, algorithmic fairness and bias"
+          ],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://web.cs.toronto.edu/people/faculty-directory",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "personal",
+              "url": "https://www.cs.toronto.edu/~ashton/",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://web.cs.toronto.edu/people/faculty-directory",
+            "quote": "Ashton Anderson",
+            "checkedAt": "2026-10-29T22:47:36.235Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "toronto-alan-aspuru-guzik",
+          "name": "Alán Aspuru-Guzik",
+          "sortName": "Aspuru-Guzik, Alán Aspuru-Guzik",
+          "universityId": "toronto",
+          "department": "Department of Computer Science",
+          "disciplines": [
+            "cs"
+          ],
+          "interests": [
+            "machine learning, quantum computing, robotics, high-performance computing Research Interests: machine learning for molecular and materials discovery, autonomous robotic laboratories, quantum computing algorithms, accurate numerical solutions for the quantum many-body problem"
+          ],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://web.cs.toronto.edu/people/faculty-directory",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "personal",
+              "url": "https://matter.toronto.edu/",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://web.cs.toronto.edu/people/faculty-directory",
+            "quote": "Alán Aspuru-Guzik",
+            "checkedAt": "2026-10-29T22:47:36.235Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "toronto-jimmy-ba",
+          "name": "Jimmy Ba",
+          "sortName": "Ba, Jimmy Ba",
+          "universityId": "toronto",
+          "department": "Department of Computer Science",
+          "disciplines": [
+            "cs"
+          ],
+          "interests": [
+            "machine learning Research Interests: deep learning, neural networks, deep reinforcement learning, optimization"
+          ],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://web.cs.toronto.edu/people/faculty-directory",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "personal",
+              "url": "https://jimmylba.github.io/",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://web.cs.toronto.edu/people/faculty-directory",
+            "quote": "Jimmy Ba",
+            "checkedAt": "2026-10-29T22:47:36.235Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "toronto-ravin-balakrishnan",
+          "name": "Ravin Balakrishnan",
+          "sortName": "Balakrishnan, Ravin Balakrishnan",
+          "universityId": "toronto",
+          "department": "Department of Computer Science",
+          "disciplines": [
+            "cs"
+          ],
+          "interests": [
+            "human-computer interaction, interactive computer graphics Research Interests: most aspects of HCI and interactive graphics"
+          ],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://web.cs.toronto.edu/people/faculty-directory",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "personal",
+              "url": "https://www.dgp.toronto.edu/~ravin/",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://web.cs.toronto.edu/people/faculty-directory",
+            "quote": "Ravin Balakrishnan",
+            "checkedAt": "2026-10-29T22:47:36.235Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "toronto-varinia-bernales",
+          "name": "Varinia Bernales",
+          "sortName": "Bernales, Varinia Bernales",
+          "universityId": "toronto",
+          "department": "Department of Computer Science",
+          "disciplines": [
+            "cs"
+          ],
+          "interests": [
+            "AI for science, self-driving labs, next gen materials, electronic structure methods"
+          ],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://web.cs.toronto.edu/people/faculty-directory",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "personal",
+              "url": "https://bernales.matter.toronto.edu/",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://web.cs.toronto.edu/people/faculty-directory",
+            "quote": "Varinia Bernales",
+            "checkedAt": "2026-10-29T22:47:36.235Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "toronto-anthony-bonner",
+          "name": "Anthony Bonner",
+          "sortName": "Bonner, Anthony Bonner",
+          "universityId": "toronto",
+          "department": "Department of Computer Science",
+          "disciplines": [
+            "cs"
+          ],
+          "interests": [
+            "machine learning Research Interests: deep learning, generative models, learning representations"
+          ],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://web.cs.toronto.edu/people/faculty-directory",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "personal",
+              "url": "https://www.cs.toronto.edu/~bonner/",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://web.cs.toronto.edu/people/faculty-directory",
+            "quote": "Anthony Bonner",
+            "checkedAt": "2026-10-29T22:47:36.235Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "toronto-allan-borodin",
+          "name": "Allan Borodin",
+          "sortName": "Borodin, Allan Borodin",
+          "universityId": "toronto",
+          "department": "Department of Computer Science",
+          "disciplines": [
+            "cs"
+          ],
+          "interests": [
+            "theoretical computer science Research Interests: design and analysis of algorithms, algorithmic paradigms, online algorithms, algorithmic game theory, social choice theory"
+          ],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://web.cs.toronto.edu/people/faculty-directory",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "personal",
+              "url": "https://www.cs.toronto.edu/~bor/",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://web.cs.toronto.edu/people/faculty-directory",
+            "quote": "Allan Borodin",
+            "checkedAt": "2026-10-29T22:47:36.235Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "toronto-angela-brown",
+          "name": "Angela Brown",
+          "sortName": "Brown, Angela Brown",
+          "universityId": "toronto",
+          "department": "Department of Computer Science",
+          "disciplines": [
+            "cs"
+          ],
+          "interests": [
+            "systems Research Interests: file and storage systems, distributed data processing, dynamic instrumentation, performance and reliability"
+          ],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://web.cs.toronto.edu/people/faculty-directory",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "personal",
+              "url": "https://www.cs.toronto.edu/~demke/",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://web.cs.toronto.edu/people/faculty-directory",
+            "quote": "Angela Brown",
+            "checkedAt": "2026-10-29T22:47:36.235Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "toronto-michael-brudno",
+          "name": "Michael Brudno",
+          "sortName": "Brudno, Michael Brudno",
+          "universityId": "toronto",
+          "department": "Department of Computer Science",
+          "disciplines": [
+            "cs"
+          ],
+          "interests": [
+            "computational medicine, computational biology, human-computer interaction Research Interests: machine learning for clinical human-computer interaction, medical natural language processing, mobile devices in medicine, rare disease genomics and epigenomics"
+          ],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://web.cs.toronto.edu/people/faculty-directory",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "personal",
+              "url": "https://www.cs.toronto.edu/~brudno/public/",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://web.cs.toronto.edu/people/faculty-directory",
+            "quote": "Michael Brudno",
+            "checkedAt": "2026-10-29T22:47:36.235Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "toronto-jessica-burgner-kahrs",
+          "name": "Jessica Burgner-Kahrs",
+          "sortName": "Burgner-Kahrs, Jessica Burgner-Kahrs",
+          "universityId": "toronto",
+          "department": "Department of Computer Science",
+          "disciplines": [
+            "cs"
+          ],
+          "interests": [
+            "robotics Research Interests: continuum robots, robot modelling, motion planning and control, human-robot interaction, surgical robotics, robot design"
+          ],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://web.cs.toronto.edu/people/faculty-directory",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "personal",
+              "url": "https://www.cs.toronto.edu/~jbk/",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://web.cs.toronto.edu/people/faculty-directory",
+            "quote": "Jessica Burgner-Kahrs",
+            "checkedAt": "2026-10-29T22:47:36.235Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "toronto-marsha-chechik",
+          "name": "Marsha Chechik",
+          "sortName": "Chechik, Marsha Chechik",
+          "universityId": "toronto",
+          "department": "Department of Computer Science",
+          "disciplines": [
+            "cs"
+          ],
+          "interests": [
+            "software engineering, programming languages & formal methods Research Interests: analysis of software, automotive safety, model-driven engineering, software product lines, model-checking"
+          ],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://web.cs.toronto.edu/people/faculty-directory",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "personal",
+              "url": "https://www.cs.toronto.edu/~chechik/",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://web.cs.toronto.edu/people/faculty-directory",
+            "quote": "Marsha Chechik",
+            "checkedAt": "2026-10-29T22:47:36.235Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "toronto-fanny-chevalier",
+          "name": "Fanny Chevalier",
+          "sortName": "Chevalier, Fanny Chevalier",
+          "universityId": "toronto",
+          "department": "Department of Computer Science",
+          "disciplines": [
+            "cs"
+          ],
+          "interests": [
+            "information visualization, human-computer interaction Research Interests: visual analytics, visualization and statistical literacy, visualization of machine learning, sketch-based interfaces"
+          ],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://web.cs.toronto.edu/people/faculty-directory",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "personal",
+              "url": "http://fannychevalier.net/",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://web.cs.toronto.edu/people/faculty-directory",
+            "quote": "Fanny Chevalier",
+            "checkedAt": "2026-10-29T22:47:36.235Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "toronto-christina-christara",
+          "name": "Christina Christara",
+          "sortName": "Christara, Christina Christara",
+          "universityId": "toronto",
+          "department": "Department of Computer Science",
+          "disciplines": [
+            "cs"
+          ],
+          "interests": [
+            "numerical analysis and computing, high performance computing Research Interests: numerical methods, analysis and computation of PDEs, solution of large sparse linear systems, high performance and parallel scientific computing, computational finance"
+          ],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://web.cs.toronto.edu/people/faculty-directory",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "personal",
+              "url": "https://www.cs.toronto.edu/~ccc/",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://web.cs.toronto.edu/people/faculty-directory",
+            "quote": "Christina Christara",
+            "checkedAt": "2026-10-29T22:47:36.235Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "toronto-niv-dayan",
+          "name": "Niv Dayan",
+          "sortName": "Dayan, Niv Dayan",
+          "universityId": "toronto",
+          "department": "Department of Computer Science",
+          "disciplines": [
+            "cs"
+          ],
+          "interests": [
+            "data management, databases, systems Research Interests: storage engines, key-value stores, NoSQL, data structures, probabilistic filters"
+          ],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://web.cs.toronto.edu/people/faculty-directory",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "personal",
+              "url": "https://nivdayan.net/",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://web.cs.toronto.edu/people/faculty-directory",
+            "quote": "Niv Dayan",
+            "checkedAt": "2026-10-29T22:47:36.235Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "toronto-eyal-de-lara",
+          "name": "Eyal de Lara",
+          "sortName": "Lara, Eyal de Lara",
+          "universityId": "toronto",
+          "department": "Department of Computer Science",
+          "disciplines": [
+            "cs"
+          ],
+          "interests": [
+            "systems Research Interests: mobile, pervasive, cloud, and edge computing"
+          ],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://web.cs.toronto.edu/people/faculty-directory",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "personal",
+              "url": "https://www.cs.toronto.edu/~delara/",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://web.cs.toronto.edu/people/faculty-directory",
+            "quote": "Eyal de Lara",
+            "checkedAt": "2026-10-29T22:47:36.235Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "toronto-sven-dickinson",
+          "name": "Sven Dickinson",
+          "sortName": "Dickinson, Sven Dickinson",
+          "universityId": "toronto",
+          "department": "Department of Computer Science",
+          "disciplines": [
+            "cs"
+          ],
+          "interests": [
+            "computer vision Research Interests: segmentation and grouping, shape representation and perception, object recognition, language-vision integration, human vision, scene perception"
+          ],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://web.cs.toronto.edu/people/faculty-directory",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "personal",
+              "url": "https://www.cs.toronto.edu/~sven/",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://web.cs.toronto.edu/people/faculty-directory",
+            "quote": "Sven Dickinson",
+            "checkedAt": "2026-10-29T22:47:36.235Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "toronto-david-duvenaud",
+          "name": "David Duvenaud",
+          "sortName": "Duvenaud, David Duvenaud",
+          "universityId": "toronto",
+          "department": "Department of Computer Science",
+          "disciplines": [
+            "cs"
+          ],
+          "interests": [
+            "machine learning Research Interests: probabilistic models, neural networks"
+          ],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://web.cs.toronto.edu/people/faculty-directory",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "personal",
+              "url": "https://www.cs.toronto.edu/~duvenaud/",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://web.cs.toronto.edu/people/faculty-directory",
+            "quote": "David Duvenaud",
+            "checkedAt": "2026-10-29T22:47:36.235Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "university": {
+        "id": "ubc",
+        "name": "University of British Columbia",
+        "province": "British Columbia"
+      },
+      "coverage": "Partial pilot: selected research faculty from the Department of Computer Science. Identity and affiliation are sourced from institutional rosters; graduate recruitment and funding remain unknown unless separately supported. Individual supervision eligibility and departmental completeness have not been established.",
+      "professors": [
+        {
+          "id": "ubc-kelsey-allen",
+          "name": "Kelsey Allen",
+          "sortName": "Allen, Kelsey Allen",
+          "universityId": "ubc",
+          "department": "Department of Computer Science",
+          "disciplines": [
+            "cs"
+          ],
+          "interests": [
+            "Artificial Intelligence & Machine Learning",
+            "Visual Computing",
+            "Robotics",
+            "Human‐AI Interaction"
+          ],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://www.cs.ubc.ca/people/faculty",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "https://www.cs.ubc.ca/people/kelsey-allen",
+              "label": "Original profile"
+            },
+            {
+              "kind": "personal",
+              "url": "https://k-r-allen.github.io/",
+              "label": "Personal Page"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://www.cs.ubc.ca/people/faculty",
+            "quote": "Kelsey Allen",
+            "checkedAt": "2026-10-29T22:56:33.954Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "ubc-ivan-beschastnikh",
+          "name": "Ivan Beschastnikh",
+          "sortName": "Beschastnikh, Ivan Beschastnikh",
+          "universityId": "ubc",
+          "department": "Department of Computer Science",
+          "disciplines": [
+            "cs"
+          ],
+          "interests": [
+            "Artificial Intelligence & Machine Learning",
+            "Formal Methods",
+            "Human-Computer Interaction",
+            "Program Analysis & Verification",
+            "Security & Privacy",
+            "Software Engineering",
+            "Systems & Networking",
+            "Visualization"
+          ],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://www.cs.ubc.ca/people/faculty",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "https://www.cs.ubc.ca/people/ivan-beschastnikh",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://www.cs.ubc.ca/people/faculty",
+            "quote": "Ivan Beschastnikh",
+            "checkedAt": "2026-10-29T22:47:36.205Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "ubc-william-j-bowman",
+          "name": "William J. Bowman",
+          "sortName": "Bowman, William J. Bowman",
+          "universityId": "ubc",
+          "department": "Department of Computer Science",
+          "disciplines": [
+            "cs"
+          ],
+          "interests": [
+            "Programming Languages"
+          ],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://www.cs.ubc.ca/people/faculty",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "https://www.cs.ubc.ca/people/william-j-bowman",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://www.cs.ubc.ca/people/faculty",
+            "quote": "William J. Bowman",
+            "checkedAt": "2026-10-29T22:47:36.205Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "ubc-giuseppe-carenini",
+          "name": "Giuseppe Carenini",
+          "sortName": "Carenini, Giuseppe Carenini",
+          "universityId": "ubc",
+          "department": "Department of Computer Science",
+          "disciplines": [
+            "cs"
+          ],
+          "interests": [
+            "Artificial Intelligence & Machine Learning",
+            "Human-Computer Interaction",
+            "Human‐AI Interaction",
+            "Natural Language Processing",
+            "Visualization"
+          ],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://www.cs.ubc.ca/people/faculty",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "https://www.cs.ubc.ca/people/giuseppe-carenini",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://www.cs.ubc.ca/people/faculty",
+            "quote": "Giuseppe Carenini",
+            "checkedAt": "2026-10-29T22:47:36.205Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "ubc-peter-yichen-chen",
+          "name": "Peter Yichen Chen",
+          "sortName": "Chen, Peter Yichen Chen",
+          "universityId": "ubc",
+          "department": "Department of Computer Science",
+          "disciplines": [
+            "cs"
+          ],
+          "interests": [
+            "Artificial Intelligence & Machine Learning",
+            "Robotics",
+            "Scientific Computing",
+            "Visual Computing"
+          ],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://www.cs.ubc.ca/people/faculty",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "https://www.cs.ubc.ca/people/peter-yichen-chen",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://www.cs.ubc.ca/people/faculty",
+            "quote": "Peter Yichen Chen",
+            "checkedAt": "2026-10-29T22:47:36.205Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "ubc-jeff-clune",
+          "name": "Jeff Clune",
+          "sortName": "Clune, Jeff Clune",
+          "universityId": "ubc",
+          "department": "Department of Computer Science",
+          "disciplines": [
+            "cs"
+          ],
+          "interests": [
+            "Artificial Intelligence & Machine Learning"
+          ],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://www.cs.ubc.ca/people/faculty",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "https://www.cs.ubc.ca/people/jeff-clune",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://www.cs.ubc.ca/people/faculty",
+            "quote": "Jeff Clune",
+            "checkedAt": "2026-10-29T22:47:36.205Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "ubc-cristina-conati",
+          "name": "Cristina Conati",
+          "sortName": "Conati, Cristina Conati",
+          "universityId": "ubc",
+          "department": "Department of Computer Science",
+          "disciplines": [
+            "cs"
+          ],
+          "interests": [
+            "Artificial Intelligence & Machine Learning",
+            "Human-Computer Interaction",
+            "Human‐AI Interaction"
+          ],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://www.cs.ubc.ca/people/faculty",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "https://www.cs.ubc.ca/people/cristina-conati",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://www.cs.ubc.ca/people/faculty",
+            "quote": "Cristina Conati",
+            "checkedAt": "2026-10-29T22:47:36.205Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "ubc-jiarui-ding",
+          "name": "Jiarui Ding",
+          "sortName": "Ding, Jiarui Ding",
+          "universityId": "ubc",
+          "department": "Department of Computer Science",
+          "disciplines": [
+            "cs"
+          ],
+          "interests": [
+            "Artificial Intelligence & Machine Learning",
+            "Bioinformatics & Computational Biology",
+            "Visualization"
+          ],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://www.cs.ubc.ca/people/faculty",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "https://www.cs.ubc.ca/people/jiarui-ding",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://www.cs.ubc.ca/people/faculty",
+            "quote": "Jiarui Ding",
+            "checkedAt": "2026-10-29T22:47:36.205Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "ubc-mike-feeley",
+          "name": "Mike Feeley",
+          "sortName": "Feeley, Mike Feeley",
+          "universityId": "ubc",
+          "department": "Department of Computer Science",
+          "disciplines": [
+            "cs"
+          ],
+          "interests": [
+            "Systems & Networking"
+          ],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://www.cs.ubc.ca/people/faculty",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "https://www.cs.ubc.ca/people/mike-feeley",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://www.cs.ubc.ca/people/faculty",
+            "quote": "Mike Feeley",
+            "checkedAt": "2026-10-29T22:47:36.205Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "ubc-michael-friedlander",
+          "name": "Michael Friedlander",
+          "sortName": "Friedlander, Michael Friedlander",
+          "universityId": "ubc",
+          "department": "Department of Computer Science",
+          "disciplines": [
+            "cs"
+          ],
+          "interests": [
+            "Algorithms",
+            "Artificial Intelligence & Machine Learning",
+            "Mathematical Programming",
+            "Scientific Computing"
+          ],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://www.cs.ubc.ca/people/faculty",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "https://www.cs.ubc.ca/people/michael-friedlander",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://www.cs.ubc.ca/people/faculty",
+            "quote": "Michael Friedlander",
+            "checkedAt": "2026-10-29T22:47:36.205Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "ubc-joel-friedman",
+          "name": "Joel Friedman",
+          "sortName": "Friedman, Joel Friedman",
+          "universityId": "ubc",
+          "department": "Department of Computer Science",
+          "disciplines": [
+            "cs"
+          ],
+          "interests": [
+            "Algorithms"
+          ],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://www.cs.ubc.ca/people/faculty",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "https://www.cs.ubc.ca/people/joel-friedman",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://www.cs.ubc.ca/people/faculty",
+            "quote": "Joel Friedman",
+            "checkedAt": "2026-10-29T22:47:36.205Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "ubc-ronald-garcia",
+          "name": "Ronald Garcia",
+          "sortName": "Garcia, Ronald Garcia",
+          "universityId": "ubc",
+          "department": "Department of Computer Science",
+          "disciplines": [
+            "cs"
+          ],
+          "interests": [
+            "Programming Languages",
+            "Program Analysis & Verification"
+          ],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://www.cs.ubc.ca/people/faculty",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "https://www.cs.ubc.ca/people/ronald-garcia",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://www.cs.ubc.ca/people/faculty",
+            "quote": "Ronald Garcia",
+            "checkedAt": "2026-10-29T22:47:36.205Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "ubc-hila-gonen",
+          "name": "Hila Gonen",
+          "sortName": "Gonen, Hila Gonen",
+          "universityId": "ubc",
+          "department": "Department of Computer Science",
+          "disciplines": [
+            "cs"
+          ],
+          "interests": [
+            "Artificial Intelligence & Machine Learning",
+            "Natural Language Processing"
+          ],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://www.cs.ubc.ca/people/faculty",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "https://www.cs.ubc.ca/people/hila-gonen",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://www.cs.ubc.ca/people/faculty",
+            "quote": "Hila Gonen",
+            "checkedAt": "2026-10-29T22:47:36.205Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "ubc-chen-greif",
+          "name": "Chen Greif",
+          "sortName": "Greif, Chen Greif",
+          "universityId": "ubc",
+          "department": "Department of Computer Science",
+          "disciplines": [
+            "cs"
+          ],
+          "interests": [
+            "Scientific Computing"
+          ],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://www.cs.ubc.ca/people/faculty",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "https://www.cs.ubc.ca/people/chen-greif",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://www.cs.ubc.ca/people/faculty",
+            "quote": "Chen Greif",
+            "checkedAt": "2026-10-29T22:47:36.205Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "ubc-arpan-gujarati",
+          "name": "Arpan Gujarati",
+          "sortName": "Gujarati, Arpan Gujarati",
+          "universityId": "ubc",
+          "department": "Department of Computer Science",
+          "disciplines": [
+            "cs"
+          ],
+          "interests": [
+            "Systems & Networking"
+          ],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://www.cs.ubc.ca/people/faculty",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "https://www.cs.ubc.ca/people/arpan-gujarati",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://www.cs.ubc.ca/people/faculty",
+            "quote": "Arpan Gujarati",
+            "checkedAt": "2026-10-29T22:47:36.205Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "ubc-nathan-harms",
+          "name": "Nathan Harms",
+          "sortName": "Harms, Nathan Harms",
+          "universityId": "ubc",
+          "department": "Department of Computer Science",
+          "disciplines": [
+            "cs"
+          ],
+          "interests": [
+            "Algorithms"
+          ],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://www.cs.ubc.ca/people/faculty",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "https://www.cs.ubc.ca/people/nathan-harms",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://www.cs.ubc.ca/people/faculty",
+            "quote": "Nathan Harms",
+            "checkedAt": "2026-10-29T22:47:36.205Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "ubc-nick-harvey",
+          "name": "Nick Harvey",
+          "sortName": "Harvey, Nick Harvey",
+          "universityId": "ubc",
+          "department": "Department of Computer Science",
+          "disciplines": [
+            "cs"
+          ],
+          "interests": [
+            "Algorithms",
+            "Mathematical Programming",
+            "Statistical & Theoretical Machine Learning"
+          ],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://www.cs.ubc.ca/people/faculty",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "https://www.cs.ubc.ca/people/nick-harvey",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://www.cs.ubc.ca/people/faculty",
+            "quote": "Nick Harvey",
+            "checkedAt": "2026-10-29T22:47:36.205Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "ubc-nguyen-phong-hoang",
+          "name": "Nguyen Phong Hoang",
+          "sortName": "Hoang, Nguyen Phong Hoang",
+          "universityId": "ubc",
+          "department": "Department of Computer Science",
+          "disciplines": [
+            "cs"
+          ],
+          "interests": [
+            "Systems & Networking",
+            "Security & Privacy"
+          ],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://www.cs.ubc.ca/people/faculty",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "https://www.cs.ubc.ca/people/nguyen-phong-hoang",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://www.cs.ubc.ca/people/faculty",
+            "quote": "Nguyen Phong Hoang",
+            "checkedAt": "2026-10-29T22:47:36.205Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "ubc-reid-holmes",
+          "name": "Reid Holmes",
+          "sortName": "Holmes, Reid Holmes",
+          "universityId": "ubc",
+          "department": "Department of Computer Science",
+          "disciplines": [
+            "cs"
+          ],
+          "interests": [
+            "Computer Science Education",
+            "Software Engineering",
+            "Program Analysis & Verification"
+          ],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://www.cs.ubc.ca/people/faculty",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "https://www.cs.ubc.ca/people/reid-holmes",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://www.cs.ubc.ca/people/faculty",
+            "quote": "Reid Holmes",
+            "checkedAt": "2026-10-29T22:47:36.205Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "ubc-norm-hutchinson",
+          "name": "Norm Hutchinson",
+          "sortName": "Hutchinson, Norm Hutchinson",
+          "universityId": "ubc",
+          "department": "Department of Computer Science",
+          "disciplines": [
+            "cs"
+          ],
+          "interests": [
+            "Systems & Networking"
+          ],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://www.cs.ubc.ca/people/faculty",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "https://www.cs.ubc.ca/people/norm-hutchinson",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://www.cs.ubc.ca/people/faculty",
+            "quote": "Norm Hutchinson",
+            "checkedAt": "2026-10-29T22:47:36.205Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "university": {
+        "id": "waterloo",
+        "name": "University of Waterloo",
+        "province": "Ontario"
+      },
+      "coverage": "Partial pilot: selected research faculty from the Cheriton School of Computer Science and Department of Combinatorics and Optimization. Identity and affiliation are sourced from institutional rosters; graduate recruitment and funding remain unknown unless separately supported. Individual supervision eligibility and departmental completeness have not been established.",
+      "professors": [
+        {
+          "id": "waterloo-yousra-aafer",
+          "name": "Yousra Aafer",
+          "sortName": "Aafer, Yousra Aafer",
+          "universityId": "waterloo",
+          "department": "Cheriton School of Computer Science",
+          "disciplines": [
+            "cs"
+          ],
+          "interests": [
+            "Mobile and smart device security",
+            "System and software security",
+            "Software engineering"
+          ],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://uwaterloo.ca/computer-science/contacts?group%5B68%5D=68&title=",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "https://uwaterloo.ca/computer-science/about/people/yaafer",
+              "label": "Original profile"
+            },
+            {
+              "kind": "personal",
+              "url": "https://cs.uwaterloo.ca/~yaafer/",
+              "label": "Personal webpage"
+            },
+            {
+              "kind": "lab",
+              "url": "https://crysp.uwaterloo.ca/",
+              "label": "Cryptography, Security, and Privacy (CrySP) research group"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://uwaterloo.ca/computer-science/contacts?group%5B68%5D=68&title=",
+            "quote": "Yousra Aafer",
+            "checkedAt": "2026-10-29T22:56:16.818Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "waterloo-samer-al-kiswany",
+          "name": "Samer Al-Kiswany",
+          "sortName": "Al-Kiswany, Samer Al-Kiswany",
+          "universityId": "waterloo",
+          "department": "Cheriton School of Computer Science",
+          "disciplines": [
+            "cs"
+          ],
+          "interests": [],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://uwaterloo.ca/computer-science/contacts?group%5B68%5D=68&title=",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "https://uwaterloo.ca/computer-science/contacts/samer-al-kiswany",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://uwaterloo.ca/computer-science/contacts?group%5B68%5D=68&title=",
+            "quote": "Samer Al-Kiswany",
+            "checkedAt": "2026-10-29T22:47:36.172Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "waterloo-mina-tahmasbi-arashloo",
+          "name": "Mina Tahmasbi Arashloo",
+          "sortName": "Arashloo, Mina Tahmasbi Arashloo",
+          "universityId": "waterloo",
+          "department": "Cheriton School of Computer Science",
+          "disciplines": [
+            "cs"
+          ],
+          "interests": [],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://uwaterloo.ca/computer-science/contacts?group%5B68%5D=68&title=",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "https://uwaterloo.ca/computer-science/about/people/mtahmasb",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://uwaterloo.ca/computer-science/contacts?group%5B68%5D=68&title=",
+            "quote": "Mina Tahmasbi Arashloo",
+            "checkedAt": "2026-10-29T22:47:36.172Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "waterloo-n-asokan",
+          "name": "N. Asokan",
+          "sortName": "Asokan, N. Asokan",
+          "universityId": "waterloo",
+          "department": "Cheriton School of Computer Science",
+          "disciplines": [
+            "cs"
+          ],
+          "interests": [],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://uwaterloo.ca/computer-science/contacts?group%5B68%5D=68&title=",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "https://uwaterloo.ca/computer-science/about/people/nasokan",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://uwaterloo.ca/computer-science/contacts?group%5B68%5D=68&title=",
+            "quote": "N. Asokan",
+            "checkedAt": "2026-10-29T22:47:36.172Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "waterloo-sepehr-assadi",
+          "name": "Sepehr Assadi",
+          "sortName": "Assadi, Sepehr Assadi",
+          "universityId": "waterloo",
+          "department": "Cheriton School of Computer Science",
+          "disciplines": [
+            "cs"
+          ],
+          "interests": [],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://uwaterloo.ca/computer-science/contacts?group%5B68%5D=68&title=",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "https://uwaterloo.ca/computer-science/about/people/sassadi",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://uwaterloo.ca/computer-science/contacts?group%5B68%5D=68&title=",
+            "quote": "Sepehr Assadi",
+            "checkedAt": "2026-10-29T22:47:36.172Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "waterloo-joanne-atlee",
+          "name": "Joanne Atlee",
+          "sortName": "Atlee, Joanne Atlee",
+          "universityId": "waterloo",
+          "department": "Cheriton School of Computer Science",
+          "disciplines": [
+            "cs"
+          ],
+          "interests": [],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://uwaterloo.ca/computer-science/contacts?group%5B68%5D=68&title=",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "https://uwaterloo.ca/computer-science/contacts/joanne-atlee",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://uwaterloo.ca/computer-science/contacts?group%5B68%5D=68&title=",
+            "quote": "Joanne Atlee",
+            "checkedAt": "2026-10-29T22:47:36.172Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "waterloo-gladimir-baranoski",
+          "name": "Gladimir Baranoski",
+          "sortName": "Baranoski, Gladimir Baranoski",
+          "universityId": "waterloo",
+          "department": "Cheriton School of Computer Science",
+          "disciplines": [
+            "cs"
+          ],
+          "interests": [],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://uwaterloo.ca/computer-science/contacts?group%5B68%5D=68&title=",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "https://uwaterloo.ca/computer-science/contacts/gladimir-baranoski",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://uwaterloo.ca/computer-science/contacts?group%5B68%5D=68&title=",
+            "quote": "Gladimir Baranoski",
+            "checkedAt": "2026-10-29T22:47:36.172Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "waterloo-diogo-barradas",
+          "name": "Diogo Barradas",
+          "sortName": "Barradas, Diogo Barradas",
+          "universityId": "waterloo",
+          "department": "Cheriton School of Computer Science",
+          "disciplines": [
+            "cs"
+          ],
+          "interests": [],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://uwaterloo.ca/computer-science/contacts?group%5B68%5D=68&title=",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "https://uwaterloo.ca/computer-science/about/people/dbarrada",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://uwaterloo.ca/computer-science/contacts?group%5B68%5D=68&title=",
+            "quote": "Diogo Barradas",
+            "checkedAt": "2026-10-29T22:47:36.172Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "waterloo-christopher-batty",
+          "name": "Christopher Batty",
+          "sortName": "Batty, Christopher Batty",
+          "universityId": "waterloo",
+          "department": "Cheriton School of Computer Science",
+          "disciplines": [
+            "cs"
+          ],
+          "interests": [],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://uwaterloo.ca/computer-science/contacts?group%5B68%5D=68&title=",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "https://uwaterloo.ca/computer-science/contacts/christopher-batty",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://uwaterloo.ca/computer-science/contacts?group%5B68%5D=68&title=",
+            "quote": "Christopher Batty",
+            "checkedAt": "2026-10-29T22:47:36.172Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "waterloo-shai-ben-david",
+          "name": "Shai Ben-David",
+          "sortName": "Ben-David, Shai Ben-David",
+          "universityId": "waterloo",
+          "department": "Cheriton School of Computer Science",
+          "disciplines": [
+            "cs"
+          ],
+          "interests": [],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://uwaterloo.ca/computer-science/contacts?group%5B68%5D=68&title=",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "https://uwaterloo.ca/computer-science/contacts/shai-ben-david",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://uwaterloo.ca/computer-science/contacts?group%5B68%5D=68&title=",
+            "quote": "Shai Ben-David",
+            "checkedAt": "2026-10-29T22:47:36.172Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "waterloo-shalev-ben-david",
+          "name": "Shalev Ben-David",
+          "sortName": "Ben-David, Shalev Ben-David",
+          "universityId": "waterloo",
+          "department": "Cheriton School of Computer Science",
+          "disciplines": [
+            "cs"
+          ],
+          "interests": [],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://uwaterloo.ca/computer-science/contacts?group%5B68%5D=68&title=",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "https://uwaterloo.ca/computer-science/about/people/shalevb",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://uwaterloo.ca/computer-science/contacts?group%5B68%5D=68&title=",
+            "quote": "Shalev Ben-David",
+            "checkedAt": "2026-10-29T22:47:36.172Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "waterloo-daniel-berry",
+          "name": "Daniel Berry",
+          "sortName": "Berry, Daniel Berry",
+          "universityId": "waterloo",
+          "department": "Cheriton School of Computer Science",
+          "disciplines": [
+            "cs"
+          ],
+          "interests": [],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://uwaterloo.ca/computer-science/contacts?group%5B68%5D=68&title=",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "https://uwaterloo.ca/computer-science/contacts/daniel-berry",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://uwaterloo.ca/computer-science/contacts?group%5B68%5D=68&title=",
+            "quote": "Daniel Berry",
+            "checkedAt": "2026-10-29T22:47:36.172Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "waterloo-douglas-stebila",
+          "name": "Douglas Stebila",
+          "sortName": "Stebila, Douglas Stebila",
+          "universityId": "waterloo",
+          "department": "Department of Combinatorics and Optimization",
+          "disciplines": [
+            "math"
+          ],
+          "interests": [],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://uwaterloo.ca/combinatorics-and-optimization/contacts",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "https://uwaterloo.ca/combinatorics-and-optimization/contacts/douglas-stebila",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://uwaterloo.ca/combinatorics-and-optimization/contacts",
+            "quote": "Douglas Stebila",
+            "checkedAt": "2026-10-29T22:47:36.185Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "waterloo-vijay-bhattiprolu",
+          "name": "Vijay Bhattiprolu",
+          "sortName": "Bhattiprolu, Vijay Bhattiprolu",
+          "universityId": "waterloo",
+          "department": "Department of Combinatorics and Optimization",
+          "disciplines": [
+            "math"
+          ],
+          "interests": [],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://uwaterloo.ca/combinatorics-and-optimization/contacts",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "https://uwaterloo.ca/combinatorics-and-optimization/contacts/vijay-bhattiprolu",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://uwaterloo.ca/combinatorics-and-optimization/contacts",
+            "quote": "Vijay Bhattiprolu",
+            "checkedAt": "2026-10-29T22:47:36.185Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "waterloo-joseph-cheriyan",
+          "name": "Joseph Cheriyan",
+          "sortName": "Cheriyan, Joseph Cheriyan",
+          "universityId": "waterloo",
+          "department": "Department of Combinatorics and Optimization",
+          "disciplines": [
+            "math"
+          ],
+          "interests": [],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://uwaterloo.ca/combinatorics-and-optimization/contacts",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "https://uwaterloo.ca/combinatorics-and-optimization/contacts/joseph-cheriyan",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://uwaterloo.ca/combinatorics-and-optimization/contacts",
+            "quote": "Joseph Cheriyan",
+            "checkedAt": "2026-10-29T22:47:36.185Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "waterloo-lila-crew",
+          "name": "Lila Crew",
+          "sortName": "Crew, Lila Crew",
+          "universityId": "waterloo",
+          "department": "Department of Combinatorics and Optimization",
+          "disciplines": [
+            "math"
+          ],
+          "interests": [],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://uwaterloo.ca/combinatorics-and-optimization/contacts",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "https://uwaterloo.ca/combinatorics-and-optimization/contacts/lila-crew",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://uwaterloo.ca/combinatorics-and-optimization/contacts",
+            "quote": "Lila Crew",
+            "checkedAt": "2026-10-29T22:47:36.185Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "waterloo-ricardo-fukasawa",
+          "name": "Ricardo Fukasawa",
+          "sortName": "Fukasawa, Ricardo Fukasawa",
+          "universityId": "waterloo",
+          "department": "Department of Combinatorics and Optimization",
+          "disciplines": [
+            "math"
+          ],
+          "interests": [],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://uwaterloo.ca/combinatorics-and-optimization/contacts",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "https://uwaterloo.ca/combinatorics-and-optimization/contacts/ricardo-fukasawa",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://uwaterloo.ca/combinatorics-and-optimization/contacts",
+            "quote": "Ricardo Fukasawa",
+            "checkedAt": "2026-10-29T22:47:36.185Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "waterloo-jane-gao",
+          "name": "Jane Gao",
+          "sortName": "Gao, Jane Gao",
+          "universityId": "waterloo",
+          "department": "Department of Combinatorics and Optimization",
+          "disciplines": [
+            "math"
+          ],
+          "interests": [],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://uwaterloo.ca/combinatorics-and-optimization/contacts",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "https://uwaterloo.ca/combinatorics-and-optimization/contacts/jane-gao",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://uwaterloo.ca/combinatorics-and-optimization/contacts",
+            "quote": "Jane Gao",
+            "checkedAt": "2026-10-29T22:47:36.185Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "waterloo-james-geelen",
+          "name": "James Geelen",
+          "sortName": "Geelen, James Geelen",
+          "universityId": "waterloo",
+          "department": "Department of Combinatorics and Optimization",
+          "disciplines": [
+            "math"
+          ],
+          "interests": [],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://uwaterloo.ca/combinatorics-and-optimization/contacts",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "https://uwaterloo.ca/combinatorics-and-optimization/contacts/james-geelen",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://uwaterloo.ca/combinatorics-and-optimization/contacts",
+            "quote": "James Geelen",
+            "checkedAt": "2026-10-29T22:47:36.185Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "waterloo-david-gosset",
+          "name": "David Gosset",
+          "sortName": "Gosset, David Gosset",
+          "universityId": "waterloo",
+          "department": "Department of Combinatorics and Optimization",
+          "disciplines": [
+            "math"
+          ],
+          "interests": [],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://uwaterloo.ca/combinatorics-and-optimization/contacts",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "https://uwaterloo.ca/combinatorics-and-optimization/contacts/david-gosset",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://uwaterloo.ca/combinatorics-and-optimization/contacts",
+            "quote": "David Gosset",
+            "checkedAt": "2026-10-29T22:47:36.185Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "waterloo-bertrand-guenin",
+          "name": "Bertrand Guenin",
+          "sortName": "Guenin, Bertrand Guenin",
+          "universityId": "waterloo",
+          "department": "Department of Combinatorics and Optimization",
+          "disciplines": [
+            "math"
+          ],
+          "interests": [],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://uwaterloo.ca/combinatorics-and-optimization/contacts",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "https://uwaterloo.ca/combinatorics-and-optimization/contacts/bertrand-guenin",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://uwaterloo.ca/combinatorics-and-optimization/contacts",
+            "quote": "Bertrand Guenin",
+            "checkedAt": "2026-10-29T22:47:36.185Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "waterloo-penny-haxell",
+          "name": "Penny Haxell",
+          "sortName": "Haxell, Penny Haxell",
+          "universityId": "waterloo",
+          "department": "Department of Combinatorics and Optimization",
+          "disciplines": [
+            "math"
+          ],
+          "interests": [],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://uwaterloo.ca/combinatorics-and-optimization/contacts",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "https://uwaterloo.ca/combinatorics-and-optimization/contacts/penny-haxell",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://uwaterloo.ca/combinatorics-and-optimization/contacts",
+            "quote": "Penny Haxell",
+            "checkedAt": "2026-10-29T22:47:36.185Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "waterloo-sam-jaques",
+          "name": "Sam Jaques",
+          "sortName": "Jaques, Sam Jaques",
+          "universityId": "waterloo",
+          "department": "Department of Combinatorics and Optimization",
+          "disciplines": [
+            "math"
+          ],
+          "interests": [],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://uwaterloo.ca/combinatorics-and-optimization/contacts",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "https://uwaterloo.ca/combinatorics-and-optimization/contacts/sam-jaques",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://uwaterloo.ca/combinatorics-and-optimization/contacts",
+            "quote": "Sam Jaques",
+            "checkedAt": "2026-10-29T22:47:36.185Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        },
+        {
+          "id": "waterloo-jochen-koenemann",
+          "name": "Jochen Koenemann",
+          "sortName": "Koenemann, Jochen Koenemann",
+          "universityId": "waterloo",
+          "department": "Department of Combinatorics and Optimization",
+          "disciplines": [
+            "math"
+          ],
+          "interests": [],
+          "links": [
+            {
+              "kind": "university",
+              "url": "https://uwaterloo.ca/combinatorics-and-optimization/contacts",
+              "label": "Institutional faculty roster"
+            },
+            {
+              "kind": "university",
+              "url": "https://uwaterloo.ca/combinatorics-and-optimization/contacts/jochen-koenemann",
+              "label": "Original profile"
+            }
+          ],
+          "identityEvidence": {
+            "url": "https://uwaterloo.ca/combinatorics-and-optimization/contacts",
+            "quote": "Jochen Koenemann",
+            "checkedAt": "2026-10-29T22:47:36.185Z",
+            "sourceDate": null
+          },
+          "recruitment": [],
+          "funding": [],
+          "applicationInstructions": null,
+          "conflicts": [],
+          "portrait": null
+        }
+      ]
+    }
+  ],
+  "portraits": [
+    {
+      "professorId": "manitoba-parimala-thulasiraman",
+      "universityId": "manitoba",
+      "name": "Parimala Thulasiraman",
+      "department": "Department of Computer Science",
+      "sourcePage": "https://www.umanitoba.ca/science/directory/computer-science/parimala-thulasiraman",
+      "imageUrl": "https://www.umanitoba.ca/science/sites/science/files/styles/3x2_900w/public/2024-11/parimala-thulasiraman_0.jpg?itok=eePrgaal",
+      "sha256": "c70984e89ab5ee4259dafb9b16768cfaf0630ad198d4938fe5e171a8528e56b8",
+      "file": "portraits/manitoba-parimala-thulasiraman-c70984e89ab5ee4259dafb9b16768cfaf0630ad198d4938fe5e171a8528e56b8.jpg",
+      "extension": "jpg",
+      "context": "Parimala Thulasiraman wearing a mustard colored coat and smiling at the camera."
+    },
+    {
+      "professorId": "waterloo-yousra-aafer",
+      "universityId": "waterloo",
+      "name": "Yousra Aafer",
+      "department": "Cheriton School of Computer Science",
+      "sourcePage": "https://uwaterloo.ca/computer-science/about/people/yaafer",
+      "imageUrl": "https://uwaterloo.ca/computer-science/sites/default/files/styles/large/public/uploads/images/yousra-aafer.jpg?itok=IkMAZJpk",
+      "sha256": "f8952f038baa00a2c3684aa439018af8c3be9ab3be1957bdfac5e1c7bf3520b9",
+      "file": "portraits/waterloo-yousra-aafer-f8952f038baa00a2c3684aa439018af8c3be9ab3be1957bdfac5e1c7bf3520b9.webp",
+      "extension": "webp",
+      "context": "photo of Yousra Aafer"
+    },
+    {
+      "professorId": "alberta-j-nelson-amaral",
+      "universityId": "alberta",
+      "name": "J Nelson Amaral",
+      "department": "Department of Computing Science",
+      "sourcePage": "https://apps.ualberta.ca/directory/person/jamaral",
+      "imageUrl": "https://apps.ualberta.ca/profile/photo/jamaral",
+      "sha256": "d678a4393babaab780596488e98ff81e8d62b4d5dc5e50efbc6da77fface2dbc",
+      "file": "portraits/alberta-j-nelson-amaral-d678a4393babaab780596488e98ff81e8d62b4d5dc5e50efbc6da77fface2dbc.jpg",
+      "extension": "jpg",
+      "context": "Photo for J Nelson Amaral"
+    }
+  ],
+  "completedIds": [
+    "manitoba-parimala-thulasiraman",
+    "waterloo-yousra-aafer",
+    "ubc-kelsey-allen",
+    "toronto-ishtiaque-ahmed",
+    "mcgill-david-adelani",
+    "alberta-j-nelson-amaral"
+  ],
+  "completedRosters": [],
+  "notes": [
+    "Frozen first-review snapshot: one professor from each pilot university. No data or photos are approved by creating this report.",
+    "Some linked Google Sites pages for Kelsey Allen were too large or dynamically rendered; their unread information remains unknown.",
+    "The scheduled collector continues separately; use --run pilot-review to review or promote this stable snapshot."
+  ]
+}

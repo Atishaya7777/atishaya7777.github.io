@@ -1,5 +1,4 @@
 ---
-import Icon from '../Icon/Icon.astro';
 import routes from '../../global/routes';
 import DarkModeToggle from '../DarkModeToggle/DarkModeToggle';
 import Seal from '../Seal/Seal.astro';
@@ -15,24 +14,19 @@ const navItems = [
 ---
 
 <header class="sticky top-0 z-50 bg-paper-100/95 dark:bg-paper-900/95 backdrop-blur-sm border-b border-rule dark:border-rule-dark transition-colors duration-300">
-	<div class="max-w-4xl mx-auto px-6 py-4 flex items-center justify-between gap-4">
-		<!-- Wordmark: seal + spaced caps with raised plum initials -->
+	<div class="reading py-4 flex items-center justify-between gap-4">
 		<a
 			href={routes.home}
-			class="group flex items-center gap-2.5 whitespace-nowrap"
+			class="group flex items-center gap-2.5 whitespace-nowrap text-ink-900 dark:text-ink-100 hover:text-accent-700 dark:hover:text-accent-200 transition-colors"
 		>
-			<Seal class="w-7 h-7 sm:w-8 sm:h-8 shrink-0 text-ink-900 dark:text-ink-100 group-hover:text-accent-600 dark:group-hover:text-accent-300 transition-colors" />
-			<span
-				aria-hidden="true"
-				class="font-display text-[13px] sm:text-sm tracking-[0.18em] uppercase leading-none text-ink-900 dark:text-ink-100 group-hover:text-accent-700 dark:group-hover:text-accent-200 transition-colors"
-			>
-				<span class="text-[1.45em] font-medium text-accent-600 dark:text-accent-300">A</span>tishaya
-				<span class="text-[1.45em] font-medium text-accent-600 dark:text-accent-300">M</span>aharjan
+			<Seal class="w-8 h-8 shrink-0 text-ink-900 dark:text-ink-100 group-hover:text-accent-600 dark:group-hover:text-accent-300 transition-colors" />
+			<span aria-hidden="true" class="font-display text-[1.15rem] leading-none tracking-[0.04em]">
+				<span class="text-accent-600 dark:text-accent-300">A</span>tishaya
+				<span class="text-accent-600 dark:text-accent-300">M</span>aharjan
 			</span>
 			<span class="sr-only">Atishaya Maharjan — home</span>
 		</a>
 
-		<!-- Desktop nav -->
 		<nav class="hidden md:flex items-center gap-5" aria-label="Main navigation">
 			{navItems.map((item) => {
 				const isActive = currentPath === item.path || (item.path !== '/' && currentPath.startsWith(item.path));
@@ -40,34 +34,16 @@ const navItems = [
 					<a
 						href={item.path}
 						aria-current={isActive ? 'page' : undefined}
-						class={`text-xs tracking-[0.12em] uppercase transition-colors duration-200 ${
+						class={`text-[0.95rem] transition-colors duration-200 ${
 							isActive
-								? 'text-accent-600 dark:text-accent-300 border-b border-accent-600 dark:border-accent-300 pb-0.5'
-								: 'text-ink-500 dark:text-ink-300 hover:text-ink-900 dark:hover:text-ink-100'
+								? 'text-accent-600 dark:text-accent-300 underline underline-offset-[0.15em]'
+								: 'text-ink-900 dark:text-ink-100 hover:text-accent-700 dark:hover:text-accent-200'
 						}`}
 					>
 						{item.label}
 					</a>
 				);
 			})}
-			<a
-				href="/assets/atishaya_research_resume.pdf"
-				target="_blank"
-				rel="noopener noreferrer"
-				title="Research CV — for academic audiences"
-				class="text-xs tracking-[0.12em] uppercase text-accent-600 dark:text-accent-300 hover:text-accent-700 dark:hover:text-accent-200 transition-colors duration-200"
-			>
-				CV<Icon name="arrow-up-right" class="ml-[0.2em]" />
-			</a>
-			<a
-				href="/assets/atishaya_swe_resume.pdf"
-				target="_blank"
-				rel="noopener noreferrer"
-				title="Industry résumé — for software engineering roles"
-				class="text-xs tracking-[0.12em] uppercase text-accent-600 dark:text-accent-300 hover:text-accent-700 dark:hover:text-accent-200 transition-colors duration-200"
-			>
-				Résumé<Icon name="arrow-up-right" class="ml-[0.2em]" />
-			</a>
 			<DarkModeToggle client:load />
 		</nav>
 
@@ -98,39 +74,23 @@ const navItems = [
 		class="hidden md:hidden border-t border-rule dark:border-rule-dark bg-paper-100 dark:bg-paper-900"
 		aria-label="Mobile navigation"
 	>
-		<div class="max-w-3xl mx-auto px-6 py-4 flex flex-col gap-4">
+		<div class="reading py-4 flex flex-col gap-3">
 			{navItems.map((item) => {
 				const isActive = currentPath === item.path || (item.path !== '/' && currentPath.startsWith(item.path));
 				return (
 					<a
 						href={item.path}
 						aria-current={isActive ? 'page' : undefined}
-						class={`text-xs tracking-[0.12em] uppercase transition-colors ${
+						class={`text-[0.95rem] transition-colors ${
 							isActive
-								? 'text-accent-600 dark:text-accent-300'
-								: 'text-ink-500 dark:text-ink-300 hover:text-ink-900 dark:hover:text-ink-100'
+								? 'text-accent-600 dark:text-accent-300 underline underline-offset-[0.15em]'
+								: 'text-ink-900 dark:text-ink-100 hover:text-accent-700 dark:hover:text-accent-200'
 						}`}
 					>
 						{item.label}
 					</a>
 				);
 			})}
-			<a
-				href="/assets/atishaya_research_resume.pdf"
-				target="_blank"
-				rel="noopener noreferrer"
-				class="text-xs tracking-[0.12em] uppercase text-accent-600 dark:text-accent-300 hover:text-accent-700 dark:hover:text-accent-200 transition-colors"
-			>
-				Research CV<Icon name="arrow-up-right" class="ml-[0.2em]" />
-			</a>
-			<a
-				href="/assets/atishaya_swe_resume.pdf"
-				target="_blank"
-				rel="noopener noreferrer"
-				class="text-xs tracking-[0.12em] uppercase text-accent-600 dark:text-accent-300 hover:text-accent-700 dark:hover:text-accent-200 transition-colors"
-			>
-				Industry Résumé<Icon name="arrow-up-right" class="ml-[0.2em]" />
-			</a>
 		</div>
 	</nav>
 </header>

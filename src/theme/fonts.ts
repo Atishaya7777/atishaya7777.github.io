@@ -1,6 +1,6 @@
 const fontFamily = {
-	display: ['"Cormorant Garamond"', 'Georgia', 'ui-serif', 'serif'],
-	body: ['"Source Serif 4"', 'Georgia', 'ui-serif', 'serif'],
+	display: ['"Alegreya SC"', 'Alegreya', 'Georgia', 'ui-serif', 'serif'],
+	body: ['Alegreya', 'Georgia', 'ui-serif', 'serif'],
 	mono: ['"JetBrains Mono"', 'ui-monospace', 'SFMono-Regular', 'Menlo', 'monospace'],
 };
 

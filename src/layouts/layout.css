@@ -1,4 +1,13 @@
-/* Paper-matte base styles. Fonts are loaded via <link> in Layout.astro. */
+/* Paper-matte base styles. Fonts are loaded via <link> in Layout.astro.
+   Holzschnitt-Initialen (Paul Lloyd, freeware) supplies the essay drop cap. */
+
+@font-face {
+    font-family: "Holzschnitt-Initialen";
+    src: url("/fonts/Holzschnitt-Initialen.woff2") format("woff2");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
 
 ::selection {
     background: rgba(92, 46, 96, 0.16);
@@ -24,6 +33,228 @@ button:focus-visible {
 
 a:hover {
     text-decoration: none;
+}
+
+body {
+    font-weight: 440;
+}
+
+.dark body {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+.reading {
+    box-sizing: border-box;
+    width: min(100%, 41rem);
+    margin-inline: auto;
+    padding-inline: 1.5rem;
+}
+
+.page-title,
+.section-title,
+.entry-title,
+.kicker {
+    font-family: theme('fontFamily.display');
+    color: theme('colors.ink.900');
+    line-height: 1.2;
+}
+
+.dark .page-title,
+.dark .section-title,
+.dark .entry-title,
+.dark .kicker {
+    color: theme('colors.ink.100');
+}
+
+.page-title {
+    font-size: 2.5rem;
+    font-weight: 500;
+}
+
+.section-title,
+.entry-title {
+    font-size: 1.35rem;
+    font-weight: 700;
+}
+
+.entry-title a {
+    color: inherit;
+    text-decoration: underline;
+    text-underline-offset: 0.15em;
+}
+
+.entry-title a:hover {
+    color: theme('colors.accent.700');
+    text-decoration: underline;
+}
+
+.dark .entry-title a:hover {
+    color: theme('colors.accent.200');
+}
+
+.kicker {
+    font-size: 1rem;
+    font-weight: 500;
+    color: theme('colors.ink.500');
+}
+
+.dark .kicker {
+    color: theme('colors.ink.300');
+}
+
+.dek {
+    font-size: 1.3125rem;
+    font-style: italic;
+    font-weight: 440;
+    line-height: 1.45;
+}
+
+.meta {
+    color: theme('colors.ink.500');
+    font-size: 1rem;
+    line-height: 1.4;
+}
+
+.dark .meta {
+    color: theme('colors.ink.300');
+}
+
+.prose {
+    font-size: 1.3125rem;
+    line-height: 1.45;
+    color: theme('colors.ink.900');
+}
+
+.dark .prose {
+    color: theme('colors.ink.100');
+}
+
+.prose p,
+p.prose {
+    margin-bottom: 1.15rem;
+}
+
+.prose p:last-child,
+p.prose:last-child {
+    margin-bottom: 0;
+}
+
+.prose a,
+a.underline {
+    text-underline-offset: 0.15em;
+}
+
+.prose a {
+    color: theme('colors.accent.600');
+    text-decoration: underline;
+}
+
+.dark .prose a {
+    color: theme('colors.accent.300');
+}
+
+.prose a:hover,
+a.underline:hover {
+    text-decoration: underline;
+}
+
+.prose a:hover {
+    color: theme('colors.accent.700');
+}
+
+.dark .prose a:hover {
+    color: theme('colors.accent.200');
+}
+
+.prose h2,
+.prose h3 {
+    font-family: theme('fontFamily.display');
+    font-weight: 700;
+    line-height: 1.3;
+    color: theme('colors.ink.900');
+}
+
+.dark .prose h2,
+.dark .prose h3 {
+    color: theme('colors.ink.100');
+}
+
+.prose h2 {
+    font-size: 1.35rem;
+    margin: 2rem 0 0.75rem;
+}
+
+.prose h3 {
+    font-size: 1.2rem;
+    margin: 1.5rem 0 0.5rem;
+}
+
+.prose ul,
+.prose ol,
+ul.prose,
+ol.prose {
+    margin: 0 0 1.15rem 1.5rem;
+}
+
+.prose ul,
+ul.prose {
+    list-style: disc;
+}
+
+.prose ol,
+ol.prose {
+    list-style: decimal;
+}
+
+.prose li {
+    margin-bottom: 0.4rem;
+}
+
+.prose li:last-child {
+    margin-bottom: 0;
+}
+
+.prose strong {
+    font-weight: 650;
+}
+
+.prose blockquote {
+    border-left: 2px solid theme('colors.rule.strong');
+    padding-left: 1rem;
+    font-style: italic;
+    margin-bottom: 1.15rem;
+}
+
+.prose hr {
+    border-color: theme('colors.rule.DEFAULT');
+    margin: 2rem 0;
+}
+
+.dark .prose hr {
+    border-color: theme('colors.rule.dark');
+}
+
+.prose pre {
+    background: theme('colors.paper.200');
+    border: 1px solid theme('colors.rule.DEFAULT');
+    border-radius: 2px;
+    font-size: 0.9em;
+    padding: 1rem;
+    overflow-x: auto;
+    margin-bottom: 1.15rem;
+}
+
+.dark .prose pre {
+    background: theme('colors.paper.800');
+    border-color: theme('colors.rule.dark');
+}
+
+.prose pre code {
+    background: transparent;
+    padding: 0;
+    font-size: inherit;
+    color: inherit;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -57,8 +288,248 @@ code {
     border-radius: 2px;
     color: #4A414B;
     font-family: theme('fontFamily.mono');
-    font-size: 0.875em;
+    font-size: 0.9em;
     padding: 0.125rem 0.25rem;
+}
+
+/* Washed brand mark. Source color is flattened to the page ink. */
+.mark {
+    width: 2.5rem;
+    height: 2.5rem;
+    flex: none;
+    object-fit: contain;
+    filter: grayscale(1) brightness(0);
+}
+
+.dark .mark {
+    filter: grayscale(1) brightness(0) invert(1);
+}
+
+.mark-text {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid theme('colors.ink.900');
+    border-radius: 999px;
+    color: theme('colors.ink.900');
+    font-family: theme('fontFamily.display');
+    font-size: 0.68rem;
+    letter-spacing: 0.04em;
+    line-height: 1;
+    filter: none;
+}
+
+.dark .mark-text {
+    border-color: theme('colors.ink.100');
+    color: theme('colors.ink.100');
+    filter: none;
+}
+
+/* Essay pages. The writing keeps a full measure. On a wide window the
+   byline and dates sit in a margin beside that measure. */
+.essay {
+    box-sizing: border-box;
+    width: min(100%, 41rem);
+    margin-inline: auto;
+    padding-inline: 1.5rem;
+    padding-bottom: 4.5rem;
+}
+
+.essay-header {
+    text-align: center;
+    padding-top: 4.75rem;
+    margin-bottom: 3.5rem;
+}
+
+.essay .page-title {
+    margin-bottom: 0.85rem;
+    line-height: 1.05;
+}
+
+.essay .dek {
+    margin-top: 0;
+    line-height: 1.5;
+}
+
+.essay .prose {
+    line-height: 1.6;
+}
+
+.essay .prose p {
+    margin-bottom: 1.45rem;
+}
+
+.essay .prose > p:first-of-type::first-letter {
+    font-family: "Holzschnitt-Initialen", "Alegreya", serif;
+    float: left;
+    font-size: 6.2rem;
+    line-height: 0.82;
+    padding: 0.28rem 0.55rem 0.05rem 0;
+    font-weight: 400;
+    color: #251C26;
+}
+
+.dark .essay .prose > p:first-of-type::first-letter {
+    color: #ECE7ED;
+}
+
+.essay .prose hr {
+    margin: 2.75rem 0;
+}
+
+.essay .side {
+    margin-bottom: 0.4rem;
+}
+
+.byline {
+    color: theme('colors.ink.500');
+    font-size: 1rem;
+    line-height: 1.45;
+}
+
+.dark .byline {
+    color: theme('colors.ink.300');
+}
+
+.byline .author,
+.byline .tags {
+    display: block;
+    font-family: theme('fontFamily.display');
+    letter-spacing: 0.04em;
+}
+
+.byline .author i {
+    font-family: theme('fontFamily.body');
+    font-style: italic;
+    font-weight: 440;
+    letter-spacing: 0;
+}
+
+.feed-title {
+    font-size: 1.3125rem;
+    font-weight: 440;
+    line-height: 1.35;
+    margin: 0;
+}
+
+.feed-title a {
+    color: theme('colors.accent.600');
+    text-decoration: underline;
+    text-underline-offset: 0.15em;
+}
+
+.dark .feed-title a {
+    color: theme('colors.accent.300');
+}
+
+.feed-title a:hover {
+    color: theme('colors.accent.700');
+    text-decoration: underline;
+}
+
+.dark .feed-title a:hover {
+    color: theme('colors.accent.200');
+}
+
+.feed-summary {
+    margin: 0.2rem 0 0;
+}
+
+.essay .entry {
+    margin-bottom: 1.75rem;
+}
+
+.essay .entry:last-child {
+    margin-bottom: 0;
+}
+
+.essay .prose h2 a.anchor,
+.essay .prose h2 a.anchor:hover {
+    color: inherit;
+    text-decoration: none;
+    opacity: 0;
+    margin-left: 0.35em;
+    font-size: 0.85em;
+}
+
+.essay .prose h2:hover a.anchor,
+.essay .prose h2:focus-within a.anchor {
+    opacity: 0.55;
+}
+
+.essay .prose :not(pre) > code {
+    background: none;
+    padding: 0;
+    color: theme('colors.accent.600');
+    font-weight: 500;
+}
+
+.dark .essay .prose :not(pre) > code {
+    color: theme('colors.accent.300');
+}
+
+.essay .prose pre {
+    border-left: 3px solid theme('colors.rule.strong');
+}
+
+.dark .essay .prose pre {
+    border-left-color: theme('colors.rule.dark-strong');
+}
+
+.prose table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.95rem;
+    margin: 0 0 1.15rem;
+    border-block: 2px solid theme('colors.ink.900');
+}
+
+.dark .prose table {
+    border-block-color: theme('colors.ink.100');
+}
+
+.prose th,
+.prose td {
+    text-align: left;
+    padding: 0.4rem 0.6rem 0.4rem 0;
+    vertical-align: top;
+}
+
+.prose thead th {
+    font-family: theme('fontFamily.display');
+    font-weight: 500;
+    letter-spacing: 0.03em;
+}
+
+.prose tbody tr:first-child td {
+    border-top: 1px solid theme('colors.rule.DEFAULT');
+}
+
+.dark .prose tbody tr:first-child td {
+    border-top-color: theme('colors.rule.dark');
+}
+
+@media (min-width: 68rem) {
+    .essay {
+        width: min(100%, 66rem);
+        padding-right: calc(1.5rem + 20rem);
+    }
+
+    .essay .side {
+        float: right;
+        clear: right;
+        width: 14.5rem;
+        margin-right: -19.5rem;
+        margin-bottom: 0;
+        text-align: left;
+    }
+
+    .essay-header::after,
+    .essay .entry::after {
+        content: "";
+        display: block;
+        clear: both;
+    }
 }
 
 .dark kbd,
