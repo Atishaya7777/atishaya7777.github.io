@@ -3,7 +3,64 @@ import DocLinks from '../components/DocLinks/DocLinks.astro';
 import Mark from '../components/Mark/Mark.astro';
 import Layout from '../layouts/Layout.astro';
 import routes from '../global/routes';
-import { people, groups, refs, a, peopleHtml } from '../global/people';
+import { people, groups, a, peopleHtml } from '../global/people';
+
+const structuredData = {
+	"@context": "https://schema.org",
+	"@type": "ProfilePage",
+	name: "Works — Atishaya Maharjan",
+	url: "https://atishaya7777.github.io/works",
+	mainEntity: {
+		"@type": "Person",
+		name: "Atishaya Maharjan",
+		url: "https://atishaya7777.github.io",
+		jobTitle: "Software Engineer & Researcher",
+		worksFor: [
+			{ "@type": "Organization", name: "LG Electronics" },
+			{ "@type": "Organization", name: "Vibecore", url: "https://vibecore.cx/" },
+		],
+	},
+};
+
+// Minimal inline SVG diagrams — currentColor so they theme with the entry's
+// margin note; opacity differences (not a second colour) separate tour edges
+// from the faint background graph.
+const spatialGraphDiagram = `
+	<svg viewBox="0 0 200 140" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A Hamiltonian path connecting scattered points, with faint background edges of the underlying graph">
+		<g stroke="currentColor" stroke-width="1" stroke-dasharray="2 3" opacity="0.3" fill="none">
+			<line x1="20" y1="110" x2="90" y2="95"/>
+			<line x1="55" y1="30" x2="170" y2="80"/>
+			<line x1="90" y1="95" x2="150" y2="120"/>
+		</g>
+		<polyline points="20,110 55,30 60,70 90,95 130,40 170,80 150,120" fill="none" stroke="currentColor" stroke-width="2"/>
+		<g fill="currentColor">
+			<circle cx="20" cy="110" r="4"/>
+			<circle cx="55" cy="30" r="4"/>
+			<circle cx="60" cy="70" r="4"/>
+			<circle cx="90" cy="95" r="4"/>
+			<circle cx="130" cy="40" r="4"/>
+			<circle cx="170" cy="80" r="4"/>
+			<circle cx="150" cy="120" r="4"/>
+		</g>
+	</svg>
+`;
+
+const winlocateDiagram = `
+	<svg viewBox="0 0 200 140" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A city grid with a highlighted zoning block and a location marker">
+		<g stroke="currentColor" stroke-width="1" opacity="0.35">
+			<line x1="20" y1="10" x2="20" y2="130"/>
+			<line x1="70" y1="10" x2="70" y2="130"/>
+			<line x1="120" y1="10" x2="120" y2="130"/>
+			<line x1="170" y1="10" x2="170" y2="130"/>
+			<line x1="10" y1="30" x2="190" y2="30"/>
+			<line x1="10" y1="70" x2="190" y2="70"/>
+			<line x1="10" y1="110" x2="190" y2="110"/>
+		</g>
+		<rect x="70" y="30" width="50" height="40" fill="currentColor" opacity="0.15" stroke="currentColor" stroke-width="1.5"/>
+		<circle cx="100" cy="50" r="7" fill="none" stroke="currentColor" stroke-width="2"/>
+		<circle cx="100" cy="50" r="2.5" fill="currentColor"/>
+	</svg>
+`;
 
 const experience = [
 	{
@@ -68,7 +125,7 @@ const research = [
 		orgUrl: groups.gada.url,
 		supervisors: [people.durocher, people.naredla, people.zhu, people.miller],
 		points: [
-			`Fuel-efficient collaborative delivery: an O(n²) algorithm for the line-restricted setting (improving the previous O(n³) bound from ${a(refs.walcom2025.url, refs.walcom2025.label)}), an O(n³) algorithm for the L1 setting, and an NP-hardness proof for the Euclidean setting, where the L1 algorithm gives a √2-approximation.`,
+			'Fuel-efficient collaborative delivery for drones with different fuel rates.',
 			'Developed an approximation algorithm for Hamiltonian-path optimization in spatially embedded graphs with visualization and randomized testing across 100+ synthetic instances.',
 			'Improved a noncrossing spanning-tree research library by 30% and strengthened its Python testing, documentation, and development practices.',
 		],
@@ -92,6 +149,7 @@ const research = [
 		points: [
 			'Extended diffusion-based learning to higher-order relational data by implementing 4 Hypergraph Neural Diffusion variants with PyTorch and PyTorch Geometric.',
 			'Built an MLflow pipeline tracking configurations, metrics, and evaluations for 25+ experiments across 5+ datasets.',
+			`Built and open-sourced ${a('https://github.com/Atishaya7777/Hypergraph_GRAND', 'Hypergraph_GRAND')}, a training/validation CLI supporting 16 datasets, multi-seed parameter sweeps, and automated heatmap/LaTeX reporting.`,
 		],
 	},
 	{
@@ -150,6 +208,16 @@ const projects = [
 			'AI-powered, role-specific knowledge management system (144 commits, 4 collaborators). Integrated Pinecone, Jira, Redis, and PostgreSQL with interactive charts. Implemented retrieval-augmented generation with role-based access controls across 4 integrated systems. Built a model-routing layer with dynamic model selection and fallback policies. Demoed to 7 users at Sprint to Innovate 2026; pitched for the CIPS Manitoba Challenge.',
 	},
 	{
+		title: 'Hypergraph_GRAND',
+		year: '2025–Present',
+		stack: 'Python, PyTorch, MLflow',
+		description:
+			'Training and validation CLI for Hypergraph Neural Diffusion across 16 supported datasets, with single-dataset and batch modes and hyperedge-loading validation checks. Automated multi-seed parameter sweeps to compare numerical integration schemes and diffusion settings, with a fast mode for reduced test configurations. Exports batch results to JSON and generates heatmaps and LaTeX reports from MLflow run metrics for cross-run comparison.',
+		links: [
+			{ href: 'https://github.com/Atishaya7777/Hypergraph_GRAND', label: 'GitHub' },
+		],
+	},
+	{
 		title: 'WinLocate',
 		year: '2026',
 		stack: 'React, Socrata API, Full-Stack, Civic Data',
@@ -159,6 +227,7 @@ const projects = [
 			{ href: routes.winlocate, label: 'Note' },
 			{ href: 'https://www.linkedin.com/posts/edwinnipeg_winnipeg-opendata-datathon-activity-7436856469112901632-dLVI', label: 'Announcement' },
 		],
+		diagram: winlocateDiagram,
 	},
 	{
 		title: 'Get Good Grades',
@@ -176,6 +245,7 @@ const projects = [
 		stack: 'Python, Algorithms, Visualisation',
 		description:
 			'Modelled Hamiltonian paths in ℝ² for approximation algorithms. Generated 100+ randomised instances, built visualisation pipelines, and validated algorithm behaviour across synthetic inputs.',
+		diagram: spatialGraphDiagram,
 	},
 	{
 		title: 'Hurlbert–Kamat Property in Perfect m-ary Trees',
@@ -198,14 +268,22 @@ const projects = [
 		description:
 			'1st place among 41 teams (2026) and 2nd place among 25+ teams (2025) at the annual CSSA Capture the Flag competition. Achieved 3rd place for Computational Sciences in the Summer Undergraduate Research Experience poster competition among 50+ student researchers.',
 	},
+	{
+		title: 'CyberSci Regionals, Winnipeg — 1st Place',
+		year: '2026',
+		stack: 'Capture the Flag, Cybersecurity',
+		description:
+			'Represented the University of Manitoba at the inaugural regional CyberSci CTF, placing 1st among 6 teams with 27 students from 4 institutions.',
+	},
 ];
 
 const skills = [
 	{ label: 'Languages', value: 'JavaScript, TypeScript, Python, Java, C, C++, R, SageMath, Bash, SQL' },
-	{ label: 'Databases', value: 'PostgreSQL, MongoDB, DynamoDB, SQLite, MSSQL, Pinecone (Vector DB), Redis' },
-	{ label: 'Web Frameworks', value: 'Next.js, React.js, FastAPI, Node.js, Astro' },
+	{ label: 'Databases', value: 'PostgreSQL, MongoDB, DynamoDB, SQLite, MSSQL, Supabase, Pinecone (Vector DB), Redis' },
+	{ label: 'Web Frameworks', value: 'Next.js, React.js, FastAPI, Node.js, Astro, Vite, Mapbox' },
 	{ label: 'ML / Data', value: 'PyTorch, PyTorch Geometric, NumPy, SciPy, Scikit-learn, MLFlow, Pandas' },
-	{ label: 'Cloud & Infrastructure', value: 'AWS EC2, S3, DynamoDB, IAM, EBS/EFS, Docker, GitHub Actions, Linux' },
+	{ label: 'AI Engineering', value: 'RAG, LLM routing and fallbacks, Vapi, Codex CLI' },
+	{ label: 'Cloud & Infrastructure', value: 'AWS EC2, S3, DynamoDB, IAM, EBS/EFS, Terraform, Docker, Kubernetes, GitHub Actions, Linux' },
 	{ label: 'Engineering Practices', value: 'CI/CD, API design, integration testing, automated testing, reproducible experimentation' },
 	{ label: 'Specializations', value: 'Full-stack development, cloud infrastructure, ML systems, geospatial systems' },
 	{ label: 'Developer Tools', value: 'Git, Tmux, Neovim, VS Code, IntelliJ, Figma, Jupyter' },
@@ -213,8 +291,8 @@ const skills = [
 ];
 ---
 
-<Layout title="Works — Atishaya Maharjan" description="Software engineering and research work by Atishaya Maharjan — full-stack development in React, TypeScript, and Python, plus algorithms and graph-theory research at the University of Manitoba.">
-	<div class="reading">
+<Layout title="Works — Atishaya Maharjan" description="Software engineering and research work by Atishaya Maharjan — full-stack development in React, TypeScript, and Python, plus algorithms and graph-theory research at the University of Manitoba." structuredData={structuredData}>
+	<div class="reading with-margins">
 
 		<header class="pt-16 pb-10 text-center">
 			<h1 class="page-title">Works</h1>
@@ -229,15 +307,18 @@ const skills = [
 			<h2 class="section-title">Professional Experience</h2>
 			<div class="space-y-10">
 				{experience.map((job) => (
-					<div>
-						<p class="meta">{job.dates}</p>
-						<div class="mt-1 flex items-center gap-3">
-							{job.mark && <Mark src={job.mark} label={job.org} />}
-							<h3 class="entry-title">{job.role}</h3>
-						</div>
-						<p class="prose mt-3">
-							{job.url ? <a href={job.url} target="_blank" rel="noopener noreferrer">{job.org}</a> : job.org}{job.place && `, ${job.place}`}
-						</p>
+					<div class="entry">
+						<aside class="side">
+							<p class="meta">{job.dates}</p>
+							<div class="mt-1 flex items-center gap-2">
+								{job.mark && <Mark src={job.mark} label={job.org} />}
+								<p class="prose">
+									{job.url ? <a href={job.url} target="_blank" rel="noopener noreferrer">{job.org}</a> : job.org}
+								</p>
+							</div>
+							{job.place && <p class="meta mt-1">{job.place}</p>}
+						</aside>
+						<h3 class="entry-title">{job.role}</h3>
 						<ul class="prose mt-3">
 							{job.points.map((point) => (
 								<li>{point}</li>
@@ -255,21 +336,23 @@ const skills = [
 			<h2 class="section-title">Research</h2>
 			<div class="space-y-10">
 				{research.map((position) => (
-					<div>
-						<p class="meta">{position.dates}</p>
-						<h3 class="entry-title mt-1">{position.role}</h3>
-						<p class="prose mt-3">
-							{position.orgUrl ? (
-								<a href={position.orgUrl} target="_blank" rel="noopener noreferrer">{position.org}</a>
-							) : (
-								position.org
-							)}
-						</p>
-						{position.supervisors.length > 0 && (
-							<p class="prose mt-3">
-								{position.supervisors.length > 1 ? 'Supervisors' : 'Supervisor'}: <Fragment set:html={peopleHtml(position.supervisors)} />
+					<div class="entry">
+						<aside class="side">
+							<p class="meta">{position.dates}</p>
+							<p class="prose mt-1">
+								{position.orgUrl ? (
+									<a href={position.orgUrl} target="_blank" rel="noopener noreferrer">{position.org}</a>
+								) : (
+									position.org
+								)}
 							</p>
-						)}
+							{position.supervisors.length > 0 && (
+								<p class="prose mt-3">
+									{position.supervisors.length > 1 ? 'Supervisors' : 'Supervisor'}: <Fragment set:html={peopleHtml(position.supervisors)} />
+								</p>
+							)}
+						</aside>
+						<h3 class="entry-title">{position.role}</h3>
 						<ul class="prose mt-3">
 							{position.points.map((point) => (
 								<li set:html={point} />
@@ -287,15 +370,19 @@ const skills = [
 			<h2 class="section-title">Projects &amp; Achievements</h2>
 			<div class="space-y-10">
 				{projects.map((project) => (
-					<div>
-						<p class="meta">{project.year}</p>
-						<div class="mt-1 flex items-center gap-3">
-							{project.mark && <Mark src={project.mark} label={project.title} />}
-							<h3 class="entry-title">{project.title}</h3>
-						</div>
-						<p class="meta mt-1">{project.stack}</p>
+					<div class="entry">
+						<aside class="side">
+							{project.diagram ? (
+								<div class="diagram text-ink-500 dark:text-ink-300" set:html={project.diagram} />
+							) : project.mark && (
+								<Mark src={project.mark} label={project.title} />
+							)}
+							<p class="meta mt-2">{project.year}</p>
+							<p class="meta mt-1">{project.stack}</p>
+							<DocLinks links={project.links} />
+						</aside>
+						<h3 class="entry-title">{project.title}</h3>
 						<p class="prose mt-3">{project.description}</p>
-						<DocLinks links={project.links} />
 					</div>
 				))}
 			</div>

@@ -1,0 +1,75 @@
+---
+import Layout from '../layouts/Layout.astro';
+
+const structuredData = {
+	"@context": "https://schema.org",
+	"@type": "WebPage",
+	name: "Colophon — Atishaya Maharjan",
+	url: "https://atishaya7777.github.io/colophon",
+	about: {
+		"@type": "Person",
+		name: "Atishaya Maharjan",
+		url: "https://atishaya7777.github.io",
+	},
+};
+---
+
+<Layout title="Colophon — Atishaya Maharjan" description="Notes on the typography, colour, and tooling behind this site." structuredData={structuredData}>
+	<div class="reading">
+
+		<header class="pt-16 pb-10 text-center">
+			<h1 class="page-title">Colophon</h1>
+			<p class="dek mt-4">
+				A short note on how this site is set, coloured, and built.
+			</p>
+		</header>
+
+		<hr class="border-rule dark:border-rule-dark" />
+
+		<section class="py-10">
+			<h2 class="section-title">Typography</h2>
+			<div class="prose">
+				<p>
+					Body text and headings are set in <strong class="font-semibold text-ink-900 dark:text-ink-100">Alegreya</strong>,
+					a serif designed for literary typography, with <strong class="font-semibold text-ink-900 dark:text-ink-100">Alegreya
+					Small Caps</strong> for display titles and section kickers. Code and metadata use
+					<strong class="font-semibold text-ink-900 dark:text-ink-100">JetBrains Mono</strong>. Essays and notes open with a
+					drop cap set in <strong class="font-semibold text-ink-900 dark:text-ink-100">Holzschnitt-Initialen</strong>, a
+					freeware woodcut-initial face by Paul Lloyd.
+				</p>
+			</div>
+		</section>
+
+		<hr class="border-rule dark:border-rule-dark" />
+
+		<section class="py-10">
+			<h2 class="section-title">Colour</h2>
+			<div class="prose">
+				<p>
+					The palette is a paper-matte academic one: a violet-cast ivory page in light mode, a plum-black page in dark
+					mode, and a deep aubergine accent for links and emphasis, carried over from an earlier logo. Surfaces stay
+					flat — no shadows, no gradients, no animation beyond colour and opacity transitions.
+				</p>
+			</div>
+		</section>
+
+		<hr class="border-rule dark:border-rule-dark" />
+
+		<section class="py-10">
+			<h2 class="section-title">Built With</h2>
+			<div class="prose">
+				<p>
+					The site is built with <a href="https://astro.build/" target="_blank" rel="noopener noreferrer">Astro</a> and
+					<a href="https://tailwindcss.com/" target="_blank" rel="noopener noreferrer">Tailwind CSS</a>, rendered to
+					static HTML with a single React island for the dark-mode toggle. It deploys via GitHub Actions to GitHub
+					Pages.
+				</p>
+				<p>
+					The source is on
+					<a href="https://github.com/Atishaya7777/atishaya7777.github.io" target="_blank" rel="noopener noreferrer">GitHub</a>.
+				</p>
+			</div>
+		</section>
+
+	</div>
+</Layout>

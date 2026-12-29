@@ -21,6 +21,10 @@ export default function DarkModeToggle() {
             document.documentElement.classList.remove('dark');
             localStorage.setItem('theme', 'light');
         }
+        const favicon = document.getElementById('favicon') as HTMLLinkElement | null;
+        if (favicon) {
+            favicon.href = dark ? '/favicon-dark.svg' : '/favicon-light.svg';
+        }
     }, [dark, mounted]);
 
     if (!mounted) {

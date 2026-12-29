@@ -68,13 +68,13 @@ body {
 }
 
 .page-title {
-    font-size: 2.5rem;
+    font-size: 2.1rem;
     font-weight: 500;
 }
 
 .section-title,
 .entry-title {
-    font-size: 1.35rem;
+    font-size: 1.15rem;
     font-weight: 700;
 }
 
@@ -94,7 +94,7 @@ body {
 }
 
 .kicker {
-    font-size: 1rem;
+    font-size: 0.9rem;
     font-weight: 500;
     color: theme('colors.ink.500');
 }
@@ -104,7 +104,7 @@ body {
 }
 
 .dek {
-    font-size: 1.3125rem;
+    font-size: 1.1rem;
     font-style: italic;
     font-weight: 440;
     line-height: 1.45;
@@ -112,7 +112,7 @@ body {
 
 .meta {
     color: theme('colors.ink.500');
-    font-size: 1rem;
+    font-size: 0.9rem;
     line-height: 1.4;
 }
 
@@ -121,7 +121,7 @@ body {
 }
 
 .prose {
-    font-size: 1.3125rem;
+    font-size: 1.0625rem;
     line-height: 1.45;
     color: theme('colors.ink.900');
 }
@@ -362,7 +362,7 @@ code {
 .essay .prose > p:first-of-type::first-letter {
     font-family: "Holzschnitt-Initialen", "Alegreya", serif;
     float: left;
-    font-size: 6.2rem;
+    font-size: 5rem;
     line-height: 0.82;
     padding: 0.28rem 0.55rem 0.05rem 0;
     font-weight: 400;
@@ -530,6 +530,132 @@ code {
         display: block;
         clear: both;
     }
+}
+
+/* CV pages (works, research): the same Tufte-style margin-note mechanism as
+   .essay, kept separate so it doesn't pull in essay-only prose styling
+   (drop caps, wider line-height) meant for long-form writing. */
+@media (min-width: 68rem) {
+    .with-margins {
+        width: min(100%, 66rem);
+        padding-right: calc(1.5rem + 20rem);
+    }
+
+    .with-margins .side {
+        float: right;
+        clear: right;
+        width: 14.5rem;
+        margin-right: -19.5rem;
+        margin-bottom: 0;
+        text-align: left;
+    }
+
+    .with-margins .entry::after {
+        content: "";
+        display: block;
+        clear: both;
+    }
+}
+
+.side .mark {
+    width: 2rem;
+    height: 2rem;
+}
+
+.side .prose {
+    font-size: 1rem;
+    line-height: 1.4;
+}
+
+.side .prose p {
+    margin-bottom: 0.5rem;
+}
+
+.side .diagram {
+    width: 100%;
+    height: auto;
+    margin-bottom: 0.6rem;
+}
+
+/* Formal results, set the way LaTeX actually sets a theorem environment:
+   no border, no background — just an italic statement with a bold,
+   upright, run-in label. */
+.theorem-box {
+    margin: 1.25rem 0;
+}
+
+.theorem-box .prose {
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+.theorem-box .prose p {
+    font-style: italic;
+    margin: 0.75rem 0;
+}
+
+.theorem-box .prose p:first-child {
+    margin-top: 0;
+}
+
+.theorem-box .prose p:last-child {
+    margin-bottom: 0;
+}
+
+.theorem-box .prose strong {
+    font-style: normal;
+}
+
+/* Segmented filter control (Experience / Selected Works). */
+.filter-btn {
+    font-family: theme('fontFamily.display');
+    font-size: 0.85rem;
+    letter-spacing: 0.02em;
+    padding: 0.3rem 0.85rem;
+    border: 1px solid theme('colors.rule.strong');
+    color: theme('colors.ink.500');
+    background: transparent;
+    cursor: pointer;
+    transition: color 0.2s, border-color 0.2s, background-color 0.2s;
+}
+
+.dark .filter-btn {
+    border-color: theme('colors.rule.dark-strong');
+    color: theme('colors.ink.300');
+}
+
+.filter-btn:first-child {
+    border-radius: 999px 0 0 999px;
+}
+
+.filter-btn:last-child {
+    border-radius: 0 999px 999px 0;
+}
+
+.filter-btn + .filter-btn {
+    border-left: none;
+}
+
+.filter-btn:hover {
+    color: theme('colors.accent.700');
+}
+
+.dark .filter-btn:hover {
+    color: theme('colors.accent.200');
+}
+
+.filter-btn.is-active {
+    background: theme('colors.paper.200');
+    color: theme('colors.accent.600');
+    border-color: theme('colors.accent.600');
+    position: relative;
+    z-index: 1;
+}
+
+.dark .filter-btn.is-active {
+    background: theme('colors.paper.800');
+    color: theme('colors.accent.300');
+    border-color: theme('colors.accent.300');
 }
 
 .dark kbd,

@@ -27,9 +27,26 @@ const topics = [
 		description: "Have a concept you're stuck on? Want to share a pedagogy insight? I'm always happy to help or learn something new.",
 	},
 ];
+
+const structuredData = {
+	"@context": "https://schema.org",
+	"@type": "ContactPage",
+	name: "Contact — Atishaya Maharjan",
+	url: "https://atishaya7777.github.io/contact",
+	about: {
+		"@type": "Person",
+		name: "Atishaya Maharjan",
+		email: "mailto:atishaya7777@gmail.com",
+		url: "https://atishaya7777.github.io",
+		sameAs: [
+			"https://github.com/Atishaya7777",
+			"https://www.linkedin.com/in/atishaya-maharjan07",
+		],
+	},
+};
 ---
 
-<Layout title="Contact — Atishaya Maharjan" description="Get in touch with Atishaya Maharjan for research collaborations, academic enquiries, or software engineering discussions.">
+<Layout title="Contact — Atishaya Maharjan" description="Get in touch with Atishaya Maharjan for research collaborations, academic enquiries, or software engineering discussions." structuredData={structuredData}>
 	<div class="reading">
 
 		<header class="pt-16 pb-10 text-center">

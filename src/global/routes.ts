@@ -6,7 +6,8 @@ const routes = {
 	contact: '/contact',
 	eknepal: '/projects/eknepal',
 	winlocate: '/projects/winlocate',
-	getGoodGrades: '/projects/get-good-grades'
+	getGoodGrades: '/projects/get-good-grades',
+	colophon: '/colophon',
 };
 
 export default routes;

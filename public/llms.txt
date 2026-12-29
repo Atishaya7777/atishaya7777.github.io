@@ -1,0 +1,30 @@
+# Atishaya Maharjan
+
+> Computer Science & Mathematics student at the University of Manitoba, researcher in algorithms and computational geometry, and software engineer at LG Electronics and Vibecore.
+
+Joint Honours in Computer Science and Mathematics (minor in Statistics), expected May 2027. Works on geometric algorithms, combinatorics, and combinatorial optimization under uncertainty, with the GADA Lab, the MXML combinatorics lab, and the Terrabyte Machine Learning Research Group, all at the University of Manitoba.
+
+## Pages
+
+- [Home](https://atishaya7777.github.io/): Curriculum vitae — education, experience, preprints, selected works, teaching and service.
+- [Works](https://atishaya7777.github.io/works): Full professional experience, research positions, projects, and technical skills.
+- [Research](https://atishaya7777.github.io/research): Research positions, preprints and working papers, talks, and ongoing investigations.
+- [Blog](https://atishaya7777.github.io/blog): Notes on mathematics, algorithms, and software engineering.
+- [Contact](https://atishaya7777.github.io/contact): Email and links for research collaboration or technical discussion.
+- [Colophon](https://atishaya7777.github.io/colophon): Typography, colour, and tooling behind this site.
+
+## Research
+
+- Geometric Algorithms and Hardness for Fuel-Efficient Collaborative Delivery (manuscript in preparation) — with Stéphane Durocher and Anurag Murty Naredla, GADA Lab.
+- HK Property in Perfect Binary Trees (preprint) — with Andrii Arman and Mahsa N. Shirazi, MXML. [PDF](https://atishaya7777.github.io/assets/hk_perfect_binary_trees.pdf)
+- Wiener Index (exploratory report). [PDF](https://atishaya7777.github.io/assets/wiener-index.pdf)
+
+## Résumés
+
+- [Research CV (PDF)](https://atishaya7777.github.io/assets/atishaya_research_resume.pdf)
+- [Industry résumé (PDF)](https://atishaya7777.github.io/assets/atishaya_swe_resume.pdf)
+
+## Elsewhere
+
+- [GitHub](https://github.com/Atishaya7777)
+- [LinkedIn](https://www.linkedin.com/in/atishaya-maharjan07)

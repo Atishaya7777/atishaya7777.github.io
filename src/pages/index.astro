@@ -4,8 +4,9 @@ import Icon from '../components/Icon/Icon.astro';
 import Mark from '../components/Mark/Mark.astro';
 import Layout from '../layouts/Layout.astro';
 import Seal from '../components/Seal/Seal.astro';
+import FilterControl from '../components/FilterControl/FilterControl.astro';
 import routes from '../global/routes';
-import { people, groups, refs } from '../global/people';
+import { people, groups, refs, peopleHtml } from '../global/people';
 
 const structuredData = {
 	"@context": "https://schema.org",
@@ -60,9 +61,19 @@ const contents = [
 	structuredData={structuredData}
 >
 
-	<article class="reading">
+	<article class="reading with-margins">
 
-		<header class="pt-16 pb-10 text-center">
+		<header class="entry pt-16 pb-10 text-center">
+			<aside class="side text-left">
+				<p class="meta">Winnipeg, Canada</p>
+				<p class="prose mt-3">
+					<a href="/assets/atishaya_research_resume.pdf" target="_blank" rel="noopener noreferrer">Research CV [PDF]</a><br />
+					<a href="/assets/atishaya_swe_resume.pdf" target="_blank" rel="noopener noreferrer">Industry résumé [PDF]</a><br />
+					<a href="mailto:atishaya7777@gmail.com">Email</a><br />
+					<a href="https://github.com/Atishaya7777" target="_blank" rel="noopener noreferrer">GitHub</a><br />
+					<a href="https://www.linkedin.com/in/atishaya-maharjan07" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+				</p>
+			</aside>
 			<div class="flex justify-center mb-5">
 				<Seal class="w-12 h-12 text-ink-500 dark:text-ink-300" />
 			</div>
@@ -70,21 +81,17 @@ const contents = [
 			<h1 class="page-title">Atishaya Maharjan</h1>
 			<p class="dek mt-4">Joint Honours, Computer Science &amp; Mathematics</p>
 			<p class="dek mt-2">LG Electronics and Vibecore</p>
-			<nav class="mt-6 flex flex-wrap items-center justify-center gap-x-4 gap-y-1 text-base" aria-label="Profile links">
-				<a class="underline text-accent-600 dark:text-accent-300" href="/assets/atishaya_research_resume.pdf" target="_blank" rel="noopener noreferrer">Research CV [PDF]</a>
-				<a class="underline text-accent-600 dark:text-accent-300" href="/assets/atishaya_swe_resume.pdf" target="_blank" rel="noopener noreferrer">Industry résumé [PDF]</a>
-				<a class="underline text-accent-600 dark:text-accent-300" href="mailto:atishaya7777@gmail.com">Email</a>
-				<a class="underline text-accent-600 dark:text-accent-300" href="https://github.com/Atishaya7777" target="_blank" rel="noopener noreferrer">GitHub</a>
-				<a class="underline text-accent-600 dark:text-accent-300" href="https://www.linkedin.com/in/atishaya-maharjan07" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-			</nav>
-			<p class="meta mt-6">Winnipeg, Canada</p>
 		</header>
 
 		<!-- Double rule, in the manner of a paper's title block -->
 		<hr class="border-t-4 border-double border-ink-900 dark:border-ink-100" />
 
-		<section class="py-10">
+		<section class="entry py-10">
 			<h2 class="section-title">Abstract</h2>
+			<aside class="side">
+				<p class="meta">Collaborators</p>
+				<p class="prose mt-1" set:html={peopleHtml([people.durocher, people.naredla, people.henry])} />
+			</aside>
 			<div class="prose">
 				<p>
 					I am a final-year Joint Honours student in Computer Science and Mathematics at the University of
@@ -155,107 +162,100 @@ const contents = [
 		<!-- ── 3. Experience ── -->
 		<section id="experience" class="py-10 scroll-mt-20">
 			<h2 class="section-title">Experience</h2>
+			<FilterControl />
 			<div class="space-y-8">
-				<div>
-					<p class="meta">Mar 2024 – Present</p>
-					<div class="mt-1 flex items-center gap-3">
-						<Mark src="/marks/lg.svg" label="LG Electronics" />
-						<h3 class="entry-title">LG Electronics</h3>
-					</div>
-					<p class="meta mt-1">Software Engineer, Englewood Cliffs, USA (Remote)</p>
-					<ul class="prose mt-3">
-						<li>
-							Shipped Next.js, Redux, and TypeScript B2B platform features for 1,000+ vendors, contributing to a
-							25% engagement lift.
-						</li>
-						<li>Built analytics adopted by 6+ teams and AI search with 35 ms lower latency.</li>
-						<li>Checkout workflows drove a 15% conversion lift.</li>
-					</ul>
-				</div>
-
-				<div>
-					<p class="meta">Present</p>
-					<div class="mt-1 flex items-center gap-3">
-						<Mark src="/marks/vibecore.png" label="Vibecore" />
-						<h3 class="entry-title">Vibecore</h3>
-					</div>
-					<p class="meta mt-1">Tech Lead, Remote</p>
-					<ul class="prose mt-3">
-						<li>
-							Lead a small team building a GitHub-native software verification platform for founders who build with
-							AI coding tools.
-						</li>
-						<li>Automated CI/CD deployments from GitHub Actions to AWS EC2.</li>
-						<li>
-							Configured S3, DynamoDB, IAM permissions, and EBS/EFS storage for cloud-hosted application workflows.
-						</li>
-					</ul>
-				</div>
-
-				<div>
-					<p class="meta">Jun 2025 – Jan 2026</p>
-					<h3 class="entry-title mt-1">Hoek Insights</h3>
-					<p class="meta mt-1">Software Engineer, Amsterdam, Netherlands (Remote)</p>
-					<ul class="prose mt-3">
-						<li>
-							Engineered a Python package for Three.js visualizations in Jupyter, reducing render time by 38% and
-							bundle size by 25%.
-						</li>
-						<li>
-							Shipped a FastAPI and PostgreSQL MVP with 18+ endpoints, below 200 ms staging latency, and 95%
-							integration-test coverage.
-						</li>
-					</ul>
-				</div>
-
-				<div>
-					<p class="meta">Mar 2024 – Present</p>
-					<h3 class="entry-title mt-1"><a href={groups.gada.url} target="_blank" rel="noopener noreferrer">GADA Lab</a></h3>
-					<p class="meta mt-1">Undergraduate Researcher, Algorithms &amp; Computational Geometry, University of Manitoba</p>
+				<div class="entry" data-category="swe">
+					<aside class="side">
+						<p class="meta">Mar 2024 – Present</p>
+						<div class="mt-1 flex items-center gap-2">
+							<Mark src="/marks/lg.svg" label="LG Electronics" />
+							<p class="prose">LG Electronics</p>
+						</div>
+						<p class="meta mt-1">Software Engineer, Englewood Cliffs, USA (Remote)</p>
+					</aside>
+					<h3 class="entry-title">LG Electronics</h3>
 					<p class="prose mt-3">
-						Supervisors: <a href={people.durocher.url} target="_blank" rel="noopener noreferrer">Dr. Stephane Durocher</a>,
-						<a href={people.naredla.url} target="_blank" rel="noopener noreferrer">Dr. Anurag Murty Naredla</a>,
-						<a href={people.zhu.url} target="_blank" rel="noopener noreferrer">Dr. Leqi (Jimmy) Zhu</a> &amp;
-						<a href={people.miller.url} target="_blank" rel="noopener noreferrer">Dr. Avery Miller</a>
+						Shipped Next.js, Redux, and TypeScript B2B platform features for 1,000+ vendors — a 25% engagement
+						lift, 35 ms lower AI-search latency, and a 15% conversion lift in checkout flows.
 					</p>
-					<ul class="prose mt-3">
-						<li>
-							Fuel-efficient collaborative delivery: an O(n²) algorithm for the line-restricted setting, improving the
-							previous O(n³) from <a href={refs.walcom2025.url} target="_blank" rel="noopener noreferrer">WALCOM 2025</a>.
-						</li>
-						<li>
-							An O(n³) algorithm for the L1 setting, and NP-hardness for the Euclidean setting, where the L1 algorithm
-							gives a √2-approximation.
-						</li>
-						<li>Built Hamiltonian-path approximation and randomized testing tooling across 100+ instances.</li>
-					</ul>
 				</div>
 
-				<div>
-					<p class="meta">Sep 2026 – Apr 2027</p>
-					<h3 class="entry-title mt-1">Honours Research Project</h3>
-					<p class="meta mt-1">Calibrated Risk Prediction, University of Manitoba</p>
+				<div class="entry" data-category="swe">
+					<aside class="side">
+						<p class="meta">Present</p>
+						<div class="mt-1 flex items-center gap-2">
+							<Mark src="/marks/vibecore.png" label="Vibecore" />
+							<p class="prose">Vibecore</p>
+						</div>
+						<p class="meta mt-1">Tech Lead, Remote</p>
+					</aside>
+					<h3 class="entry-title">Vibecore</h3>
 					<p class="prose mt-3">
-						Supervisors: <a href={people.henry.url} target="_blank" rel="noopener noreferrer">Dr. Christopher Henry</a>,
-						<a href={people.sayari.url} target="_blank" rel="noopener noreferrer">Dr. Mohammad Sayari</a> &amp;
-						<a href={people.salehkalaibar.url} target="_blank" rel="noopener noreferrer">Dr. Sadaf Salehkalaibar</a>
+						Lead a small team building a GitHub-native software verification platform for founders who build with
+						AI coding tools, with CI/CD and cloud infrastructure (AWS EC2, S3, DynamoDB, IAM, EBS/EFS) automated
+						end to end.
 					</p>
-					<ul class="prose mt-3">
-						<li>
-							Calibrated prediction of potato pathogen risk and yield loss, in collaboration with the Department of
-							Plant Science.
-						</li>
-					</ul>
 				</div>
 
-				<div>
-					<p class="meta">May 2025 – Present</p>
-					<h3 class="entry-title mt-1">Terrabyte ML Research Group</h3>
-					<p class="meta mt-1">Machine Learning Researcher, University of Manitoba</p>
-					<ul class="prose mt-3">
-						<li>Extended diffusion-based learning to hypergraphs with PyTorch and PyTorch Geometric.</li>
-						<li>Implemented 4 model variants and built an MLflow pipeline tracking 25+ experiments across 5+ datasets.</li>
-					</ul>
+				<div class="entry" data-category="swe">
+					<aside class="side">
+						<p class="meta">Jun 2025 – Jan 2026</p>
+						<p class="meta mt-1">Software Engineer, Amsterdam, Netherlands (Remote)</p>
+					</aside>
+					<h3 class="entry-title">Hoek Insights</h3>
+					<p class="prose mt-3">
+						Engineered a Python package for Three.js visualizations in Jupyter (38% faster renders, 25% smaller
+						bundles) and shipped a FastAPI/PostgreSQL MVP with 18+ endpoints at sub-200 ms staging latency.
+					</p>
+				</div>
+
+				<div class="entry" data-category="research">
+					<aside class="side">
+						<p class="meta">Mar 2024 – Present</p>
+						<p class="meta mt-1">Undergraduate Researcher, Algorithms &amp; Computational Geometry, University of Manitoba</p>
+						<p class="prose mt-3">
+							Supervisors: <a href={people.durocher.url} target="_blank" rel="noopener noreferrer">Dr. Stephane Durocher</a>,
+							<a href={people.naredla.url} target="_blank" rel="noopener noreferrer">Dr. Anurag Murty Naredla</a>,
+							<a href={people.zhu.url} target="_blank" rel="noopener noreferrer">Dr. Leqi (Jimmy) Zhu</a> &amp;
+							<a href={people.miller.url} target="_blank" rel="noopener noreferrer">Dr. Avery Miller</a>
+						</p>
+					</aside>
+					<h3 class="entry-title"><a href={groups.gada.url} target="_blank" rel="noopener noreferrer">GADA Lab</a></h3>
+					<p class="prose mt-3">
+						Developing exact and approximation algorithms for fuel-efficient collaborative delivery, building on
+						prior work from <a href={refs.walcom2025.url} target="_blank" rel="noopener noreferrer">WALCOM 2025</a>,
+						plus a Hamiltonian-path approximation tested across 100+ instances.
+					</p>
+				</div>
+
+				<div class="entry" data-category="research">
+					<aside class="side">
+						<p class="meta">Sep 2026 – Apr 2027</p>
+						<p class="meta mt-1">Calibrated Risk Prediction, University of Manitoba</p>
+						<p class="prose mt-3">
+							Supervisors: <a href={people.henry.url} target="_blank" rel="noopener noreferrer">Dr. Christopher Henry</a>,
+							<a href={people.sayari.url} target="_blank" rel="noopener noreferrer">Dr. Mohammad Sayari</a> &amp;
+							<a href={people.salehkalaibar.url} target="_blank" rel="noopener noreferrer">Dr. Sadaf Salehkalaibar</a>
+						</p>
+					</aside>
+					<h3 class="entry-title">Honours Research Project</h3>
+					<p class="prose mt-3">
+						Calibrated prediction of potato pathogen risk and yield loss, in collaboration with the Department of
+						Plant Science.
+					</p>
+				</div>
+
+				<div class="entry" data-category="research">
+					<aside class="side">
+						<p class="meta">May 2025 – Present</p>
+						<p class="meta mt-1">Machine Learning Researcher, University of Manitoba</p>
+					</aside>
+					<h3 class="entry-title">Terrabyte ML Research Group</h3>
+					<p class="prose mt-3">
+						Extended diffusion-based learning to hypergraphs, implementing 4 Hypergraph Neural Diffusion variants
+						and open-sourcing <a href="https://github.com/Atishaya7777/Hypergraph_GRAND" target="_blank" rel="noopener noreferrer">Hypergraph_GRAND</a>,
+						a training/validation CLI tracking 25+ experiments across 16 datasets.
+					</p>
 				</div>
 			</div>
 			<p class="prose mt-8">
@@ -270,11 +270,10 @@ const contents = [
 				<li>
 					<a href={people.durocher.url} target="_blank" rel="noopener noreferrer" class="text-accent-600 dark:text-accent-300 hover:text-accent-700 dark:hover:text-accent-200 transition-colors">S. Durocher</a>,
 					<strong class="font-semibold text-ink-900 dark:text-ink-100">A. Maharjan</strong>,
-					<a href={people.miller.url} target="_blank" rel="noopener noreferrer" class="text-accent-600 dark:text-accent-300 hover:text-accent-700 dark:hover:text-accent-200 transition-colors">A. Miller</a>,
 					<a href={people.naredla.url} target="_blank" rel="noopener noreferrer" class="text-accent-600 dark:text-accent-300 hover:text-accent-700 dark:hover:text-accent-200 transition-colors">A. M. Naredla</a>.
 					<em class="font-display">Geometric Algorithms and Hardness for Fuel-Efficient Collaborative Delivery.</em>
-					Manuscript in preparation. O(n²) and O(n³) algorithms for the line-restricted and L1 settings, and
-					NP-hardness for the Euclidean setting.
+					Manuscript in preparation. Exact and approximation algorithms for fuel-efficient collaborative
+					delivery, building on prior work from <a href={refs.walcom2025.url} target="_blank" rel="noopener noreferrer" class="text-accent-600 dark:text-accent-300 hover:text-accent-700 dark:hover:text-accent-200 transition-colors">WALCOM 2025</a>.
 				</li>
 				<li>
 					<a href={people.arman.url} target="_blank" rel="noopener noreferrer" class="text-accent-600 dark:text-accent-300 hover:text-accent-700 dark:hover:text-accent-200 transition-colors">A. Arman</a>,
@@ -302,76 +301,87 @@ const contents = [
 		<!-- ── 5. Selected Works ── -->
 		<section id="selected-works" class="py-10 scroll-mt-20">
 			<h2 class="section-title">Selected Works</h2>
+			<FilterControl />
 			<div class="space-y-10">
-				<div>
-					<p class="meta">1st Place, 2026</p>
-					<h3 class="entry-title mt-1">PayTime</h3>
-					<p class="meta mt-1">Next.js, TypeScript, FastAPI, Python, Supabase</p>
+				<div class="entry" data-category="swe">
+					<aside class="side">
+						<p class="meta">1st Place, 2026</p>
+						<p class="meta mt-1">Next.js, TypeScript, FastAPI, Python, Supabase</p>
+						<DocLinks links={[
+							{ href: 'https://github.com/pieberrykinnie/paytime', label: 'GitHub' },
+							{ href: 'https://umanitobacssa.ca/events/case-competition-2026', label: 'Competition' },
+						]} />
+					</aside>
+					<h3 class="entry-title">PayTime</h3>
 					<p class="prose mt-3">
 						Won the CSSA Design &amp; Craft Case Competition by building an auditable payroll-ingestion platform in
 						6.5 hours. Added field mapping, validation, exception review, and source traceability across CSV, XLSX,
 						PDF, image, and email-derived records.
 					</p>
-					<DocLinks links={[
-						{ href: 'https://github.com/pieberrykinnie/paytime', label: 'GitHub' },
-						{ href: 'https://umanitobacssa.ca/events/case-competition-2026', label: 'Competition' },
-					]} />
 				</div>
-				<div>
-					<p class="meta">Winner, 2026</p>
-					<h3 class="entry-title mt-1">HAPA</h3>
-					<p class="meta mt-1">Next.js, React, TypeScript, AI/LLM</p>
+				<div class="entry" data-category="swe">
+					<aside class="side">
+						<p class="meta">Winner, 2026</p>
+						<p class="meta mt-1">Next.js, React, TypeScript, AI/LLM</p>
+						<DocLinks links={[
+							{ href: 'https://github.com/pieberrykinnie/hapa', label: 'GitHub' },
+							{ href: 'https://www.accelr8.ca/event-details/accelr8-prairie-ai-hackathon-2026', label: 'Hackathon' },
+						]} />
+					</aside>
+					<h3 class="entry-title">HAPA</h3>
 					<p class="prose mt-3">
 						Won the AccelR8 Prairie AI Hackathon with a working personalized-shopping prototype built in 12 hours.
 						It adapts recommendations using onboarding preferences, swipe feedback, and natural-language/voice pivots;
 						the broader design supports multimodal personalization and AI-assisted commerce.
 					</p>
-					<DocLinks links={[
-						{ href: 'https://github.com/pieberrykinnie/hapa', label: 'GitHub' },
-						{ href: 'https://www.accelr8.ca/event-details/accelr8-prairie-ai-hackathon-2026', label: 'Hackathon' },
-					]} />
 				</div>
-				<div>
-					<div class="flex items-center gap-3">
+				<div class="entry" data-category="swe">
+					<aside class="side">
 						<Mark src="/marks/eknepal.png" label="EkNepal" />
-						<h3 class="entry-title">EkNepal</h3>
-					</div>
-					<p class="meta mt-1">Frontend, Professional Project, Alpinist Studios</p>
+						<p class="meta mt-2">Frontend, Professional Project, Alpinist Studios</p>
+						<DocLinks links={[
+							{ href: routes.eknepal, label: 'Note' },
+							{ href: 'https://eknepal.com/', label: 'Site' },
+						]} />
+					</aside>
+					<h3 class="entry-title">EkNepal</h3>
 					<p class="prose mt-3">
 						A news-aggregation platform bringing reporting from multiple Nepali publications into one interface.
 						My first paid programming project — I contributed to the frontend while working through Alpinist
 						Studios.
 					</p>
-					<DocLinks links={[
-						{ href: routes.eknepal, label: 'Note' },
-						{ href: 'https://eknepal.com/', label: 'Site' },
-					]} />
 				</div>
-				<div>
-					<p class="meta">2026</p>
-					<h3 class="entry-title mt-1">WinLocate</h3>
-					<p class="meta mt-1">Full-Stack, React, Civic Data</p>
+				<div class="entry" data-category="swe">
+					<aside class="side">
+						<p class="meta">2026</p>
+						<p class="meta mt-1">Full-Stack, React, Civic Data</p>
+						<DocLinks links={[{ href: routes.winlocate, label: 'Note' }]} />
+					</aside>
+					<h3 class="entry-title">WinLocate</h3>
 					<p class="prose mt-3">
 						A full-stack civic-data platform helping organizations compare Winnipeg locations using city
 						data, zoning maps, and budget estimates via the Socrata API. 1st place, 2026 Winnipeg Open Data
 						Datathon.
 					</p>
-					<DocLinks links={[{ href: routes.winlocate, label: 'Note' }]} />
 				</div>
-				<div>
-					<p class="meta">2024–Present</p>
-					<h3 class="entry-title mt-1">Spatially Embedded Graphs</h3>
-					<p class="meta mt-1">Python, Research, Algorithms</p>
+				<div class="entry" data-category="research">
+					<aside class="side">
+						<p class="meta">2024–Present</p>
+						<p class="meta mt-1">Python, Research, Algorithms</p>
+					</aside>
+					<h3 class="entry-title">Spatially Embedded Graphs</h3>
 					<p class="prose mt-3">
 						Modelled Hamiltonian paths in &#8477;&#178; with a focus on approximation algorithms. Generated
 						100+ randomised instances, built visualisation pipelines, and validated algorithm behaviour across
 						synthetic inputs.
 					</p>
 				</div>
-				<div>
-					<p class="meta">2025–2026</p>
-					<h3 class="entry-title mt-1">CSSA CTF</h3>
-					<p class="meta mt-1">C, Python, Cryptography</p>
+				<div class="entry" data-category="swe">
+					<aside class="side">
+						<p class="meta">2025–2026</p>
+						<p class="meta mt-1">C, Python, Cryptography</p>
+					</aside>
+					<h3 class="entry-title">CSSA CTF</h3>
 					<p class="prose mt-3">
 						1st place among 41 teams (2026) and 2nd place among 25+ teams (2025) at the annual CSSA Capture
 						the Flag competition, solving web-based cryptography and reverse-engineering challenges.
@@ -387,31 +397,39 @@ const contents = [
 		<section id="service" class="py-10 scroll-mt-20">
 			<h2 class="section-title">Teaching &amp; Service</h2>
 			<div class="space-y-8">
-				<div>
-					<p class="meta">2025</p>
-					<h3 class="entry-title mt-1">Reviewer, CCCG</h3>
+				<div class="entry">
+					<aside class="side">
+						<p class="meta">2025</p>
+					</aside>
+					<h3 class="entry-title">Reviewer, CCCG</h3>
 					<p class="prose mt-3">
 						Reviewed submissions for the Canadian Conference on Computational Geometry (CCCG 2025).
 					</p>
 				</div>
-				<div>
-					<p class="meta">Jan – Apr 2025</p>
-					<h3 class="entry-title mt-1">CS Help Center Leader &amp; Teaching Assistant</h3>
+				<div class="entry">
+					<aside class="side">
+						<p class="meta">Jan – Apr 2025</p>
+					</aside>
+					<h3 class="entry-title">CS Help Center Leader &amp; Teaching Assistant</h3>
 					<p class="prose mt-3">
 						Mentored 100+ students in first- to third-year CS courses at the University of Manitoba, and graded 150+
 						assignments for Analysis of Algorithms (COMP 3170).
 					</p>
 				</div>
-				<div>
-					<p class="meta">Feb – Mar 2025</p>
-					<h3 class="entry-title mt-1">Coding Kickoff Facilitator</h3>
+				<div class="entry">
+					<aside class="side">
+						<p class="meta">Feb – Mar 2025</p>
+					</aside>
+					<h3 class="entry-title">Coding Kickoff Facilitator</h3>
 					<p class="prose mt-3">
 						Facilitated workshops on IDE setup and Git for 50+ first-year students at the University of Manitoba.
 					</p>
 				</div>
-				<div>
-					<p class="meta">Aug 2023 – Jul 2024</p>
-					<h3 class="entry-title mt-1">Events Executive, .devClub</h3>
+				<div class="entry">
+					<aside class="side">
+						<p class="meta">Aug 2023 – Jul 2024</p>
+					</aside>
+					<h3 class="entry-title">Events Executive, .devClub</h3>
 					<p class="prose mt-3">
 						Co-led planning of workshops, hackathons, and academic review events for the
 						CS community at the University of Manitoba.
@@ -422,3 +440,32 @@ const contents = [
 
 	</article>
 </Layout>
+
+<script>
+	// Segmented Research/SWE filter: every .track-filter group stays in sync
+	// and jointly filters every [data-category] entry on the page.
+	const groups = document.querySelectorAll<HTMLElement>('.track-filter');
+	const items = document.querySelectorAll<HTMLElement>('[data-category]');
+
+	function applyFilter(filter: string) {
+		groups.forEach((group) => {
+			group.querySelectorAll<HTMLButtonElement>('.filter-btn').forEach((btn) => {
+				const active = btn.dataset.filter === filter;
+				btn.classList.toggle('is-active', active);
+				btn.setAttribute('aria-pressed', String(active));
+			});
+		});
+		items.forEach((el) => {
+			const show = filter === 'all' || el.dataset.category === filter;
+			el.style.display = show ? '' : 'none';
+		});
+	}
+
+	groups.forEach((group) => {
+		group.addEventListener('click', (e) => {
+			const btn = (e.target as HTMLElement).closest<HTMLButtonElement>('.filter-btn');
+			if (!btn || !btn.dataset.filter) return;
+			applyFilter(btn.dataset.filter);
+		});
+	});
+</script>

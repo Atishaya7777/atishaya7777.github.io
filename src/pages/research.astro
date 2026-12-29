@@ -13,8 +13,6 @@ const positions = [
 		supervisors: [people.durocher, people.naredla, people.zhu, people.miller],
 		points: [
 			`Co-authoring <em>Geometric Algorithms and Hardness for Fuel-Efficient Collaborative Delivery</em>, which studies how cooperating delivery agents (e.g. drones) can move a package while minimizing total fuel use.`,
-			`Results include an O(n²) algorithm for the line-restricted setting, improving the previous O(n³) bound from ${a(refs.walcom2025.url, refs.walcom2025.label)}, and an O(n³) algorithm for the unrestricted L1 setting.`,
-			'We prove the Euclidean (L2) setting is NP-hard, and show that the L1 algorithm gives a √2-approximation for it.',
 			'Developed an approximation algorithm for Hamiltonian-path optimization in spatially embedded graphs, with visualization and randomized testing across 100+ synthetic instances.',
 			'Improved the performance of a noncrossing spanning-tree research library by 30% and introduced stronger Python testing, documentation, and development practices.',
 			`Gave reading-group talks at weekly GADA lab meetings (see ${'<a href="#talks" class="' + linkClass + '">Talks</a>'}).`,
@@ -42,6 +40,7 @@ const positions = [
 		points: [
 			'Extended diffusion-based learning to higher-order relational data by implementing 4 Hypergraph Neural Diffusion variants in PyTorch and PyTorch Geometric.',
 			'Built a reproducible MLflow pipeline tracking configurations, metrics, and evaluations for 25+ experiments across 5+ datasets.',
+			`Built and open-sourced ${a('https://github.com/Atishaya7777/Hypergraph_GRAND', 'Hypergraph_GRAND')}, a training/validation CLI supporting 16 datasets, multi-seed parameter sweeps, and automated heatmap/LaTeX reporting.`,
 		],
 	},
 	{
@@ -61,12 +60,18 @@ const positions = [
 
 const preprints = [
 	{
-		authors: `${a(people.durocher.url, 'S. Durocher')}, <strong class="font-semibold text-ink-900 dark:text-ink-100">A. Maharjan</strong>, ${a(people.miller.url, 'A. Miller')}, ${a(people.naredla.url, 'A. M. Naredla')}`,
+		authors: `${a(people.durocher.url, 'S. Durocher')}, <strong class="font-semibold text-ink-900 dark:text-ink-100">A. Maharjan</strong>, ${a(people.naredla.url, 'A. M. Naredla')}`,
 		title: 'Geometric Algorithms and Hardness for Fuel-Efficient Collaborative Delivery',
 		status: 'Manuscript in preparation',
 		area: 'Computational geometry and algorithms',
-		description: `An O(n²) algorithm for the line-restricted setting (improving the O(n³) bound of ${a(refs.walcom2025.url, refs.walcom2025.label)}), an O(n³) algorithm for the L1 setting, NP-hardness for the Euclidean (L2) setting, and a √2-approximation for L2.`,
+		description: `Exact and approximation algorithms for fuel-efficient collaborative delivery, building on prior work from ${a(refs.walcom2025.url, refs.walcom2025.label)}.`,
 		pdf: null,
+		bibtex: `@unpublished{durocher2026geometric,
+  author = {Durocher, St\\'ephane and Maharjan, Atishaya and Naredla, Anurag Murty},
+  title  = {Geometric Algorithms and Hardness for Fuel-Efficient Collaborative Delivery},
+  note   = {Manuscript in preparation},
+  year   = {2026}
+}`,
 	},
 	{
 		authors: `${a(people.arman.url, 'A. Arman')}, <strong class="font-semibold text-ink-900 dark:text-ink-100">A. Maharjan</strong>, ${a(people.shirazi.url, 'M. N. Shirazi')}`,
@@ -76,6 +81,12 @@ const preprints = [
 		description:
 			"A generating-function framework for counting the sizes of stars (independent sets containing a fixed vertex) in perfect m-ary trees. It gives an alternate, coefficientwise proof of the HK-property for perfect m-ary trees, first proved by Iľkovič and Yan with a combinatorial injection. It also measures the gap between the leaf star and the root star through a structured recurrence, and recovers EKR consequences such as formulas for the independence number and the minimum size of a maximal independent set.",
 		pdf: '/assets/hk_perfect_binary_trees.pdf',
+		bibtex: `@unpublished{arman2026hk,
+  author = {Arman, Andrii and Maharjan, Atishaya and Shirazi, Mahsa N.},
+  title  = {{HK} Property in Perfect Binary Trees},
+  note   = {Preprint},
+  year   = {2026}
+}`,
 	},
 	{
 		authors: '<strong class="font-semibold text-ink-900 dark:text-ink-100">A. Maharjan</strong>',
@@ -85,6 +96,12 @@ const preprints = [
 		description:
 			'Implementation of a heuristic algorithm for an open problem on the Wiener index (the sum of all pairwise distances between vertices of a graph), with an analysis of the problem. Exploratory; it does not resolve the problem.',
 		pdf: '/assets/wiener-index.pdf',
+		bibtex: `@misc{maharjan2026wiener,
+  author = {Maharjan, Atishaya},
+  title  = {Wiener Index},
+  note   = {Report},
+  year   = {2026}
+}`,
 	},
 ];
 
@@ -134,7 +151,7 @@ const talks = [
 const ongoing = [
 	{
 		title: 'Fuel-Efficient Collaborative Delivery',
-		description: `Writing up the manuscript with ${peopleHtml([people.durocher, people.naredla, people.miller])}, and exploring an implementation and benchmark of the line-restricted algorithm.`,
+		description: `Writing up the manuscript with ${peopleHtml([people.durocher, people.naredla])}, and exploring an implementation and benchmark of the line-restricted algorithm.`,
 	},
 	{
 		title: 'Calibrated Pathogen-Risk Prediction',
@@ -149,10 +166,29 @@ const ongoing = [
 		description: 'Extending diffusion-based GNN architectures to hypergraphs with PyTorch Geometric.',
 	},
 ];
+
+const structuredData = {
+	"@context": "https://schema.org",
+	"@type": "CollectionPage",
+	name: "Research — Atishaya Maharjan",
+	url: "https://atishaya7777.github.io/research",
+	about: {
+		"@type": "Person",
+		name: "Atishaya Maharjan",
+		url: "https://atishaya7777.github.io",
+	},
+	hasPart: preprints.map((paper) => ({
+		"@type": "ScholarlyArticle",
+		name: paper.title,
+		creativeWorkStatus: paper.status,
+		about: paper.area,
+		...(paper.pdf && { url: `https://atishaya7777.github.io${paper.pdf}` }),
+	})),
+};
 ---
 
-<Layout title="Research — Atishaya Maharjan" description="Research positions, working papers, and talks in algorithms, computational geometry, combinatorial optimization, combinatorics, and learning under uncertainty, by Atishaya Maharjan at the University of Manitoba.">
-	<div class="reading">
+<Layout title="Research — Atishaya Maharjan" description="Research positions, working papers, and talks in algorithms, computational geometry, combinatorial optimization, combinatorics, and learning under uncertainty, by Atishaya Maharjan at the University of Manitoba." structuredData={structuredData}>
+	<div class="reading with-margins">
 
 		<header class="pt-16 pb-10 text-center">
 			<h1 class="page-title">Research</h1>
@@ -167,22 +203,24 @@ const ongoing = [
 			<h2 class="section-title">Positions</h2>
 			<div class="space-y-10">
 				{positions.map((position) => (
-					<div>
-						<p class="meta">{position.dates}</p>
-						<h3 class="entry-title mt-1">{position.role}</h3>
-						<p class="prose mt-3">
-							{position.orgUrl ? (
-								<a href={position.orgUrl} target="_blank" rel="noopener noreferrer">{position.org}</a>
-							) : (
-								position.org
-							)}
-							{', '}{position.detail}
-						</p>
-						{position.supervisors.length > 0 && (
-							<p class="prose mt-3">
-								{position.supervisors.length > 1 ? 'Supervisors' : 'Supervisor'}: <Fragment set:html={peopleHtml(position.supervisors)} />
+					<div class="entry">
+						<aside class="side">
+							<p class="meta">{position.dates}</p>
+							<p class="prose mt-1">
+								{position.orgUrl ? (
+									<a href={position.orgUrl} target="_blank" rel="noopener noreferrer">{position.org}</a>
+								) : (
+									position.org
+								)}
 							</p>
-						)}
+							<p class="meta mt-1">{position.detail}</p>
+							{position.supervisors.length > 0 && (
+								<p class="prose mt-3">
+									{position.supervisors.length > 1 ? 'Supervisors' : 'Supervisor'}: <Fragment set:html={peopleHtml(position.supervisors)} />
+								</p>
+							)}
+						</aside>
+						<h3 class="entry-title">{position.role}</h3>
 						<ul class="prose mt-3">
 							{position.points.map((point) => (
 								<li set:html={point} />
@@ -209,6 +247,10 @@ const ongoing = [
 						{paper.pdf && (
 							<> <a href={paper.pdf} target="_blank" rel="noopener noreferrer">[PDF]</a></>
 						)}
+						<details class="mt-2">
+							<summary class="cursor-pointer text-sm text-ink-500 dark:text-ink-300 hover:text-accent-700 dark:hover:text-accent-200 transition-colors">BibTeX</summary>
+							<pre class="mt-2 overflow-x-auto bg-paper-50 dark:bg-paper-800 border border-rule dark:border-rule-dark px-4 py-3 text-xs font-mono text-ink-700 dark:text-ink-200">{paper.bibtex}</pre>
+						</details>
 					</li>
 				))}
 			</ol>
@@ -224,16 +266,18 @@ const ongoing = [
 			</p>
 			<div class="space-y-8">
 				{talks.map((talk) => (
-					<div>
-						<p class="meta">{talk.date}</p>
-						<h3 class="entry-title mt-1">
+					<div class="entry">
+						<aside class="side">
+							<p class="meta">{talk.date}</p>
+							<p class="meta mt-1">{talk.venue}</p>
+							<p class="prose mt-3">
+								<a href={talk.pdf} target="_blank" rel="noopener noreferrer">[Slides]</a>
+							</p>
+						</aside>
+						<h3 class="entry-title">
 							{talk.title}{talk.readingGroup && ' *'}
 						</h3>
-						<p class="meta mt-1">{talk.venue}</p>
 						{talk.note && <p class="prose mt-3">{talk.note}</p>}
-						<p class="prose mt-3">
-							<a href={talk.pdf} target="_blank" rel="noopener noreferrer">[Slides]</a>
-						</p>
 					</div>
 				))}
 			</div>

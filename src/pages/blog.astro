@@ -15,9 +15,28 @@ const formatDate = (value: string | Date) => {
 		})();
 	return date.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' });
 };
+
+const structuredData = {
+	"@context": "https://schema.org",
+	"@type": "Blog",
+	name: "Blog — Atishaya Maharjan",
+	url: "https://atishaya7777.github.io/blog",
+	author: {
+		"@type": "Person",
+		name: "Atishaya Maharjan",
+		url: "https://atishaya7777.github.io",
+	},
+	blogPost: publishedPosts.map((post) => ({
+		"@type": "BlogPosting",
+		headline: post.frontmatter.title,
+		description: post.frontmatter.description,
+		url: `https://atishaya7777.github.io${post.url}`,
+		datePublished: post.frontmatter.date,
+	})),
+};
 ---
 
-<Layout title="Blog — Atishaya Maharjan" description="Writing on mathematics, algorithms, and software engineering.">
+<Layout title="Blog — Atishaya Maharjan" description="Writing on mathematics, algorithms, and software engineering." structuredData={structuredData}>
 	<div class="essay pb-16">
 
 		<header class="essay-header">
