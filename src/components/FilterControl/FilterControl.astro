@@ -1,10 +1,10 @@
 ---
 // Segmented filter control. Several instances can appear on one page — they
 // stay in sync and jointly filter every [data-category] element on the page,
-// wired up by the single script in TrackFilterScript.astro.
+// wired up by the inline script at the bottom of index.astro.
 ---
 
-<div class="track-filter flex items-center justify-center gap-0 mb-8" role="group" aria-label="Filter by track">
+<div class="track-filter flex flex-wrap items-center justify-center gap-2 mb-8" role="group" aria-label="Filter by track">
 	<button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">All</button>
 	<button type="button" class="filter-btn" data-filter="research" aria-pressed="false">Research &amp; Theory</button>
 	<button type="button" class="filter-btn" data-filter="swe" aria-pressed="false">Software Engineering</button>

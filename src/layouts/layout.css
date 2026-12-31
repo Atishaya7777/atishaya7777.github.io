@@ -509,6 +509,29 @@ code {
     border-top-color: theme('colors.rule.dark');
 }
 
+/* Below the margin-note breakpoint, .side isn't floated — it's a plain
+   block, and since it comes first in the markup (so desktop sidenotes sit
+   level with the start of their entry) it would otherwise render above the
+   title/content it annotates: a wall of dates and links before any content.
+   Reorder it to the end instead. */
+@media (max-width: 67.9375rem) {
+    header.entry,
+    .essay-header,
+    .essay .entry,
+    .with-margins .entry {
+        display: flex;
+        flex-direction: column;
+    }
+
+    header.entry > .side,
+    .essay-header > .side,
+    .essay .entry > .side,
+    .with-margins .entry > .side {
+        order: 10;
+        margin-top: 1rem;
+    }
+}
+
 @media (min-width: 68rem) {
     .essay {
         width: min(100%, 66rem);
@@ -606,13 +629,16 @@ code {
     font-style: normal;
 }
 
-/* Segmented filter control (Experience / Selected Works). */
+/* Segmented filter control (Experience / Selected Works). Independent
+   rounded chips, not a joined pill — a joined pill can't wrap cleanly when
+   labels like "Software Engineering" don't fit a phone-width row. */
 .filter-btn {
     font-family: theme('fontFamily.display');
     font-size: 0.85rem;
     letter-spacing: 0.02em;
     padding: 0.3rem 0.85rem;
     border: 1px solid theme('colors.rule.strong');
+    border-radius: 999px;
     color: theme('colors.ink.500');
     background: transparent;
     cursor: pointer;
@@ -624,16 +650,11 @@ code {
     color: theme('colors.ink.300');
 }
 
-.filter-btn:first-child {
-    border-radius: 999px 0 0 999px;
-}
-
-.filter-btn:last-child {
-    border-radius: 0 999px 999px 0;
-}
-
-.filter-btn + .filter-btn {
-    border-left: none;
+@media (max-width: 26rem) {
+    .filter-btn {
+        font-size: 0.78rem;
+        padding: 0.3rem 0.65rem;
+    }
 }
 
 .filter-btn:hover {
@@ -648,8 +669,6 @@ code {
     background: theme('colors.paper.200');
     color: theme('colors.accent.600');
     border-color: theme('colors.accent.600');
-    position: relative;
-    z-index: 1;
 }
 
 .dark .filter-btn.is-active {
